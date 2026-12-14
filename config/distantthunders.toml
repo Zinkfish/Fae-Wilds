@@ -1,0 +1,52 @@
+# Distant thunders
+# volume: 1.0 = original loudness, default is very quiet
+volume = 1.0
+# reverb: low, fading echoes after each thunder (0 - 1)
+reverb = 1.0
+# echoSpacing: time between the echoes, 1 = normal (0.3 - 3)
+echoSpacing = 1.0
+# soundSpeed: blocks per second the thunder travels, 343 = real, 0 = no delay (0 - 2000)
+soundSpeed = 343.0
+# distantVolume: extra loudness of far (fake) strikes (0 - 3); thunderPitch: -0.3 deeper ... +0.3 sharper
+distantVolume = 1.0
+thunderPitch = 0.0
+# stormsInRain: far strikes also while it only rains; flashMin / flashMax: flickers of the sky per strike (0 - 12)
+stormsInRain = false
+flashMin = 3
+flashMax = 8
+# fake storms: thunder and sky flashes of strikes outside the loaded chunks while it thunders
+fakeStorms = true
+# furthest fake strike in blocks, 0 = auto (Distant Horizons' own range, 1536 with Voxy, otherwise off)
+fakeStormRadius = 1024
+fakeStormsPerMinute = 5.0
+fakeFlash = true
+# draw the bolt with the Distant Horizons API (needs Distant Horizons)
+fakeBolts = true
+# the look of the bolt (all of it can also be set in the screen Lightning style)
+# boltHeight: where a bolt starts, in blocks (a real storm cloud is 2000 to 5000 up), 64 - 12000
+boltHeight = 3000
+# boltStrokes: flashes of one strike, each one longer than the one before (1 - 5)
+boltStrokes = 3
+boltFirstReach = 0.5
+# boltBranches 0 - 1, boltBranchDepth 0 - 3 (splits of splits), boltBranchLength 0.3 - 2.5
+boltBranches = 0.75
+boltBranchDepth = 2
+boltBranchLength = 1.0
+# boltJagged: how crooked the channel is (0 - 2.5), boltWidth: thickness (0.2 - 5), boltGlow: glow (0 - 1), boltTaper: thin tip (0 - 1)
+boltJagged = 1.0
+boltWidth = 1.0
+boltGlow = 0.27
+boltTaper = 0.88
+# colours as RRGGBB in hex
+boltCoreColor = F0F3FF
+boltGlowColor = A0B2FF
+# ticks a stroke stays lit / dark between strokes, and a faint last flash
+boltFlashTicks = 2
+boltGapTicks = 2
+boltEcho = true
+# boltLifeTicks: how long a strike of the /fakelightning command stays on screen, 20 = one second (10 - 400)
+boltLifeTicks = 40
+# boltDetail: how finely the channel is cut (0.25 - 4): 1 = a box as long as the channel is thick, 2 = twice as fine, smoother and more boxes
+boltDetail = 1.0
+# boltMaxBoxes: the most boxes one stroke may have, whatever the detail (1000 - 40000)
+boltMaxBoxes = 6000

@@ -1,0 +1,328 @@
+{
+  "values": [
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_acacia_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_acacia_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:alpinewhispers/vertical_arolla_pine_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_aspen_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_aspen_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_aspen_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:caverns_and_chasms/vertical_azalea_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_bamboo_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_baobab_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_baobab_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_birch_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_birch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_cactus_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_cactus_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_cedar_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:enderscape/vertical_celestial_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_cherry_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_cherry_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_chestnut_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_chestnut_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_coconut_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_crimson_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_cypress_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_cypress_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_cypress_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_dark_cherry_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vinery/vertical_dark_cherry_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_dark_oak_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_dark_oak_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_dragon_bone_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_dragon_tree_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_ebony_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_ebony_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_end_lotus_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_fan_palm_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_fan_palm_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_fir_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_fir_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_fir_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_ghaf_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_helix_tree_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_jellyshroom_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_joshua_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_jungle_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_jungle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_lacugrove_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_larch_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_larch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_larch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_lucernia_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_mahogany_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_mangrove_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_mangrove_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_maple_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_mossy_glowshroom_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:ribbits/vertical_mossy_oak_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:enderscape/vertical_murublight_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_neon_cactus_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_oak_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_oak_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_olive_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_pale_oak_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_palo_verde_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_pine_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:meadow/vertical_pine_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_pythadendron_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_redwood_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_saxaul_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_spruce_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_spruce_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_sugi_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_swamp_cypress_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_swamp_cypress_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_swamp_oak_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:bloomingnature/vertical_swamp_oak_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_tenanea_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:betterend/vertical_umbrella_tree_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:enderscape/vertical_veiled_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vertical_warped_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_willow_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_wisteria_stairs",
+      "required": false
+    }
+  ]
+}

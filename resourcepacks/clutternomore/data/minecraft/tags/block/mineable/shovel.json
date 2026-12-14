@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "clutternomore:vinery/vertical_coarse_dirt_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:vinery/vertical_dirt_slab",
+      "required": false
+    }
+  ]
+}

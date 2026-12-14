@@ -1,0 +1,12 @@
+{
+	"workingMode": "FLYING",
+	"dimensionList": [
+		"minecraft:the_end"
+	],
+	"itemList": [],
+	"warningMessageEnabled": true,
+	"flightDisabledMessage": "Without ambient Fae magicks, the wings won't work!",
+	"fireworksDisabledMessage": "§cIt's hard to light a fuse in flight",
+	"modRequired": true,
+	"modRequiredMessage": "§cYou need to have the \"Disable Elytra Outside The End\" mod installed to connect to this server."
+}

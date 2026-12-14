@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "owners": {
+    "cabinet": "vinery",
+    "drawer": "vinery",
+    "table": "vinery",
+    "chair": "vinery",
+    "shelf": "vinery",
+    "big_table": "vinery"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "values": [
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_aged_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/aged_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_aged_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_aged_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_coconut_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/coconut_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_coconut_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_coconut_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_drying_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/drying_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_drying_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_drying_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_evergreen_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/evergreen_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_evergreen_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_evergreen_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_aged_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/waxed_aged_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_aged_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_aged_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_drying_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/waxed_drying_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_drying_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_drying_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/waxed_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_weathered_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/waxed_weathered_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_weathered_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_waxed_weathered_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_weathered_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/weathered_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_weathered_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:hearth_and_timber/vertical_weathered_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_xeric_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/xeric_thatch_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_xeric_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "clutternomore:natures_spirit/vertical_xeric_thatch_step",
+      "required": false
+    }
+  ]
+}

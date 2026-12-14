@@ -1,0 +1,28 @@
+{
+  "shieldList": [
+    "shieldexp:wooden_shield",
+    "shieldexp:iron_shield",
+    "shieldexp:netherite_shield",
+    "minecraft:shield",
+    "shieldexp:golden_shield",
+    "shieldexp:diamond_shield"
+  ],
+  "shieldBlacklist": [],
+  "itemOnlyMode": false,
+  "stashingCooldown": false,
+  "generalCooldown": true,
+  "speedModification": true,
+  "advancedExplosions": false,
+  "lenientParry": true,
+  "lenientStamina": true,
+  "tooltips": true,
+  "tooltipCooldown": true,
+  "tooltipStamina": true,
+  "tooltipSpeed": true,
+  "tooltipParryDamage": true,
+  "tooltipParryWindow": true,
+  "tooltipBlastResistance": true,
+  "hudIndicator": true,
+  "hudXOffset": 0,
+  "hudYOffset": 0
+}

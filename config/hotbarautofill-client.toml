@@ -1,0 +1,6 @@
+#Refill matching hotbar stacks from other hotbar slots before using the main inventory.
+refillFromOtherHotbarSlots = true
+#Move tools out of the selected slot before they break.
+preventToolBreaking = false
+#Show the total count for the held item above the hotbar.
+showHeldItemTotalCounter = true

@@ -1,0 +1,24 @@
+{
+"item.minecraft.totem_of_undying": "Timepiece of Undying",
+"entity.minecraft.enderman": "Starstruck Deadstare",
+"entity.minecraft.endermite": "Starstruck Mite",
+"entity.minecraft.phantom": "Starstruck Phantom",
+"entity.minecraft.warden": "Starstruck Warden",
+
+"item.minecraft.enderman_spawn_egg": "Starstruck Deadstare Spawn Egg",
+"item.minecraft.endermite_spawn_egg": "Starstruck Mite Spawn Egg",
+"item.minecraft.phantom_spawn_egg": "Starstruck Phantom Spawn Egg",
+"item.minecraft.warden_spawn_egg": "Starstruck Warden Spawn Egg",
+
+"block.minecraft.calibrated_sculk_sensor": "Calibrated Starstruck Sensor",
+"block.minecraft.sculk": "Starstruck Expanse",
+"block.minecraft.sculk_catalyst": "Starstruck Catalyst",
+"block.minecraft.sculk_sensor": "Starstruck Sensor",
+"block.minecraft.sculk_shrieker": "Starstruck Shrieker",
+"block.minecraft.sculk_vein": "Starvein",
+
+"advancements.adventure.avoid_vibration.description": "Sneak near a Starstruck Sensor or Warden to prevent it from detecting you",
+"advancements.adventure.kill_mob_near_sculk_catalyst.description": "Kill a mob near a Starstruck Catalyst",
+
+"options.darknessEffectScale.tooltip": "Controls how much the Darkness effect pulses when a Warden or Starstruck Shrieker gives it to you."
+}

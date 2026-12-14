@@ -1,0 +1,55 @@
+[
+  {
+    "action": "remove_from_tag",
+    "tag": "minecraft:enchantable/armor",
+    "id": "/fantasy_armor:.*/"
+  },
+  {
+    "action": "remove_from_tag",
+    "tag": "minecraft:enchantable/head_armor",
+    "id": "/fantasy_armor:.*/"
+  },
+  {
+    "action": "remove_from_tag",
+    "tag": "minecraft:enchantable/chest_armor",
+    "id": "/fantasy_armor:.*/"
+  },
+  {
+    "action": "remove_from_tag",
+    "tag": "minecraft:enchantable/leg_armor",
+    "id": "/fantasy_armor:.*/"
+  },
+  {
+    "action": "remove_from_tag",
+    "tag": "minecraft:enchantable/foot_armor",
+    "id": "/fantasy_armor:.*/"
+  },
+  {
+    "action": "remove_from_tag",
+    "tag": "minecraft:enchantable/durability",
+    "id": "/fantasy_armor:.*/"
+  },
+  {
+    "action": "remove_from_tag",
+    "tag": "minecraft:enchantable/equippable",
+    "id": "/fantasy_armor:.*/"
+  },
+  {
+    "action": "remove_from_tag",
+    "tag": "minecraft:enchantable/vanishing",
+    "id": "/fantasy_armor:.*/"
+  },
+  {
+    "action": "remove_from_tag",
+    "tag": "c:enchantables",
+    "id": "/fantasy_armor:.*/"
+  },
+  {
+    "action": "remove_recipe",
+    "mod": "fantasy_armor",
+    "not": {
+      "type": ["minecraft:crafting_shapeless",
+      "minecraft:crafting_shaped"
+      ]}
+  }
+]

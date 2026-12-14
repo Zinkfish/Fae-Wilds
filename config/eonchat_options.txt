@@ -1,0 +1,17 @@
+VANILLA_PLUS
+true
+DARK
+false
+FFFFFF
+BOTTOM_LEFT
+true
+true
+
+10
+1.0
+PER_PLAYER
+true
+1.0
+true
+1.0
+0.5

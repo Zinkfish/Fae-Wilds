@@ -1,0 +1,73 @@
+{
+  "dimensions": [
+    {
+      "id": "minecraft:overworld",
+      "mode": "atmosphere",
+      "gravity": {
+        "player": 0.0,
+        "mob": 0.0,
+        "item": 0.0,
+        "arrow": 0.0,
+        "thrown": 0.0,
+        "block": 0.0,
+        "muffle_gain": 1.0,
+        "muffle_gain_hf": 1.0
+      },
+      "atmosphere": {
+        "start_altitude": 319.0,
+        "gravity_offset": 0.075,
+        "surface_gravity_offset": 0.0,
+        "affect_non_living": false,
+        "muffle_gain": 0.01,
+        "muffle_gain_hf": 0.005,
+        "muffle_start_altitude": 319.0,
+        "layers": [
+          "-64:1.2500",
+          "64:1.0000",
+          "400:0.5000",
+          "1200:0.4000",
+          "2000:0.3000",
+          "3000:0.2000",
+          "4500:0.1000",
+          "6000:0.0000"
+        ]
+      },
+      "no_fall_damage_above": 4500.0,
+      "fall_damage_mode": "inherit"
+    },
+    {
+      "id": "minecraft:the_end",
+      "mode": "fixed_gravity",
+      "gravity": {
+        "player": 0.055,
+        "mob": 0.025,
+        "item": 0.025,
+        "arrow": 0.03,
+        "thrown": 0.018,
+        "block": 0.035,
+        "muffle_gain": 1.0,
+        "muffle_gain_hf": 1.0
+      },
+      "atmosphere": {
+        "start_altitude": 319.0,
+        "gravity_offset": 0.075,
+        "surface_gravity_offset": 0.0,
+        "affect_non_living": false,
+        "muffle_gain": 0.01,
+        "muffle_gain_hf": 0.005,
+        "muffle_start_altitude": 319.0,
+        "layers": [
+          "-64:1.2500",
+          "64:1.0000",
+          "400:0.5000",
+          "1200:0.4000",
+          "2000:0.3000",
+          "3000:0.2000",
+          "4500:0.1000",
+          "6000:0.0000"
+        ]
+      },
+      "fall_damage_mode": "inherit"
+    }
+  ]
+}

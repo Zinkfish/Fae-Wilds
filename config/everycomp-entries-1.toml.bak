@@ -1,0 +1,236 @@
+		[types.wood_type.alpinewhispers]
+			arolla_pine = true
+
+		[types.wood_type.bloomingnature]
+			aspen = true
+			baobab = true
+			larch = true
+			ebony = true
+			chestnut = true
+			swamp_oak = true
+			swamp_cypress = true
+			fan_palm = true
+			fir = true
+			cypress = true
+
+		[types.wood_type.enderscape]
+			veiled = true
+			celestial = true
+			murublight = true
+
+		[types.wood_type.meadow]
+			pine = true
+
+		[types.wood_type.vinery]
+			dark_cherry = true
+
+		[types.wood_type.natures_spirit]
+			redwood = true
+			sugi = true
+			wisteria = true
+			fir = true
+			willow = true
+			aspen = true
+			maple = true
+			cypress = true
+			olive = true
+			joshua = true
+			ghaf = true
+			palo_verde = true
+			coconut = true
+			cedar = true
+			larch = true
+			mahogany = true
+			saxaul = true
+
+		[types.wood_type.caverns_and_chasms]
+			azalea = true
+
+		[types.wood_type.infernalexp]
+			luminous = true
+
+		[types.wood_type.betterend]
+			dragon_tree = true
+			end_lotus = true
+			helix_tree = true
+			jellyshroom = true
+			lacugrove = true
+			lucernia = true
+			mossy_glowshroom = true
+			pythadendron = true
+			tenanea = true
+			umbrella_tree = true
+
+		[types.leaves_type.alpinewhispers]
+			arolla_pine = true
+
+		[types.leaves_type.bloomingnature]
+			aspen = true
+			baobab = true
+			larch = true
+			ebony = true
+			chestnut = true
+			swamp_oak = true
+			swamp_cypress = true
+			fan_palm = true
+			fir = true
+			cypress = true
+			orange = true
+			blooming_oak = true
+
+		[types.leaves_type.galosphere]
+			opal = false
+
+		[types.leaves_type.meadow]
+			pine = true
+			yellow_pine = true
+			alpine_birch = true
+
+		[types.leaves_type.vinery]
+			grapevine = true
+			dark_cherry = true
+			apple = true
+
+		[types.leaves_type.natures_spirit]
+			frosty_redwood = true
+			redwood = true
+			sugi = true
+			wisteria = true
+			white_wisteria = true
+			part_white_wisteria = true
+			blue_wisteria = true
+			part_blue_wisteria = true
+			pink_wisteria = true
+			part_pink_wisteria = true
+			purple_wisteria = true
+			part_purple_wisteria = true
+			frosty_fir = true
+			fir = true
+			willow = true
+			aspen = true
+			yellow_aspen = true
+			red_maple = true
+			orange_maple = true
+			yellow_maple = true
+			cypress = true
+			olive = true
+			joshua = true
+			ghaf = true
+			palo_verde = true
+			coconut = true
+			cedar = true
+			larch = true
+			mahogany = true
+			saxaul = true
+
+		[types.leaves_type.betterend]
+			dragon_tree = true
+			lacugrove = true
+			lucernia = true
+			pythadendron = true
+			tenanea = true
+
+		[types.lantern.enderscape]
+			bulb_lantern = true
+
+		[types.lantern.meadow]
+			oil_lantern = true
+
+		[types.lantern.supplementaries]
+			redstone_lantern = true
+
+		[types.lantern.natures_spirit]
+			paper_lantern = true
+			white_paper_lantern = true
+			light_gray_paper_lantern = true
+			gray_paper_lantern = true
+			black_paper_lantern = true
+			brown_paper_lantern = true
+			red_paper_lantern = true
+			orange_paper_lantern = true
+			yellow_paper_lantern = true
+			lime_paper_lantern = true
+			green_paper_lantern = true
+			blue_paper_lantern = true
+			light_blue_paper_lantern = true
+			cyan_paper_lantern = true
+			purple_paper_lantern = true
+			magenta_paper_lantern = true
+			pink_paper_lantern = true
+
+		[types.lantern.caverns_and_chasms]
+			cupric_lantern = true
+			copper_lantern = true
+			exposed_copper_lantern = true
+			weathered_copper_lantern = true
+			oxidized_copper_lantern = true
+			waxed_copper_lantern = true
+			waxed_exposed_copper_lantern = true
+			waxed_weathered_copper_lantern = true
+			waxed_oxidized_copper_lantern = true
+
+		[types.lantern.infernalexp]
+			glowlight_lantern = true
+
+		[types.cake.natures_spirit]
+			cheese_block = false
+
+		[entries.wood_type.create]
+			window = false
+			window_pane = false
+
+		[entries.wood_type.furniture]
+			shutter = true
+			wardrobe = true
+			clock = true
+			desk = true
+			dresser = true
+			bench = true
+			desk_chair = true
+			grandfather_clock = true
+			cabinet = true
+			mirror = true
+
+		[entries.wood_type.hearth_and_timber]
+			railing = true
+			shingle_stairs = true
+			window = true
+			support = true
+			shingles = true
+			pillar = true
+			beam = true
+			board = true
+			window_casing = true
+			window_pane = true
+			shingle_slab = true
+
+		[entries.wood_type.meadow]
+			cheese_rack = true
+			bench = true
+
+		[entries.wood_type.vinery]
+			wine_rack_big = true
+			wine_rack_mid = true
+			chair = true
+			barrel = true
+			table = true
+			big_table = true
+			drawer = true
+			wine_rack_small = true
+			cabinet = true
+			lattice = true
+			shelf = true
+
+		[entries.wood_type.woodworks]
+			trapped_chest = true
+			boards = true
+			chest = true
+			closet = true
+			beehive = true
+			bookshelf = true
+			chiseled_bookshelf = true
+			trapped_closet = true
+			ladder = true
+
+		[entries.leaves_type.woodworks]
+			leaf_pile = true

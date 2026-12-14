@@ -1,0 +1,11 @@
+{
+	"playCooldownSound": true,
+	"playCooldownFlash": true,
+	"playRollSound": true,
+	"hudArrowColor": 16762880,
+	"hudBackgroundOpacity": 50,
+	"showWhenFull": false,
+	"showHUDInCreative": false,
+	"showKeybinding": false,
+	"keybindingLabelPosition": "LEFT"
+}
