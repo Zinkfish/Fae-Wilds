@@ -1,0 +1,7 @@
+[
+  {
+    "action": "remove_from_tag",
+    "tag": "minecraft:enchantable/mining_loot",
+    "id": "/onlyhammersandexcavators:.*/"
+  }
+]

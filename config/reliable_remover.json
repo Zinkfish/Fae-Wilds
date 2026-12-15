@@ -105,6 +105,18 @@
     "enderscape:end_stone_slab",
     "enderscape:end_stone_stairs",
     "enderscape:end_stone_wall",
-    "clutternomore:betterend/end_stone_step"
+    "clutternomore:betterend/end_stone_step",
+    "onlyhammersandexcavators:wooden_hammer",
+    "onlyhammersandexcavators:wooden_excavator",
+    "onlyhammersandexcavators:stone_hammer",
+    "onlyhammersandexcavators:stone_excavator",
+    "onlyhammersandexcavators:redstone_excavator",
+    "onlyhammersandexcavators:lapis_excavator",
+    "onlyhammersandexcavators:lapis_hammer",
+    "onlyhammersandexcavators:redstone_hammer",
+    "onlyhammersandexcavators:emerald_excavator",
+    "onlyhammersandexcavators:emerald_hammer",
+    "onlyhammersandexcavators:obsidian_excavator",
+    "onlyhammersandexcavators:obsidian_hammer"
   ]
 }

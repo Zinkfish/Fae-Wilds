@@ -38,9 +38,11 @@
   "firstPersonModelHideEnabled": true,
   "firstPersonModelHidePitch": 60.0,
   "itemBlacklist": [
+    "musketmod",
     "fight_club"
   ],
   "blacklistApplyDualHanded": {
+    "musketmod": true,
     "fight_club": true
   },
   "animationPackSelections": {},

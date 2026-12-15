@@ -25,7 +25,7 @@
 	# 
 	# Default: 0.6499999761581421
 	# Range: 0.0 ~ 1000.0
-	DRAGONFLY_DEFAULT_FLYING_SPEED = 0.6499999761581421
+	DRAGONFLY_DEFAULT_FLYING_SPEED = 0.3
 	# Broken Dragonfly natural spawn rules in the format (weight, minCount, maxCount, biomes/tags). Biomes use their id (like
 	# minecraft:jungle), biome tags are prefixed with # (like #minecraft:is_forest). Set the weight to 0 to disable natural
 	# spawning
@@ -33,7 +33,7 @@
 	# Default: 50, 1, 1, minecraft:jungle, minecraft:old_growth_spruce_taiga, minecraft:old_growth_pine_taiga
 	# 
 	# [!] Requires game restart to take effect.
-	BROKEN_DRAGONFLY_SPAWN = "50, 1, 1, minecraft:jungle, minecraft:old_growth_spruce_taiga, minecraft:old_growth_pine_taiga"
+	BROKEN_DRAGONFLY_SPAWN = "0"
 	# How much health does the clockwork gear restore
 	# 
 	# Default: 3.0
