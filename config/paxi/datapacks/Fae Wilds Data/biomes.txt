@@ -1,0 +1,55 @@
+Overworld:
+
+
+End:
+    Amber Land (Orange trees, warm glowing elements, warm palette)
+        galosphere:spectre
+        galosphere:specterpillar
+        naturalist:firefly
+
+    Blossoming Spires (pink palette, bushy, low trees, mountainous)
+        enderscape:drifter
+        enderscape:driftlet
+
+    Chorus Forest (dark. Has chorus)
+
+    Crystal Mountains (blue-pink crystals. Ethereal)
+        minecraft:allay
+
+    Dragon Graveyards (red mushrooms, glowing)
+
+    Dry Shrubland (mostly vacant, red tint)
+
+    Foggy Mushroomland (big blue glowing mushrooms)
+        species:wraptor
+        naturalist:butterfly
+
+    Glwoing Grasslands (cyan, low, few flowers, no trees)
+        meadow:warped_wooly_cow
+
+    Lantern Woods (red, has trees, has flying lanterns)
+        galosphere:spectre
+        galosphere:specterpillar
+
+    Megalake (lakes with flowers ontop)
+        minecraft:glow_squid
+        naturalist:jellyfish
+
+    Megalake Grove (few glowing elements, near megalake)
+         galosphere:sparkle
+         naturalist:butterfly
+
+    Neon Oasis (glowing cacti)
+        enderscape:rustle
+
+    Shadow Forest (dark, hostile!)
+        naturalist:firefly
+
+    Sulfur Springs (hot springs style)
+        minecraft:sniffer
+
+    Umbra Valley (volcano land, dark, no trees, lava)
+
+    Umbrella Jungle (jelly mushroom trees, huge)
+        enderscape:drifter
+        enderscape:driftlet

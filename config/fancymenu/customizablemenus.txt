@@ -141,3 +141,6 @@ com.seibel.distanthorizons.common.wrappers.gui.updater.UpdateModScreen_neoforge 
 traben.tconfig.gui.TConfigScreenList {
 }
 
+net.minecraft.client.gui.screens.DisconnectedScreen {
+}
+
