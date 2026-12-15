@@ -1,5 +1,8 @@
 [
   {"version":1},
+  {"ingredient":{"id":"betterend:raw_amber"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:amber_gem"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:mammoth_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:blast_protection\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:crushed_raw_iron"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
