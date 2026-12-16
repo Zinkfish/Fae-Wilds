@@ -1,0 +1,83 @@
+[bonding]
+	#
+	#Base value for the max_companion_bonds attribute. Synced onto each player's attribute base value on login whenever it doesn't already match, so changing this also updates existing players on their next login. The attribute itself (not this config) is what bond-capacity checks read — use attribute modifiers (not base-value edits, which this sync overwrites) for per-player or mod-driven adjustments.
+	# Default: 10
+	# Range: 0 ~ 64
+	startingCompanionBonds = 3
+	#
+	#If true, only entities implementing Saddleable can be bonded (mount-only mode).
+	requireSaddleable = false
+	#
+	#XP levels consumed per successful bond claim. 0 disables (default). Acts as a balance lever: makes bonding feel earned. The screen previews the cost above the Bind button and refuses the bind if the player's level is below the cost.
+	# Default: 0
+	# Range: 0 ~ 1000
+	bondXpLevelCost = 0
+	#
+	#If true (default), players can rename their bonded pets via the roster screen. If false, the Rename button is hidden and rename packets are rejected server-side.
+	allowRename = true
+	#
+	#If true, named bonded pets show their nametag at all times. If false (default), the nametag only shows while a player looks at the pet, like vanilla name tags.
+	alwaysShowPetNames = true
+
+[summoning]
+	#If a summoned pet is within this distance (blocks) and in the same dimension, it walks instead of teleporting.
+	# Default: 30.0
+	# Range: 0.0 ~ 256.0
+	walkRange = 30.0
+	#
+	#Pathfinding speed multiplier when walking to the player.
+	# Default: 1.8
+	# Range: 0.1 ~ 8.0
+	walkSpeed = 1.8
+	#
+	#Allow summoning a pet from another dimension.
+	crossDimAllowed = true
+	#
+	#If true, refuse to summon when the area around the player (5x5 footprint) is obstructed.
+	requireSpace = true
+	#
+	#If true, allow summoning while the player is swimming/floating in water, and spawn the pet at the player's position when no land footprint is available (e.g. open ocean). Disable to keep the stricter dry-land-only behavior — pets won't summon while you're in deep water. Aquatic mobs benefit; non-aquatic mobs summoned this way will start drowning.
+	allowWaterSummon = true
+	#
+	#If true (default), summoned rideable pets with Auto-Mount checked appear under the player and are mounted. Pets that take a saddle must be wearing one. Sneaking when a keybind summon completes skips mounting. Exclude entity types with the kindred:auto_mount_denylist tag. If false, the checkbox is hidden.
+	allowAutoMount = true
+
+[cooldowns]
+	#Cooldown between summons of the same bond, in seconds.
+	# Default: 5
+	# Range: 0 ~ 3600
+	summonCooldownSeconds = 60
+	#
+	#Per-player cooldown (in seconds) between any two summons regardless of which bond. 0 disables. Distinct from summonCooldownSeconds which only blocks summoning the same pet repeatedly.
+	# Default: 10
+	# Range: 0 ~ 86400
+	summonGlobalCooldownSeconds = 10
+
+[death]
+	#If true, a bonded pet's death breaks the bond. If false, summoning a dead pet respawns it.
+	deathIsPermanent = false
+	#
+	#If true (vanilla), bonded pets drop their inventory and loot on death. Default is false to pair with deathIsPermanent=false (the default): if the pet is going to be resummoned, scattering its saddle/armor/chest contents across the death site is just an item-recovery chore. Set to true if you want vanilla drop behavior, e.g. when running deathIsPermanent=true. Note: ignored when deathIsPermanent=true — the bond is stripped before the drops event fires, so vanilla drops always happen in that mode.
+	dropLootOnDeath = false
+	#
+	#Per-bond cooldown (in seconds) after a non-permanent death before the bond can be summoned again. 0 disables. Adds weight to deaths without going full permadeath. Has no effect when deathIsPermanent=true.
+	# Default: 0
+	# Range: 0 ~ 86400
+	revivalCooldownSeconds = 300
+
+[input]
+	#Seconds to hold the summon keybind (or screen Summon button) to confirm summoning.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	holdToSummonSeconds = 0.5
+	#
+	#Seconds to hold the summon keybind (or screen Dismiss button) to confirm dismissing the active pet.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	holdToDismissSeconds = 0.5
+	#
+	#If true (default), bonded pets can be dismissed: holding the summon keybind near a loaded pet recalls it without breaking the bond, and the roster screen shows a Dismiss button. If false, dismissing is disabled entirely — the Dismiss button is hidden from the roster screen and holding the keybind near a pet summons it instead of dismissing it.
+	allowDismissing = true
+	#
+	#If true, taking damage cancels any in-progress summon/dismiss hold (mirrors vanilla bow-draw / eating interrupt).
+	cancelHoldOnDamage = true

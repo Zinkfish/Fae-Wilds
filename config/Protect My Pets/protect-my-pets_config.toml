@@ -1,0 +1,8 @@
+#A list of tags or registry names of the entities that players can add the Golden Tag to.
+taggableEntities = ["minecraft:cow", "minecraft:sheep", "minecraft:pig", "minecraft:chicken", "minecraft:horse", "minecraft:donkey", "minecraft:mule", "minecraft:llama", "minecraft:cat", "minecraft:wolf", "minecraft:fox", "minecraft:rabbit", "minecraft:goat", "minecraft:bee", "minecraft:zombie_horse", "minecraft:trader_llama", "minecraft:allay", "minecraft:axolotl", "minecraft:dolphin", "minecraft:squid", "minecraft:glow_squid", "minecraft:turtle", "minecraft:frog", "minecraft:camel", "#minecraft:can_equip_saddle"]
+#Durability the Golden Tag has before it breaks.
+# Default: 1500.0
+# Range: 1.0 ~ 1.7976931348623157E308
+goldenTagDurability = 5000.0
+#If entities with the Golden Tag should emit particles.
+showParticles = false

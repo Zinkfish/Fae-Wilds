@@ -24,13 +24,13 @@
 	villager_feeding_pigeons_only_nitwits = true
 	#Cat will hunt and kill pigeons.
 	#Default: true
-	hunted_by_cat = true
+	hunted_by_cat = false
 	#Ocelot will hunt and kill pigeons.
 	#Default: true
-	hunted_by_ocelot = true
+	hunted_by_ocelot = false
 	#Fox will hunt and kill pigeons.
 	#Default: true
-	hunted_by_fox = true
+	hunted_by_fox = false
 	#Pigeon will convert into a Charred Pigeon when it stays in the ultrawarm dimension for some time.
 	#Default: true
 	convert_into_charred = true
@@ -53,11 +53,11 @@
 	#Speed (in blocks per second) while in traveling (background) phases of a delivery.
 	# Default: 25.0
 	# Range: 0.1 ~ 9999.0
-	delivery_travel_speed = 25.0
+	delivery_travel_speed = 100.0
 	#Time (in ticks) for which Pigeon will be tired after finishing a delivery.
 	# Default: 6000
 	# Range: > 0
-	ticks_tired_after_delivery = 6000
+	ticks_tired_after_delivery = 1200
 
 [charred_pigeon]
 	#Charred Pigeons can spawn naturally in '#envelope:allows_charred_pigeon_spawns' biomes.
@@ -113,11 +113,11 @@
 	#Chance of waste level increasing when pigeon exits the block.
 	# Default: 0.2
 	# Range: 0.0 ~ 1.0
-	waste_level_increase_chance = 0.2
+	waste_level_increase_chance = 0.0
 	#Chance of waste level increasing when pigeon exits the block, if it was tired (finished a delivery before resting in a Pigeonhole).
 	# Default: 1.0
 	# Range: 0.0 ~ 1.0
-	waste_level_increase_chance_after_delivery = 1.0
+	waste_level_increase_chance_after_delivery = 0.0
 	#Waste from Pigeonhole can be scooped with dispenser that has a shovel (#envelope:waste_scoopable).
 	# Default: true.
 	dispenser_waste_scooping = true
@@ -191,7 +191,7 @@
 	#Chance to evade damage while delivering. `#envelope:bypasses_courier_delivery_evasion` tag can be used to control which damage types will not be affected.
 	# Default: 0.0
 	# Range: 0.0 ~ 1.0
-	courier_damage_evasion_chance = 0.0
+	courier_damage_evasion_chance = 1.0
 
 [payback]
 	#'Short' payback request duration (in minutes).
@@ -215,7 +215,7 @@
 	[service_addresses.cloud_depository]
 		#Cloud Depository accepts mail into storage. Setting this to 'false' will prevent the depository from accepting items and requests and hide the address from Address Tag and JEI
 		#Default: true
-		enabled = true
+		enabled = false
 		#Cloud Depository only serves players.
 		#Default: true
 		only_players = true
