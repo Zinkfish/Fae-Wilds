@@ -1,4 +1,3 @@
 [
-  {"version":2},
-  {"recipe":["minecraft:dyeing_supplementaries_quiver_with_white",{"group":"dyeing_white","category":"misc","result":{"id":"supplementaries:quiver","count":1,"components":{"minecraft:dyed_color":{"rgb":16383998}}},"ingredients":[{"item":"supplementaries:quiver"},{"item":"minecraft:white_dye"}],"type":"minecraft:crafting_shapeless"}],"recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+  {"version":2}
 ]

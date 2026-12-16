@@ -4,14 +4,14 @@ layout-meta {
   identifier = %fancymenu:universal_layout%
   render_custom_elements_behind_vanilla = true
   last_edited_time = 1797449391728
-  is_enabled = false
+  is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
   universal_layout_blacklist = title_screen;select_world_screen;join_multiplayer_screen;pause_screen;
-  [loading_requirement_container_meta:00d9b818-a557-4dac-9b4c-19a409bdedb8-1797450689635] = [groups:][instances:]
+  [loading_requirement_container_meta:b657437a-c6d4-4d9f-9396-26b6f3f987da-1797455019244] = [groups:][instances:]
 }
 
 menu_background {
