@@ -1,13 +1,13 @@
 [
   {"version":1},
+  {"ingredient":{"id":"caverns_and_chasms:zirconia"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"herbalbrews:herbal_infusion"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:tether_potion","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:strong_low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"everycomp:abnww/bloomingnature/chiseled_aspen_bookshelf"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"supplementaries:quiver"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:spyglass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"recipe":"furniture:oak_grandfather_clock","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
   {"ingredient":{"id":"furniture:oak_grandfather_clock"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"everycomp:abnww/natures_spirit/trapped_aspen_chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"everycomp:abnww/bloomingnature/aspen_beehive"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:acacia_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:zirconia"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:zirconia_block"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"everycomp:abnww/bloomingnature/aspen_beehive"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
