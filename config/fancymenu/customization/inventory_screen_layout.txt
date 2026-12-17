@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = inventory_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797450689602
+  last_edited_time = 1797514998230
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:3f301114-8d84-4536-9f00-ab11e82547b9-1797450651807] = [groups:][instances:]
+  [loading_requirement_container_meta:88c64882-3ce9-4407-a7c6-5196974574e4-1797514550176] = [groups:][instances:]
 }
 
 menu_background {

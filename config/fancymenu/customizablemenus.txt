@@ -141,9 +141,9 @@ net.minecraft.client.gui.screens.DisconnectedScreen {
 net.minecraft.client.gui.screens.ReceivingLevelScreen {
 }
 
-net.minecraft.client.gui.screens.inventory.InventoryScreen {
+net.minecraft.client.gui.screens.LevelLoadingScreen {
 }
 
-net.minecraft.client.gui.screens.LevelLoadingScreen {
+net.minecraft.client.gui.screens.inventory.InventoryScreen {
 }
 

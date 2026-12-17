@@ -1,3 +1,4 @@
 [
-  {"version":2}
+  {"version":2},
+  {"ingredient":{"id":"everycomp:abnww/bloomingnature/aspen_beehive"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
