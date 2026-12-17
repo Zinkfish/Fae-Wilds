@@ -9,3 +9,7 @@
 !scripts/
 !schematics/
 !streamsreflowing/
+
+config/sodium-options.json
+config/sodium-extra-options.json
+config/sodium-fingerprint.json
