@@ -4,7 +4,6 @@
 !config/
 !defaultconfigs/
 !fancymenu_data/
-!moonlight-global-datapacks/
 !resourcepacks/
 !scripts/
 !schematics/
@@ -13,3 +12,7 @@
 config/sodium-options.json
 config/sodium-extra-options.json
 config/sodium-fingerprint.json
+
+!.gitattributes
+resourcepacks/clutternomore/
+*.bak
