@@ -1,0 +1,7 @@
+{
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:wind_charge", "count": 4}}],
+    "2": [{"item_cost": {"item": "create:fluid_tank", "count": 4}}],
+    "3": [{"item_cost": {"item": "create:smart_fluid_pipe", "count": 2}}]
+  }
+}

@@ -38,10 +38,12 @@
   "firstPersonModelHideEnabled": true,
   "firstPersonModelHidePitch": 60.0,
   "itemBlacklist": [
+    "minecraft:*_sword",
     "musketmod",
     "fight_club"
   ],
   "blacklistApplyDualHanded": {
+    "minecraft:*_sword": true,
     "musketmod": true,
     "fight_club": true
   },

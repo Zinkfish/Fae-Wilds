@@ -1,0 +1,7 @@
+{
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:arrow", "count": 32}}],
+    "2": [{"item_cost": {"item": "species:coil", "count": 8}}],
+    "3": [{"item_cost": {"item": "species:youth_potion", "count": 1}}]
+  }
+}

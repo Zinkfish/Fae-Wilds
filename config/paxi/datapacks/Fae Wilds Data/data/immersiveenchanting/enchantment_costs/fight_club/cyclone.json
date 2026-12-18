@@ -1,0 +1,7 @@
+{
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:nautilus_shell", "count": 1}}],
+    "2": [{"item_cost": {"item": "create:whisk", "count": 4}}],
+    "3": [{"item_cost": {"item": "create:crushing_wheel", "count": 4}}]
+  }
+}

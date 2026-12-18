@@ -3,15 +3,15 @@ type = fancymenu_layout
 layout-meta {
   identifier = %fancymenu:universal_layout%
   render_custom_elements_behind_vanilla = true
-  last_edited_time = 1797514569221
+  last_edited_time = 1797537650758
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  universal_layout_blacklist = title_screen;select_world_screen;join_multiplayer_screen;pause_screen;inventory_screen;
-  [loading_requirement_container_meta:27916586-e986-43ca-898c-35489d04cd10-1797514550199] = [groups:][instances:]
+  universal_layout_blacklist = title_screen;select_world_screen;join_multiplayer_screen;pause_screen;inventory_screen;creative_mode_inventory_screen;top.theillusivec4.curios.client.gui.CuriosScreen;lain.mods.cos.impl.client.gui.GuiCosArmorInventory;me.alfie.immersiveenchanting.gui.EnchantingTableScreen;
+  [loading_requirement_container_meta:773bd613-7f7a-4d96-8978-6de0fbb67696-1797537639580] = [groups:][instances:]
 }
 
 menu_background {

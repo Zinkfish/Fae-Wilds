@@ -1,0 +1,7 @@
+{
+  "levels": {
+    "1": [{"item_cost": {"item": "galosphere:palladium_ingot", "count": 4}}],
+    "2": [{"item_cost": {"item": "galosphere:monstrometer", "count": 1}}],
+    "3": [{"item_cost": {"item": "galosphere:cured_membrane", "count": 2}}]
+  }
+}

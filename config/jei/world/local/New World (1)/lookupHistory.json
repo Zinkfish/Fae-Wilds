@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"caverns_and_chasms:zirconia"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"herbalbrews:herbal_infusion"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:tether_potion","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:strong_low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"everycomp:abnww/bloomingnature/chiseled_aspen_bookshelf"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"supplementaries:quiver"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:spyglass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"furniture:oak_grandfather_clock","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"ingredient":{"id":"furniture:oak_grandfather_clock"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"everycomp:abnww/natures_spirit/trapped_aspen_chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"everycomp:abnww/bloomingnature/aspen_beehive"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"caverns_and_chasms:conceal\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:brush","components":"{\"minecraft:enchantments\":{levels:{\"galosphere:sifting\":3,\"minecraft:unbreaking\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"supplementaries:carousel\":1}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:splash_potion","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:splash_potion","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:strong_low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:lingering_potion","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:strong_low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:tipped_arrow","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:strong_low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_armor:moon_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"alpinewhispers:fairy_lights"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"species:ricoshield"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
