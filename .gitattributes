@@ -1,2 +1,4 @@
 config/fancymenu/*.txt text eol=lf
 config/fancymenu/**/*.txt text eol=lf
+*.bat text eol=crlf
+*.sh text eol=lf

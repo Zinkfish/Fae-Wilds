@@ -8,11 +8,12 @@
 !scripts/
 !schematics/
 !streamsreflowing/
+!.gitattributes
 
 config/sodium-options.json
 config/sodium-extra-options.json
 config/sodium-fingerprint.json
-
-!.gitattributes
 resourcepacks/clutternomore/
 *.bak
+!generate_modlist(Linux).sh
+!generate_modlist(Windows).bat
