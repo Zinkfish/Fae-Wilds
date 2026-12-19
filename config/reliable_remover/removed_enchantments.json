@@ -1,4 +1,4 @@
 {
   "action": "remove_enchantment",
-  "enchantments": ["betterend:end_veil", "betterend:resonance", "caverns_and_chasms:extending", "combat_roll:acrobat", "combat_roll:longfooted", "combat_roll:multi_roll", "enderscape:rebound", "enderscape:transdimensional", "species:quick_crank"]
+  "enchantments": ["betterend:end_veil", "betterend:resonance", "caverns_and_chasms:extending", "enderscape:rebound", "enderscape:transdimensional", "species:quick_crank"]
 }

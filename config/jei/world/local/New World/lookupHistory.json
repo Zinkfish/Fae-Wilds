@@ -1,5 +1,7 @@
 [
   {"version":1},
+  {"ingredient":{"id":"ribbits:giant_lilypad"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"species:wicked_wax"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"betterend:raw_amber"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"betterend:amber_gem"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"naturalist:mammoth_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},

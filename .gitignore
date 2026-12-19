@@ -9,7 +9,7 @@
 !schematics/
 !streamsreflowing/
 !.gitattributes
-
+!modlist.txt
 config/sodium-options.json
 config/sodium-extra-options.json
 config/sodium-fingerprint.json

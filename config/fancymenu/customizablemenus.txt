@@ -147,9 +147,6 @@ net.minecraft.client.gui.screens.LevelLoadingScreen {
 net.minecraft.client.gui.screens.inventory.InventoryScreen {
 }
 
-net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen {
-}
-
 top.theillusivec4.curios.client.gui.CuriosScreen {
 }
 
