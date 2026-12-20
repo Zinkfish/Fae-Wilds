@@ -203,6 +203,11 @@
             "operation": "ADDITION"
         },
         {
+            "attribute": "attributecore:stealth",
+            "value": 0.2,
+            "operation": "ADDITION"
+        },
+        {
             "attribute": "attributecore:extra_jumps",
             "value": 0.5,
             "operation": "ADDITION"
@@ -245,6 +250,11 @@
         {
             "attribute": "minecraft:generic.movement_speed",
             "value": 0.0075,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:stealth",
+            "value": 0.2,
             "operation": "ADDITION"
         },
         {
@@ -293,6 +303,11 @@
             "operation": "ADDITION"
         },
         {
+            "attribute": "attributecore:stealth",
+            "value": 0.2,
+            "operation": "ADDITION"
+        },
+        {
             "attribute": "attributecore:extra_jumps",
             "value": 0.5,
             "operation": "ADDITION"
@@ -335,6 +350,11 @@
         {
             "attribute": "minecraft:generic.movement_speed",
             "value": 0.0075,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:stealth",
+            "value": 0.2,
             "operation": "ADDITION"
         },
         {

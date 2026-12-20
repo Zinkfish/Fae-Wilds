@@ -13,7 +13,7 @@ shield_bash = true
 # Shields only block within their blocking angle (weapons/base/shield.json) instead of vanilla's 180 degrees. Default: true
 narrow_shield_angle = true
 # Longswords attack slower while anything is in the offhand. Default: true
-longsword_offhand_penalty = true
+longsword_offhand_penalty = false
 # Longswords can't land normal critical hits. Default: true
 longsword_no_crits = true
 # Spears and tridents crit only on charged hits: every charge hit plays the crit effects (no extra damage), and normal jump crits are off. Default: true
