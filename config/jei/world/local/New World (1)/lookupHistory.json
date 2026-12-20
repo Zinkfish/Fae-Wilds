@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"caverns_and_chasms:silver_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"galosphere:sterling_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:crystalite_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:ender_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:terminite_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:thallasium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:end_stone_smelter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:terminite_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:thallasium_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:crystalite_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"betterend:crystalite_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_armor:golden_horns_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_armor:golden_horns_chestplate","components":"{\"minecraft:dyed_color\":{rgb:16383998}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_armor:golden_horns_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:warped_roots"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_armor:eclipse_soldier_leggings"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"onlyhammersandexcavators:netherite_excavator"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:ancient_debris"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:shield","components":"{\"minecraft:damage\":34}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:silver_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
