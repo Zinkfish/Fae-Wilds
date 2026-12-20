@@ -40,7 +40,7 @@
 
 	[blocks.fragile_stone]
 		#If ores next to or within Fragile Stone and Deepslate fall when the neighbor blocks crumble
-		"Fragile stone collapses ores" = true
+		"Fragile stone collapses ores" = false
 
 [items]
 	#If items like Ingots, Bricks, Coal, and Charcoal can be placed
@@ -53,9 +53,9 @@
 
 [tweaks]
 	#Chainmail armor increases the user's attack damage
-	"Chainmail armor increases damage" = true
+	"Chainmail armor increases damage" = false
 	#Golden armor increases the user's movement speed
-	"Golden armor increases speed" = true
+	"Golden armor increases speed" = false
 
 	[tweaks.rails]
 		#Rails can be placed in the direction you're looking at by clicking on another rail, similar to scaffolding
@@ -75,4 +75,4 @@
 		#This prevents Trial Chambers from giving access to insane amounts of Copper Ingots and gives them a more gloomy vibe
 		"Trial Chambers repalette" = true
 		#If Trial Tokens should be given instead of miscellaneous loot from Trial Spawners
-		"Trial Tokens" = true
+		"Trial Tokens" = false

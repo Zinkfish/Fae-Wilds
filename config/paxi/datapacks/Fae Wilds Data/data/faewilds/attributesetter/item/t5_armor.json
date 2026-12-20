@@ -1,0 +1,536 @@
+{
+    "minecraft:netherite_helmet": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 5 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 5.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.1,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0.15,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "attributecore:physical_damage_percent",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.5,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:netherite_chestplate": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 5 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 8,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 5.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.1,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0.15,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "attributecore:physical_damage_percent",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.5,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:netherite_leggings": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 5 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 6,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 5.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.1,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0.15,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "attributecore:physical_damage_percent",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.5,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:netherite_boots": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 5 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 5.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.1,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0.15,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "attributecore:physical_damage_percent",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.5,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:aeternium_helmet": [
+        {
+            "operation": "durability",
+            "value": 407
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 5 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 5,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.1,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.0075,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:extra_jumps",
+            "value": 0.5,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:aeternium_chestplate": [
+        {
+            "operation": "durability",
+            "value": 592
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 5 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 8,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 5,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.1,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.0075,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:extra_jumps",
+            "value": 0.5,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:aeternium_leggings": [
+        {
+            "operation": "durability",
+            "value": 555
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 5 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 6,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 5,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.1,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.0075,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:extra_jumps",
+            "value": 0.5,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:aeternium_boots": [
+        {
+            "operation": "durability",
+            "value": 481
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 5 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 5,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.1,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.0075,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:extra_jumps",
+            "value": 0.5,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:crystalite_helmet": [
+        {
+            "operation": "durability",
+            "value": 407
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 5 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "betterend:generic.blindness_resistence",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.2,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.25,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "caverns_and_chasms:experience_boost",
+            "value": 0.25,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:magic_damage_percent",
+            "value": 0.125,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_absorption_chance",
+            "value": 0.25,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:crystalite_chestplate": [
+        {
+            "operation": "durability",
+            "value": 592
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 5 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 8,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.2,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.25,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "caverns_and_chasms:experience_boost",
+            "value": 0.25,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:magic_damage_percent",
+            "value": 0.125,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_absorption_chance",
+            "value": 0.25,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:crystalite_leggings": [
+        {
+            "operation": "durability",
+            "value": 555
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 5 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 6,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.2,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.25,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "caverns_and_chasms:experience_boost",
+            "value": 0.25,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:magic_damage_percent",
+            "value": 0.125,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_absorption_chance",
+            "value": 0.25,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:crystalite_boots": [
+        {
+            "operation": "durability",
+            "value": 481
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 5 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.2,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.25,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "caverns_and_chasms:experience_boost",
+            "value": 0.25,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:magic_damage_percent",
+            "value": 0.125,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_absorption_chance",
+            "value": 0.25,
+            "operation": "ADDITION"
+        }
+    ]
+}

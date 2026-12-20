@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"caverns_and_chasms:conceal\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:brush","components":"{\"minecraft:enchantments\":{levels:{\"galosphere:sifting\":3,\"minecraft:unbreaking\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"supplementaries:carousel\":1}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:splash_potion","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:splash_potion","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:strong_low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:lingering_potion","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:strong_low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:tipped_arrow","components":"{\"minecraft:potion_contents\":{potion:\"enderscape:strong_low_gravity\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"fantasy_armor:moon_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"alpinewhispers:fairy_lights"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"species:ricoshield"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"caverns_and_chasms:silver_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"galosphere:sterling_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:crystalite_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:ender_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:terminite_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:thallasium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:end_stone_smelter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:terminite_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:thallasium_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:crystalite_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

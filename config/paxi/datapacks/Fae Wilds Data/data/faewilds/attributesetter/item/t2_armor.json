@@ -1,0 +1,306 @@
+{
+    "minecraft:iron_helmet": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 2 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.025,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:iron_chestplate": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 2 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 6,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.025,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:iron_leggings": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 2 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 5,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.025,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:iron_boots": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 2 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.025,
+            "operation": "ADDITION"
+        }
+    ],
+    "galosphere:sterling_helmet": [
+        {
+            "operation": "durability",
+            "value": 165
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 2 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "galosphere:illager_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 2,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.025,
+            "operation": "ADDITION"
+        }
+    ],
+    "galosphere:sterling_chestplate": [
+        {
+            "operation": "durability",
+            "value": 240
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 2 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 6,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "galosphere:illager_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 2,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.025,
+            "operation": "ADDITION"
+        }
+    ],
+    "galosphere:sterling_leggings": [
+        {
+            "operation": "durability",
+            "value": 225
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 2 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 5,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "galosphere:illager_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 2,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.025,
+            "operation": "ADDITION"
+        }
+    ],
+    "galosphere:sterling_boots": [
+        {
+            "operation": "durability",
+            "value": 195
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 2 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "galosphere:illager_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 2,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.025,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:golden_helmet": [
+        {
+            "operation": "durability",
+            "value": 165
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 2 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.08,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.0625,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:golden_chestplate": [
+        {
+            "operation": "durability",
+            "value": 240
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 2 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 6,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.08,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.0625,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:golden_leggings": [
+        {
+            "operation": "durability",
+            "value": 225
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 2 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 5,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.08,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.0625,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:golden_boots": [
+        {
+            "operation": "durability",
+            "value": 195
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 2 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.08,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.0625,
+            "operation": "ADDITION"
+        }
+    ]
+}

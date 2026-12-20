@@ -1,0 +1,406 @@
+{
+    "caverns_and_chasms:silver_helmet": [
+        {
+            "operation": "durability",
+            "value": 363
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 3 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 3.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0.05,
+            "operation": "BASE"
+        }
+    ],
+    "caverns_and_chasms:silver_chestplate": [
+        {
+            "operation": "durability",
+            "value": 528
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 3 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 6,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 3.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0.05,
+            "operation": "BASE"
+        }
+    ],
+    "caverns_and_chasms:silver_leggings": [
+        {
+            "operation": "durability",
+            "value": 495
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 3 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 5,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 3.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0.05,
+            "operation": "BASE"
+        }
+    ],
+    "caverns_and_chasms:silver_boots": [
+        {
+            "operation": "durability",
+            "value": 429
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 3 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 3.0,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:incoming_healing",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0.05,
+            "operation": "BASE"
+        }
+    ],
+    "minecraft:diamond_helmet": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 3 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 3,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.0025,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:diamond_chestplate": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 3 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 6,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 3,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.0025,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:diamond_leggings": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 3 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 5,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 3,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.0025,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:diamond_boots": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 3 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 3,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:draw_speed",
+            "value": 0.05,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.0025,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:thallasium_helmet": [
+        {
+            "operation": "durability",
+            "value": 363
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 3 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.12,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.125,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "caverns_and_chasms:experience_boost",
+            "value": 0.0825,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:thallasium_chestplate": [
+        {
+            "operation": "durability",
+            "value": 528    
+        },  
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 3 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 6,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.12,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.125,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "caverns_and_chasms:experience_boost",
+            "value": 0.0825,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:thallasium_leggings": [
+        {
+            "operation": "durability",
+            "value": 495
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 3 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 5,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.12,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.125,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "caverns_and_chasms:experience_boost",
+            "value": 0.0825,
+            "operation": "ADDITION"
+        }
+    ],
+    "betterend:thallasium_boots": [
+        {
+            "operation": "durability",
+            "value": 429
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 3 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.armor_toughness",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.12,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "attributecore:buff_duration",
+            "value": 0.125,
+            "operation": "ADDITION"
+        },
+        {
+            "attribute": "caverns_and_chasms:experience_boost",
+            "value": 0.0825,
+            "operation": "ADDITION"
+        }
+    ]
+}

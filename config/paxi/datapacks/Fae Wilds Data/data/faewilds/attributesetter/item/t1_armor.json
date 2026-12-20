@@ -1,0 +1,246 @@
+{
+    "caverns_and_chasms:copper_helmet": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 1 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 1.0,
+            "operation": "ADDITION"
+        }
+    ],
+    "caverns_and_chasms:copper_chestplate": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 1 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 1.0,
+            "operation": "ADDITION"
+        }
+    ],
+    "caverns_and_chasms:copper_leggings": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 1 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 1.0,
+            "operation": "ADDITION"
+        }
+    ],
+    "caverns_and_chasms:copper_boots": [
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§cTier 1 - Heavy Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "value": 0,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 1.0,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:chainmail_helmet": [
+        {
+            "operation": "durability",
+            "value": 616
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 1 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 1,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:chainmail_chestplate": [
+        {
+            "operation": "durability",
+            "value": 896
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 1 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 1,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:chainmail_leggings": [
+        {
+            "operation": "durability",
+            "value": 840
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 1 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 1,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:chainmail_boots": [
+        {
+            "operation": "durability",
+            "value": 728
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§aTier 1 - Nimble Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "combat_roll:recharge",
+            "value": 1,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:leather_helmet": [
+        {
+            "operation": "durability",
+            "value": 616
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 1 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.04,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:leather_chestplate": [
+        {
+            "operation": "durability",
+            "value": 896
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 1 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 3,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.04,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:leather_leggings": [
+        {
+            "operation": "durability",
+            "value": 840
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 1 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 2,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.04,
+            "operation": "ADDITION"
+        }
+    ],
+    "minecraft:leather_boots": [
+        {
+            "operation": "durability",
+            "value": 728
+        },
+        {
+            "operation": "tooltip_add",
+            "tooltip": "§bTier 1 - Mystic Armor"
+        },
+        {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "BASE"
+        },
+        {
+            "attribute": "caverns_and_chasms:magic_protection",
+            "value": 0.04,
+            "operation": "ADDITION"
+        }
+    ]
+}

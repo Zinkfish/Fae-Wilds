@@ -19,7 +19,7 @@ configVersion = 7
 	swim = false
 	#If 'true', the customPattern will be used, and riding anything matching it will toggle third person.
 	#Default: false
-	custom = false
+	custom = true
 	#If 'true', the ignorePattern will be used, and anything matching it will be ignored.
 	#Default: false
 	useIgnore = false
@@ -45,7 +45,7 @@ configVersion = 7
 	stickySwim = true
 	#Entity IDs that match this regular expression will be considered if the 'custom' option is enabled.
 	#Default: ^minecraft:(cow|chicken)$
-	customPattern = "^minecraft:(cow|chicken)$"
+	customPattern = "^create:seat"
 	#Entity IDs that match this regular expression will be ignored if the 'useIgnore' option is enabled.
 	#Default: ^examplemod:example$
 	ignorePattern = "^examplemod:example$"

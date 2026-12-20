@@ -6,7 +6,7 @@
   "swordBlockingCompat": true,
   "animationSpeed": 5.5,
   "enableMod": true,
-  "enableTuning": false,
+  "enableTuning": true,
   "disableResourcePackModelParts": false,
   "disableArmPhysics": false,
   "disableNativeItemPhysics": false,
