@@ -5,6 +5,19 @@
       "name": "Vespilan",
       "uniqueId": "90b526be-2122-4412-802a-196e069655bd"
     },
+    "time": 1797864065552,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/6JeARKHCON"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Vespilan",
+      "uniqueId": "90b526be-2122-4412-802a-196e069655bd"
+    },
     "time": 1796560575080,
     "type": "Profiler",
     "data": {

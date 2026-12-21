@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "join_game": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "function": "faewilds:spawn_in_end"
+  }
+}
