@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"enderscape:shadoline_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"fight_club:stone_longsword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"bloomingnature:cobbled_cragstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"fight_club:stone_dagger"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"ribbits:giant_lilypad"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"species:wicked_wax"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:raw_amber"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:amber_gem"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"naturalist:mammoth_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:blast_protection\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"minecraft:gold_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:ochrum"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:asurine"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:zinc_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:copper_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:veridium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:tin_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:silver_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:netherite_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"galosphere:palladium_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

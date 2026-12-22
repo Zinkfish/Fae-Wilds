@@ -38,13 +38,25 @@
   "firstPersonModelHideEnabled": true,
   "firstPersonModelHidePitch": 60.0,
   "itemBlacklist": [
+    "irons_artifice:six_shooter",
+    "irons_artifice:flintlock",
+    "irons_artifice:clockwork_rifle",
+    "irons_artifice:blunderbuss",
+    "irons_artifice:blackpowder_revolver",
+    "irons_artifice:arquebus",
+    "irons_artifice:musket",
     "minecraft:*_sword",
-    "musketmod",
     "fight_club"
   ],
   "blacklistApplyDualHanded": {
+    "irons_artifice:six_shooter": true,
+    "irons_artifice:flintlock": true,
+    "irons_artifice:clockwork_rifle": true,
+    "irons_artifice:blunderbuss": true,
+    "irons_artifice:blackpowder_revolver": true,
+    "irons_artifice:arquebus": true,
+    "irons_artifice:musket": true,
     "minecraft:*_sword": true,
-    "musketmod": true,
     "fight_club": true
   },
   "animationPackSelections": {},

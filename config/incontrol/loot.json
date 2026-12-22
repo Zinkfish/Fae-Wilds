@@ -1,0 +1,17 @@
+[
+    {
+        "mob": "minecraft:zombie",
+        "item": "minecraft:rotten_flesh",
+        "itemcount": "0-4/1-6/2-8"
+    },
+    {
+        "mob": "minecraft:skeleton",
+        "item": "minecraft:bone",
+        "itemcount": "0-4/1-6/2-8"
+    },
+    {
+        "mob": "minecraft:spider",
+        "item": "minecraft:spider_eye",
+        "itemcount": "0-4/1-6/2-8"
+    }
+]
