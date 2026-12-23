@@ -1,6 +1,6 @@
 {
   "levels": {
-    "1": [{"item_cost": {"item": "farm_and_charm:pitchfork", "count": 1}}],
-    "2": [{"item_cost": {"item": "create:extendo_grip", "count": 1}}]
+    "1": [{"item_cost": {"item": "farm_and_charm:pitchfork", "count": 1}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "create:extendo_grip", "count": 1}, "xp_levels": 2}]
   }
 }

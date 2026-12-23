@@ -1,6 +1,6 @@
 {
   "levels": {
-    "1": [{"item_cost": {"item": "species:werefang", "count": 8}}],
-    "2": [{"item_cost": {"item": "species:ricoshield", "count": 1}}]
+    "1": [{"item_cost": {"item": "species:werefang", "count": 8}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "species:ricoshield", "count": 1}, "xp_levels": 2}]
   }
 }

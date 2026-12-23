@@ -1,7 +1,7 @@
 {
   "levels": {
-    "1": [{"item_cost": {"item": "caverns_and_chasms:schist", "count": 8}}],
-    "2": [{"item_cost": {"item": "caverns_and_chasms:spinel", "count": 2}}],
-    "3": [{"item_cost": {"item": "caverns_and_chasms:bejeweled_apple", "count": 1}}]
+    "1": [{"item_cost": {"item": "caverns_and_chasms:schist", "count": 8}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "caverns_and_chasms:spinel", "count": 2}, "xp_levels": 2}],
+    "3": [{"item_cost": {"item": "caverns_and_chasms:bejeweled_apple", "count": 1}, "xp_levels": 3}]
   }
 }

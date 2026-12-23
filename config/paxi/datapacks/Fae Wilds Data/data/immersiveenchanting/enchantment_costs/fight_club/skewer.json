@@ -1,7 +1,7 @@
 {
   "levels": {
-    "1": [{"item_cost": {"item": "minecraft:warped_fungus_on_a_stick", "count": 1}}],
-    "2": [{"item_cost": {"item": "minecraft:pointed_dripstone", "count": 4}}],
-    "3": [{"item_cost": {"item": "galosphere:lumiere_shard", "count": 8}}]
+    "1": [{"item_cost": {"item": "minecraft:warped_fungus_on_a_stick", "count": 1}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "minecraft:pointed_dripstone", "count": 4}, "xp_levels": 2}],
+    "3": [{"item_cost": {"item": "galosphere:lumiere_shard", "count": 8}, "xp_levels": 3}]
   }
 }

@@ -46,6 +46,9 @@
 		[types.wood_type.caverns_and_chasms]
 			azalea = true
 
+		[types.wood_type.infernalexp]
+			luminous = true
+
 		[types.wood_type.betterend]
 			dragon_tree = true
 			end_lotus = true
@@ -57,9 +60,6 @@
 			pythadendron = true
 			tenanea = true
 			umbrella_tree = true
-
-		[types.wood_type.infernalexp]
-			luminous = true
 
 		[types.leaves_type.alpinewhispers]
 			arolla_pine = true

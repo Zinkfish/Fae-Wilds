@@ -1,7 +1,7 @@
 {
   "levels": {
-    "1": [{"item_cost": {"item": "minecraft:ender_pearl", "count": 8}}],
-    "2": [{"item_cost": {"item": "minecraft:ender_eye", "count": 8}}],
-    "3": [{"item_cost": {"item": "enderscape:nebulite", "count": 32}}]
+    "1": [{"item_cost": {"item": "minecraft:ender_pearl", "count": 8}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "minecraft:ender_eye", "count": 8}, "xp_levels": 2}],
+    "3": [{"item_cost": {"item": "enderscape:nebulite", "count": 32}, "xp_levels": 3}]
   }
 }

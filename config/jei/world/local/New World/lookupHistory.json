@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"minecraft:gold_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:ochrum"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:asurine"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:zinc_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:copper_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:veridium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:tin_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:silver_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:netherite_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"galosphere:palladium_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"supplementaries:bubble_blower","components":"{\"supplementaries:charges\":200}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"species:harpoon"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"species:ichor_bottle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"meadow:stove_tiles_wood"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"supplementaries:rope"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"supplementaries:rope_arrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"species:wicked_wax"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"species:wicked_dope"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:bejeweled_apple"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fight_club:generic/silver/dagger"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

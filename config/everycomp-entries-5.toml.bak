@@ -46,6 +46,21 @@
 		[types.wood_type.caverns_and_chasms]
 			azalea = true
 
+		[types.wood_type.betterend]
+			dragon_tree = true
+			end_lotus = true
+			helix_tree = true
+			jellyshroom = true
+			lacugrove = true
+			lucernia = true
+			mossy_glowshroom = true
+			pythadendron = true
+			tenanea = true
+			umbrella_tree = true
+
+		[types.wood_type.infernalexp]
+			luminous = true
+
 		[types.leaves_type.alpinewhispers]
 			arolla_pine = true
 
@@ -64,7 +79,7 @@
 			blooming_oak = true
 
 		[types.leaves_type.galosphere]
-			opal = true
+			opal = false
 
 		[types.leaves_type.meadow]
 			pine = true
@@ -108,6 +123,13 @@
 			mahogany = true
 			saxaul = true
 
+		[types.leaves_type.betterend]
+			dragon_tree = true
+			lacugrove = true
+			lucernia = true
+			pythadendron = true
+			tenanea = true
+
 		[types.lantern.enderscape]
 			bulb_lantern = true
 
@@ -147,15 +169,15 @@
 			waxed_weathered_copper_lantern = true
 			waxed_oxidized_copper_lantern = true
 
+		[types.lantern.infernalexp]
+			glowlight_lantern = true
+
 		[types.cake.natures_spirit]
-			cheese_block = true
+			cheese_block = false
 
 		[entries.wood_type.create]
-			window = true
-			window_pane = true
-
-		[entries.wood_type.farmersdelight]
-			cabinet = true
+			window = false
+			window_pane = false
 
 		[entries.wood_type.furniture]
 			shutter = true

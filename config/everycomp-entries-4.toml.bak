@@ -46,6 +46,9 @@
 		[types.wood_type.caverns_and_chasms]
 			azalea = true
 
+		[types.wood_type.infernalexp]
+			luminous = true
+
 		[types.leaves_type.alpinewhispers]
 			arolla_pine = true
 
@@ -146,6 +149,9 @@
 			waxed_exposed_copper_lantern = true
 			waxed_weathered_copper_lantern = true
 			waxed_oxidized_copper_lantern = true
+
+		[types.lantern.infernalexp]
+			glowlight_lantern = true
 
 		[types.cake.natures_spirit]
 			cheese_block = false

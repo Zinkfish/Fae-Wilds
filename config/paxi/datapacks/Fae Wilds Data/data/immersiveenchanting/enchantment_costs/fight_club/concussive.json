@@ -1,6 +1,6 @@
 {
   "levels": {
-    "1": [{"item_cost": {"item": "minecraft:wind_charge", "count": 4}}],
-    "2": [{"item_cost": {"item": "caverns_and_chasms:necromium_ingot", "count": 2}}]
+    "1": [{"item_cost": {"item": "minecraft:wind_charge", "count": 4}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "caverns_and_chasms:necromium_ingot", "count": 2}, "xp_levels": 2}]
   }
 }

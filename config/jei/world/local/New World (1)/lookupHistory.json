@@ -1,13 +1,13 @@
 [
   {"version":1},
+  {"ingredient":{"id":"icys-better-horses:upgraded_saddle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:netherite_horse_armor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:warped_wart_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"infernalexp:shroomlight_tear"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"supplementaries:flint_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:flint_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"croaks:blumelight_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"croaks:blue_shroomlight"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"galosphere:palladium_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:necromium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"fight_club:caverns_and_chasms/necromium/dagger","components":"{\"minecraft:damage\":1523}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"fight_club:caverns_and_chasms/necromium/dagger"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"spudaciousshops:shop_acacia_red"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"spudaciousshops:contract_scroll"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"spudaciousshops:hook_shop"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"spudaciousshops:crate_shop"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"caverns_and_chasms:necromium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
