@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"supplementaries:bubble_blower","components":"{\"supplementaries:charges\":200}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"species:harpoon"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"species:ichor_bottle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"meadow:stove_tiles_wood"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"supplementaries:rope"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"supplementaries:rope_arrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"species:wicked_wax"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"species:wicked_dope"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:bejeweled_apple"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"fight_club:generic/silver/dagger"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"naturalist:tooth"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:morsel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:birch_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hearth_and_timber:oak_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mobtowers:pale_grimstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mobtowers:seeping_grimstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mobtowers:tempered_grimstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:looting\":1}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:looting\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:looting\":2}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

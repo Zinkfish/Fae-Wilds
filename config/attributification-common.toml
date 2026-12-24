@@ -1,0 +1,5 @@
+#Debug settings
+[debug]
+	#Log level: NONE, ERRORS, WARNINGS (mapping problems, the default), ALL (every conversion)
+	#Allowed Values: NONE, ERRORS, WARNINGS, ALL
+	logLevel = "WARNINGS"

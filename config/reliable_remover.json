@@ -25,7 +25,6 @@
   "showJeiChatMessages": true,
   "reloadAfterRemoval": false,
   "blacklistedItems": [
-    "meadow:woodcutter",
     "wildernature:blunderbuss",
     "create:cart_assembler",
     "create:gantry_carriage",
@@ -122,6 +121,8 @@
     "irons_artifice:suppressor_attachment_modifier",
     "irons_lib:transmog_table",
     "irons_lib:player_statue",
-    "irons_artifice:blackpowder_revolver"
+    "irons_artifice:blackpowder_revolver",
+    "onlyscythe:stone_scythe",
+    "onlyscythe:wooden_scythe"
   ]
 }
