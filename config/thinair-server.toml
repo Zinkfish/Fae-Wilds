@@ -10,7 +10,7 @@ orangeAirStartY = -128
 #The entries must be in ascending order of height.
 #If a dimension doesn't have an entry here, it'll be assumed to be green everywhere.
 #NOTE: The orangeAirStartY setting above overrides the Overworld config.
-dimensions = ["minecraft:overworld=orange,0:green,128:yellow", "minecraft:the_nether=yellow", "minecraft:the_end=red"]
+dimensions = ["minecraft:the_nether=red"]
 #Air qualities at different heights in specific biomes.
 #Use the biome's resource location, the default air level, and optional height:airlevel pairs.
 #Entries use the same syntax as dimensions. A biome entry overrides the dimension profile.

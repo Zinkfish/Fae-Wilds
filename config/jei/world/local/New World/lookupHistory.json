@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"naturalist:tooth"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"naturalist:morsel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:birch_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"hearth_and_timber:oak_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"mobtowers:pale_grimstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"mobtowers:seeping_grimstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"mobtowers:tempered_grimstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:looting\":1}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:looting\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:looting\":2}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"species:smoke_bomb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"supplementaries:bomb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"galosphere:palladium_bomb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"galosphere:palladium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"supplementaries:cannonball"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"supplementaries:bomb_blue"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:schematicannon"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"supplementaries:cannon"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"galosphere:palladium_bomb","components":"{\"galosphere:explosion\":3}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"galosphere:combustion_table"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

@@ -49,6 +49,18 @@
 		[types.wood_type.infernalexp]
 			luminous = true
 
+		[types.wood_type.betterend]
+			dragon_tree = true
+			end_lotus = true
+			helix_tree = true
+			jellyshroom = true
+			lacugrove = true
+			lucernia = true
+			mossy_glowshroom = true
+			pythadendron = true
+			tenanea = true
+			umbrella_tree = true
+
 		[types.leaves_type.alpinewhispers]
 			arolla_pine = true
 
@@ -110,6 +122,13 @@
 			larch = true
 			mahogany = true
 			saxaul = true
+
+		[types.leaves_type.betterend]
+			dragon_tree = true
+			lacugrove = true
+			lucernia = true
+			pythadendron = true
+			tenanea = true
 
 		[types.lantern.enderscape]
 			bulb_lantern = true

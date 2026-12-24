@@ -22,8 +22,6 @@
 	extra_particles = true
 	#Makes slimeballs render in 3D (supplementaries only)
 	slimeball_3d = true
-	#Makes Environmental mud balls render in 3D (environmental only)
-	mudball_3d = false
 	#Makes ghast & blazes fireballs render in 3D
 	fireball_3d = true
 	#Makes ghast & blazes fireballs leave a trail of particles when moving

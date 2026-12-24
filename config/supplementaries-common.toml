@@ -46,7 +46,7 @@
 		#Allows all baby mobs to be captured by cages
 		cage_allow_all_babies = false
 		#Dynamically allows all small mobs inside cages depending on their hitbox size
-		cage_auto_detect = false
+		cage_auto_detect = true
 		#Makes it so all (hostile) mobs captured by cages and jars will be set to persistent so they won't despawn when released
 		persistent_mobs = false
 		#Health percentage under which mobs will be allowed to be captured by cages and jars. Leave at 100 to accept any health level
@@ -54,7 +54,7 @@
 		# Range: 1 ~ 100
 		health_threshold = 100
 		#When on, if a mob is tameable, it will only be capturable when tamed.
-		require_taming = true
+		require_taming = false
 
 	[functional.safe]
 		enabled = true

@@ -232,5 +232,8 @@
 			trapped_closet = true
 			ladder = true
 
+		[entries.wood_type.envelope]
+			pigeonhole = true
+
 		[entries.leaves_type.woodworks]
 			leaf_pile = true

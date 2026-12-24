@@ -1,4 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"betterend:mossy_glowshroom_bark"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"quark:stripped_spruce_post"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quark:spruce_post"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"protect_my_pets:golden_tag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderscape:nebulite_shards"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:flavolite_runed"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:crystal_shards"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderscape:nebulite_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderscape:nebulite"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderscape:mirestone_shadoline_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderscape:mirestone_nebulite_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
