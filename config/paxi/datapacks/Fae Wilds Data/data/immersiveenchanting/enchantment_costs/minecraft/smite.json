@@ -1,4 +1,5 @@
 {
+  "enabled": false,
   "levels": {
     "1": [{"item_cost": {"item": "minecraft:pointed_dripstone", "count": 1}, "xp_levels": 1}],
     "2": [{"item_cost": {"item": "minecraft:lightning_rod", "count": 1}, "xp_levels": 2}],

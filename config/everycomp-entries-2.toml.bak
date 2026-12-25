@@ -61,6 +61,11 @@
 			tenanea = true
 			umbrella_tree = true
 
+		[types.wood_type.quark]
+			azalea = true
+			ancient = true
+			blossom = true
+
 		[types.leaves_type.alpinewhispers]
 			arolla_pine = true
 
@@ -130,6 +135,14 @@
 			pythadendron = true
 			tenanea = true
 
+		[types.leaves_type.quark]
+			ancient = true
+			blue_blossom = true
+			lavender_blossom = true
+			orange_blossom = true
+			yellow_blossom = true
+			red_blossom = true
+
 		[types.lantern.enderscape]
 			bulb_lantern = true
 
@@ -172,7 +185,7 @@
 		[types.lantern.infernalexp]
 			glowlight_lantern = true
 
-		[types.lantern.thick_air]
+		[types.lantern.thinair]
 			safety_lantern = true
 
 		[types.cake.natures_spirit]
@@ -238,5 +251,20 @@
 		[entries.wood_type.envelope]
 			pigeonhole = true
 
+		[entries.wood_type.quark]
+			vertical_planks = true
+			chest = true
+			ladder = true
+			hollow_log = true
+			post = true
+			trapped_chest = true
+			bookshelf = true
+			stripped_post = true
+			vertical_slab = true
+
 		[entries.leaves_type.woodworks]
 			leaf_pile = true
+
+		[entries.leaves_type.quark]
+			hedge = true
+			leaf_carpet = true

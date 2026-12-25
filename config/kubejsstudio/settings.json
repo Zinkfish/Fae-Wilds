@@ -5,7 +5,7 @@
   "guiScaleCustom": 0.75,
   "uiFont": "kubejsstudio:jetbrains_mono",
   "editorFont": "kubejsstudio:jetbrains_mono",
-  "uiFontSize": 11,
+  "uiFontSize": 12,
   "editorFontSize": 9,
   "textShadow": false,
   "splitMode": "snap",

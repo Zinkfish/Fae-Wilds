@@ -172,6 +172,9 @@
 		[types.lantern.infernalexp]
 			glowlight_lantern = true
 
+		[types.lantern.thinair]
+			safety_lantern = true
+
 		[types.cake.natures_spirit]
 			cheese_block = false
 

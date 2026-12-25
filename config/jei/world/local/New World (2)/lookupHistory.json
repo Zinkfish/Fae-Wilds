@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"meadow:stove_tiles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enderscape:veradite"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enderscape:repulsive_magnia"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enderscape:raw_shadoline"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"quark:stripped_spruce_post"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"quark:spruce_post"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"protect_my_pets:golden_tag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enderscape:nebulite_shards"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:flavolite_runed"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:crystal_shards"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"createdeco:gold_coin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createdeco:gold_coinstack"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"faewilds:adventure_coin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"kubejs:adventure_coin_pouch"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"kubejs:adventure_coin_stack"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:totem_of_undying"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedcore:xp_still"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedcore:xp_bucket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:enchanted_golden_apple"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:eternal_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
