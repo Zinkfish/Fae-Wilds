@@ -1,5 +1,6 @@
 [
   {"version":1},
+  {"ingredient":{"id":"letsdoeverycompat:ldh/quark/blossom_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"icys-better-horses:upgraded_saddle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"caverns_and_chasms:netherite_horse_armor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:warped_wart_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -8,6 +9,5 @@
   {"ingredient":{"id":"caverns_and_chasms:flint_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"croaks:blumelight_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"croaks:blue_shroomlight"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"galosphere:palladium_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:necromium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"galosphere:palladium_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

@@ -1,6 +1,6 @@
 {
 	"dynamicOnLoad": true,
-	"ticksRevealed": 140,
+	"ticksRevealed": 200,
 	"animationMove": true,
 	"animationFade": true,
 	"animationSpeed": 2.0,

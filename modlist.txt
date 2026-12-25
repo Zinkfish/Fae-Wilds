@@ -7,6 +7,7 @@ atmospherics-2.6.9-mc-1.21.1.jar
 AttributeCore-neo-1.21.1_v2.5.0.jar
 attributefix-neoforge-1.21.1-21.1.3.jar
 attributesetter-2.3-neoforge.jar
+attributification-neoforge-2.1.2+1.21.1.jar
 autohud-8.13+1.21.1-neoforge.jar
 auto_third_person-neo-1.21.1-2.2.jar
 balm-neoforge-1.21.1-21.0.68.jar
@@ -16,10 +17,10 @@ better-advanced-tooltips-2101.1.0-build.5.jar
 bettercombat-neoforge-2.4.0+1.21.1.jar
 BetterEnd-21.0.42.jar
 bettermobcombat-neoforge-1.21.1-1.3.4.jar
+better_cloud_shadows-neoforge-1.21.1-1.4.4.jar
 biolith-neoforge-3.0.14.jar
 blueprint-1.21.1-8.2.0.jar
 bookshelf-neoforge-1.21.1-21.1.81.jar
-BridgingMod-2.6.2+1.21.1.neoforge-release.jar
 caelus-neoforge-7.0.1+1.21.1.jar
 caverns_and_chasms-1.21.1-3.0.1.jar
 charmofundying-neoforge-9.1.0+1.21.1.jar
@@ -73,11 +74,9 @@ fzzy_config-0.7.7+fix1+1.21+neoforge.jar
 Galosphere-1.21.1-1.5.5-NeoForge.jar
 geckolib-neoforge-1.21.1-4.9.6.jar
 hardcorerevival-neoforge-1.21.1-21.1.22.jar
-HotbarAutoFill-neoforge-1.21-1.21.4-1.1.0.jar
 icys-better-horses-2.1.8-neo-1.21.1.jar
 ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar
 infernalexp-neoforge-1.21.1-0.3.22.jar
-invtweaks-1.21.1-1.4.0.jar
 iris-neoforge-1.8.14-beta.1+mc1.21.1.jar
 irons_artifice-1.21.1-1.2.0.jar
 irons_lib-1.21.1-2.5.0.jar
@@ -107,7 +106,6 @@ letsdoeverycompat-neoforge-1.1.2.jar
 lithium-neoforge-0.15.4+mc1.21.1.jar
 lithostitched-1.8.1-neoforge-21.1.jar
 lmft-1.1.1+1.21.9-neoforge.jar
-mechtrowel-1.3.2.1.jar
 melody_neoforge_1.0.10_MC_1.21.jar
 mezz_config-1.21.1-neoforge-0.7.4-standalone.jar
 mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar
@@ -127,7 +125,6 @@ NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar
 NoChatRestrictions-NeoForge-MC1.21.11-v1.1.0.jar
 OctoLib-NEOFORGE-0.6.3.3+1.21.jar
 onlyhammersandexcavators-1.21.1-1.0.3.jar
-onlyscythe-neoforge-1.21.1-1.21.1-0.3.jar
 pantrywork-0.13.0.jar
 Paxi-1.21.1-NeoForge-5.1.3.jar
 personality-1.21.1-5.0.2.jar
@@ -142,6 +139,7 @@ protect_my_pets-1.2.0.jar
 punchy-3.2b-neoforge-1.21.1.jar
 punchy-moves-1.1-neoforge-1.21.1.jar
 puzzleslib-v21.1.66-mc1.21.1+neoforge.jar
+Quark-4.1-490.jar
 recipe_modification-neoforge-1.21.1-0.1.2.jar
 reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar
 reliable_recipes-3.9.1+1.21.1-neoforge.jar
@@ -165,13 +163,11 @@ spudaciousshops-1.10.3-neoforge-1.21.1.jar
 spyglass_improvements-1.5.7+mc1.21+neoforge.jar
 StreamsReflowing-1.21.1-neoforge-2.17.5.jar
 supplementaries-1.21.1-4.1.4-neoforge.jar
-tameclipticseasonsbridge-1.2.0.jar
 tectonic-3.0.28-neoforge-21.1.jar
 thinair-1.12.jar
 trashslot-neoforge-1.21.1-21.1.11.jar
 TreeChop-1.21.1-neoforge-0.19.3.jar
 trimmed-neo-1.21-3.0.0.jar
-TrueAdaptiveMusic-neoforge-2.10.1+1.21.1.jar
 uei-1.6.0-neoforge+1.21.1.jar
 universalenchants-v21.1.9-mc1.21.1+neoforge.jar
 vegan-mob-drops-4.10.jar
