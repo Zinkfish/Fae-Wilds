@@ -5,11 +5,9 @@
       "minecraft:ladder"
     ],
     "minecraft:bamboo_block": [
-      "quark:bamboo_post",
-      "quark:stripped_bamboo_post"
+      "quark:bamboo_post"
     ],
     "minecraft:stripped_bamboo_block": [
-      "quark:bamboo_post",
       "quark:stripped_bamboo_post"
     ],
     "/(?<ns>[^:]+):(?<stem>.+?)_planks/": [
@@ -54,8 +52,10 @@
       "/[^:]+:(?:.+/)?${stem}_dresser/",
       "/[^:]+:(?:.+/)?${stem}_wardrobe/"
     ],
-    "/(?<ns>[^:]+):(?:stripped_)?(?<stem>.+?)_(?:log|stem)/": [
-      "/[^:]+:(?:.+/)?${stem}_post/",
+    "/(?<ns>[^:]+):(?!.*stripped_)(?<stem>.+?)_(?:log|stem)/": [
+      "/[^:]+:(?:.+/)?${stem}_post/"
+    ],
+    "/(?<ns>[^:]+):stripped_(?<stem>.+?)_(?:log|stem)/": [
       "/[^:]+:(?:.+/)?stripped_${stem}_post/"
     ]
   },
