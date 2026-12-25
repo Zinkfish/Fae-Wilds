@@ -1,0 +1,92 @@
+{
+  "priority": 600,
+  "add": {
+    "minecraft:oak_planks": [
+      "minecraft:ladder"
+    ],
+    "minecraft:bamboo_block": [
+      "quark:bamboo_post",
+      "quark:stripped_bamboo_post"
+    ],
+    "minecraft:stripped_bamboo_block": [
+      "quark:bamboo_post",
+      "quark:stripped_bamboo_post"
+    ],
+    "/(?<ns>[^:]+):(?<stem>.+?)_planks/": [
+      "${ns}:${stem}_fence",
+      "${ns}:${stem}_fence_gate",
+      "${ns}:${stem}_door",
+      "${ns}:${stem}_trapdoor",
+      "${ns}:${stem}_pressure_plate",
+      "${ns}:${stem}_button",
+      "/[^:]+:(?:.+/)?${stem}_ladder/",
+      "/[^:]+:(?:.+/)?${stem}_boards/",
+      "/[^:]+:(?:.+/)?${stem}_beam/",
+      "/[^:]+:(?:.+/)?${stem}_board/",
+      "/[^:]+:(?:.+/)?${stem}_railing/",
+      "/[^:]+:(?:.+/)?${stem}_support/",
+      "/[^:]+:(?:.+/)?vertical_${stem}_planks/"
+    ],
+    "/(?<ns>[^:]+):(?<stem>(?!.*(?:hanging|wall)).+?)_sign/": [
+      "${ns}:${stem}_hanging_sign",
+      "supplementaries:way_sign_${stem}",
+      "supplementaries:${ns}/way_sign_${stem}"
+    ],
+    "/(?<ns>[^:]+):(?:.+/)?(?<stem>[^/]+?)_chair/": [
+      "/[^:]+:(?:.+/)?${stem}_lattice/",
+      "/[^:]+:(?:.+/)?${stem}_wine_rack_small/",
+      "/[^:]+:(?:.+/)?${stem}_wine_rack_mid/",
+      "/[^:]+:(?:.+/)?${stem}_wine_rack_big/",
+      "/[^:]+:(?:.+/)?${stem}_table/",
+      "/[^:]+:(?:.+/)?${stem}_big_table/",
+      "/[^:]+:(?:.+/)?${stem}_shutter/",
+      "/[^:]+:(?:.+/)?${stem}_bench/",
+      "/[^:]+:(?:.+/)?${stem}_desk_chair/",
+      "/[^:]+:(?:.+/)?${stem}_desk/",
+      "/[^:]+:(?:.+/)?${stem}_cheese_rack/",
+      "/[^:]+:(?:.+/)?${stem}_shelf/"
+    ],
+    "/(?<ns>[^:]+):(?:.+/)?(?<stem>(?!.*trapped)[^/]+?)_(?:chest|cabinet)/": [
+      "/[^:]+:(?:.+/)?${stem}_chest/",
+      "/[^:]+:(?:.+/)?${stem}_drawer/",
+      "/[^:]+:(?:.+/)?${stem}_cabinet/",
+      "/[^:]+:(?:.+/)?${stem}_barrel/",
+      "/[^:]+:(?:.+/)?${stem}_dresser/",
+      "/[^:]+:(?:.+/)?${stem}_wardrobe/"
+    ],
+    "/(?<ns>[^:]+):(?:stripped_)?(?<stem>.+?)_(?:log|stem)/": [
+      "/[^:]+:(?:.+/)?${stem}_post/",
+      "/[^:]+:(?:.+/)?stripped_${stem}_post/"
+    ]
+  },
+  "remove": {
+    "/.*natures_spirit.*/": [
+      "/.*bloomingnature.*/",
+      "/hearth_and_timber:.*/",
+      "/furniture:.*/"
+    ],
+    "/.*bloomingnature.*/": [
+      "/.*natures_spirit.*/",
+      "minecraft:cactus"
+    ],
+    "/[^:]+:.*natures_spirit.*/": [
+      "/[^:]+:.*bloomingnature.*/",
+      "/hearth_and_timber:.*/",
+      "/furniture:.*/"
+    ],
+    "/[^:]+:.*bloomingnature.*/": [
+      "/[^:]+:.*natures_spirit.*/"
+    ],
+    "/hearth_and_timber:.*/": [
+      "/.*natures_spirit.*/",
+      "/[^:]+:.*natures_spirit.*/"
+    ],
+    "/furniture:.*/": [
+      "/.*natures_spirit.*/",
+      "/[^:]+:.*natures_spirit.*/"
+    ],
+    "minecraft:cactus": [
+      "/.*bloomingnature.*/"
+    ]
+  }
+}
