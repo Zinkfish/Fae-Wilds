@@ -163,7 +163,7 @@
             "operation": "ADDITION"
         }
     ],
-    "betterend:aeternium_helmet": [
+    "caverns_and_chasms:necromium_helmet": [
         {
             "operation": "durability",
             "value": 407
@@ -213,7 +213,7 @@
             "operation": "ADDITION"
         }
     ],
-    "betterend:aeternium_chestplate": [
+    "caverns_and_chasms:necromium_chestplate": [
         {
             "operation": "durability",
             "value": 592
@@ -263,7 +263,7 @@
             "operation": "ADDITION"
         }
     ],
-    "betterend:aeternium_leggings": [
+    "caverns_and_chasms:necromium_leggings": [
         {
             "operation": "durability",
             "value": 555
@@ -313,7 +313,7 @@
             "operation": "ADDITION"
         }
     ],
-    "betterend:aeternium_boots": [
+    "caverns_and_chasms:necromium_boots": [
         {
             "operation": "durability",
             "value": 481

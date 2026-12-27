@@ -11,7 +11,7 @@
   "splitMode": "snap",
   "editorTextShadow": false,
   "lineNumbers": true,
-  "wordWrap": true,
+  "wordWrap": false,
   "inlineIcons": true,
   "autoCloseBrackets": true,
   "autoIndent": true,

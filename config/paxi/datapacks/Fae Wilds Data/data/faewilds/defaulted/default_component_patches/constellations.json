@@ -1,0 +1,13 @@
+{
+    "elements": [
+        "#faewilds:constellations"
+    ],
+    "patch_generators":  [
+          {
+              "generator": "defaulted:modify_enchantments",
+              "entries": {
+                  "minecraft:binding_curse": 1
+              }
+          }
+      ]
+}

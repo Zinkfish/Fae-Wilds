@@ -159,7 +159,7 @@
             "operation": "ADDITION"
         }
     ],
-    "caverns_and_chasms:necromium_helmet": [
+    "betterend:aeternium_helmet": [
         {
             "operation": "tooltip_add",
             "tooltip": "§aTier 4 - Nimble Armor"
@@ -195,7 +195,7 @@
             "operation": "ADDITION"
         }
     ],
-    "caverns_and_chasms:necromium_chestplate": [
+    "betterend:aeternium_chestplate": [
         {
             "operation": "tooltip_add",
             "tooltip": "§aTier 4 - Nimble Armor"
@@ -231,7 +231,7 @@
             "operation": "ADDITION"
         }
     ],
-    "caverns_and_chasms:necromium_leggings": [
+    "betterend:aeternium_leggings": [
         {
             "operation": "tooltip_add",
             "tooltip": "§aTier 4 - Nimble Armor"
@@ -267,7 +267,7 @@
             "operation": "ADDITION"
         }
     ],
-    "caverns_and_chasms:necromium_boots": [
+    "betterend:aeternium_boots": [
         {
             "operation": "tooltip_add",
             "tooltip": "§aTier 4 - Nimble Armor"

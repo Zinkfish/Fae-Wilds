@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"createdeco:gold_coin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"createdeco:gold_coinstack"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"faewilds:adventure_coin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"kubejs:adventure_coin_pouch"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"kubejs:adventure_coin_stack"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:totem_of_undying"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"sophisticatedcore:xp_still"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"sophisticatedcore:xp_bucket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:enchanted_golden_apple"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"betterend:eternal_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"caverns_and_chasms:blunt_arrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:dragon_tree_log"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"letsdoeverycompat:ldh/betterend/dragon_tree_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:glowing_bulb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderscape:ripe_flanger_berry_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:magma_cube_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:verdant_froglight"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:emerald_lamp"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderscape:void_shale"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:cupric_torch"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

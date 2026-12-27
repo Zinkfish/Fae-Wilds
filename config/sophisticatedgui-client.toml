@@ -1,0 +1,63 @@
+#Vertical Y-axis offset (in pixels) for the Sophisticated GUI backpack panel.
+#Positive values move the interface further down; negative values move it up.
+#Overridden when Mod Support options are active. [Default: 0]
+# Default: 0
+# Range: -200 ~ 200
+verticalOffset = 0
+#Horizontal X-axis offset (in pixels) for the Sophisticated GUI backpack panel.
+#Negative values move the interface left; positive values move it right. [Default: 0]
+# Default: 0
+# Range: -200 ~ 200
+horizontalOffset = 0
+
+[settings]
+	#Enable legacy page-by-page navigation (< 1/2 > buttons) instead of the default scrolling view.
+	#[LEGACY FEATURE - Default: false]
+	enableLegacyPagination = false
+	#Enable scrolling with the mouse wheel over the backpack panel to scroll slot rows or pages.
+	enableSlotScroll = true
+	#Enable scrolling with the mouse wheel over the backpack button to switch active backpack.
+	enableBackpackScroll = true
+	#Automatically open the backpack panel when opening a supported container (when rememberToggleState is off or no session state exists). [Default: false]
+	openByDefault = false
+	#Remember whether the backpack panel was open or closed across container screens. [Default: true]
+	rememberToggleState = true
+	#Remember the selected backpack across container screens. [Default: true]
+	rememberActiveBackpack = true
+	#When the backpack panel is open, Shift+Clicking items in containers sends them to the backpack first before falling back to player inventory. [Default: true]
+	shiftClickContainerToBackpack = true
+	#Enable smooth open/close panel slide animation. [Default: true]
+	enableSmoothAnimation = true
+	#Show a green/red open/closed indicator bar centered on top of the backpack toggle button. [Default: false]
+	showToggleStateIndicator = false
+	#Also enable the backpack button and panel in the survival player inventory screen. [Default: false]
+	enableInPlayerInventory = false
+
+#Supported Mods:
+#- With toggle: EMI (EMI Support: SOPHISTICATED_GUI / EMI)
+#- Supported (no toggle): Sophisticated Storage, Curios API, Accessories, Easy Anvils, Easy Magic, Visual Workbench, Mouse Tweaks, Obscure Tooltips
+#- Required dependencies: Sophisticated Core, Sophisticated Backpacks
+[mod_support]
+	#EMI Support:
+	#SOPHISTICATED_GUI = Prioritizes the Sophisticated GUI interface. [Default]
+	#EMI = Prioritizes the EMI interface.
+	#Allowed Values: SOPHISTICATED_GUI, EMI
+	emiSupport = "SOPHISTICATED_GUI"
+
+[experimental]
+	#Enables an experimental left column for backpack upgrade slots.
+	#[EXPERIMENTAL FEATURE - Default: false]
+	enableUpgradeSlots = false
+	#Enables experimental footer buttons below the backpack grid for quick deposit/restock and opening configuration (temporarily uses the base backpack texture for all colors).
+	#[EXPERIMENTAL FEATURE - Default: false]
+	enableQuickActions = false
+
+[state]
+	#Internal persisted sort direction (true = ascending, false = descending).
+	sortAscending = true
+	#Internal persisted backpack panel open/closed state when rememberToggleState is enabled.
+	lastPanelOpen = false
+	#Internal flag tracking whether the user has explicitly toggled the panel state.
+	hasPersistedPanelState = false
+	#Internal persisted active backpack locator key when rememberActiveBackpack is enabled.
+	lastBackpackKey = ""

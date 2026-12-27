@@ -1,7 +1,7 @@
 {
   "cloudShadows": true,
   "affectedByLights": true,
-  "cloudShadowStrength": 1.0,
+  "cloudShadowStrength": 0.9,
   "cloudShadowSoftness": 0,
   "matchCloudRenderDistance": false,
   "cloudShadowDistance": 1088,

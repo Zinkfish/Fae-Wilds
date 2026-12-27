@@ -66,6 +66,10 @@
 			ancient = true
 			blossom = true
 
+		[types.wood_type.hexalia]
+			cottonwood = true
+			willow = true
+
 		[types.leaves_type.alpinewhispers]
 			arolla_pine = true
 
@@ -143,6 +147,11 @@
 			yellow_blossom = true
 			red_blossom = true
 
+		[types.leaves_type.hexalia]
+			cottonwood = true
+			flowering_cottonwood = true
+			willow = true
+
 		[types.lantern.enderscape]
 			bulb_lantern = true
 
@@ -187,6 +196,9 @@
 
 		[types.lantern.thinair]
 			safety_lantern = true
+
+		[types.lantern.hexalia]
+			salt_lamp = true
 
 		[types.cake.natures_spirit]
 			cheese_block = false

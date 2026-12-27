@@ -1,0 +1,13 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"kubejs:constellation_stag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"letsdoeverycompat:ldh/natures_spirit/palo_verde_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quark:ancient_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"letsdoeverycompat:ldh/quark/ancient_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:ancient_emerald_ice"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"species:ancient_pinecone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"letsdoeverycompat:ldh/natures_spirit/ghaf_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"letsdoeverycompat:ldh/infernalexp/luminous_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:charcoal_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:charcoal_block"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

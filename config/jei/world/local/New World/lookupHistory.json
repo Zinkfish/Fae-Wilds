@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"species:smoke_bomb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"supplementaries:bomb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"galosphere:palladium_bomb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"galosphere:palladium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"supplementaries:cannonball"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"supplementaries:bomb_blue"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:schematicannon"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"supplementaries:cannon"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"galosphere:palladium_bomb","components":"{\"galosphere:explosion\":3}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"galosphere:combustion_table"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"betterend:crystalite_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:netherite_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:netherite_upgrade_smithing_template"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:necromium_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"icys-better-horses:upgraded_saddle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:eternal_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:raw_amber"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:amber_gem"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:amber_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:necromium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

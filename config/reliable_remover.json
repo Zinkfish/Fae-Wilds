@@ -120,7 +120,10 @@
     "irons_lib:transmog_table",
     "irons_lib:player_statue",
     "irons_artifice:blackpowder_revolver",
-    "onlyscythe:stone_scythe",
-    "onlyscythe:wooden_scythe"
+    "crittersandcompanions:pearl_necklace_1",
+    "crittersandcompanions:pearl_necklace_2",
+    "crittersandcompanions:pearl_necklace_3",
+    "thinair:respirator",
+    "betterend:charcoal_block"
   ]
 }

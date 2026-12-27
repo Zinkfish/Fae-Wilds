@@ -172,7 +172,7 @@
 		[types.lantern.infernalexp]
 			glowlight_lantern = true
 
-		[types.lantern.thick_air]
+		[types.lantern.thinair]
 			safety_lantern = true
 
 		[types.cake.natures_spirit]

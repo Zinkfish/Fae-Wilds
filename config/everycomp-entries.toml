@@ -66,6 +66,9 @@
 			ancient = true
 			blossom = true
 
+		[types.wood_type.netherexp]
+			claret = true
+
 		[types.leaves_type.alpinewhispers]
 			arolla_pine = true
 
@@ -187,6 +190,9 @@
 
 		[types.lantern.thinair]
 			safety_lantern = true
+
+		[types.lantern.netherexp]
+			treacherous_lantern = true
 
 		[types.cake.natures_spirit]
 			cheese_block = false
