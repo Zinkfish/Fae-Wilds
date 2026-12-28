@@ -617,7 +617,7 @@
 		"Display Baked Enchantments In Tooltip" = true
 		"Italic Tooltip" = true
 		#Enchantments other than Gold's Fortune/Looting to bake into items. Format is "item+enchant@level", such as "minecraft:stick+minecraft:sharpness@10".
-		"Item Enchantments" = ["kubejs:constellation_hare+minecraft:binding_curse@1", "kubejs:constellation_wolf+minecraft:binding_curse@1", "kubejs:constellation_bird+minecraft:binding_curse@1", "kubejs:constellation_mortal+minecraft:binding_curse@1", "kubejs:constellation_bear+minecraft:binding_curse@1", "kubejs:constellation_stag+minecraft:binding_curse@1", "kubejs:constellation_stag+minecraft:binding_curse@1"]
+		"Item Enchantments" = ["kubejs:constellation_hare+binding_curse", "kubejs:constellation_wolf+binding_curse", "kubejs:constellation_bird+binding_curse", "kubejs:constellation_mortal+binding_curse", "kubejs:constellation_bear+binding_curse", "kubejs:constellation_stag+binding_curse", "kubejs:constellation_stag+binding_curse"]
 
 	[tweaks.grab_chickens]
 		"Needs No Helmet" = true
