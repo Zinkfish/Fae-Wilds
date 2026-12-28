@@ -10,6 +10,8 @@
 !streamsreflowing/
 !.gitattributes
 !modlist.txt
+!kubejs/
+!kubejsstudio/
 config/sodium-options.json
 config/sodium-extra-options.json
 config/sodium-fingerprint.json
