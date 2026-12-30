@@ -2,7 +2,8 @@
 // Keep listed items out of tabs, merchant offers, open storage and mob equipment.
 const REMOVED_ITEMS = new Set(global.removedItems)
 if (REMOVED_ITEMS.has('minecraft:air')) throw new Error('Air cannot be restricted.')
-global.isRemovedItem = stack => !!stack && !stack.isEmpty() && REMOVED_ITEMS.has(String(stack.id))
+global.isRemovedId = id => REMOVED_ITEMS.has(String(id))
+global.isRemovedItem = stack => !!stack && !stack.isEmpty() && global.isRemovedId(stack.id)
 
 if (REMOVED_ITEMS.size) {
   let $Visibility = Java.loadClass('net.minecraft.world.item.CreativeModeTab$TabVisibility')

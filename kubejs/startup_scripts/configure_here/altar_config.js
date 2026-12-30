@@ -7,6 +7,7 @@
 // crystal sets the altar's gem and inlays. lore appears in the sky. Use title to override the sky title.
 // Amounts add points by default (2 health = 1 heart). With scaled: true, 0.10 means +10%.
 // Order matters. Put the four blue bonuses first, followed by the two red penalties.
+// Add enchantable: false to omit a sign from the equippable enchantment tag.
 // A sign can override the number of blue lines with benefits. Corruption uses zero.
 
 global.constellations = {

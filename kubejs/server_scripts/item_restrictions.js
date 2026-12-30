@@ -1,42 +1,15 @@
 // priority: -50
 // KubeJS, Minecraft
 // Remove recipe sources, drops and restricted stacks entering player inventories.
-const ITEM_BLOCKLIST = new Set(global.removedItems)
-const ITEM_SOURCES = JSON.parse(JsonIO.readString('kubejs/config/removed_item_sources.json'))
+const REQUIRED_ITEMS = JSON.parse(JsonIO.readString('kubejs/config/removed_item_sources.json')).ingredients
 
 ServerEvents.recipes(event => {
   global.removedItems.forEach(id => {
     if (Item.exists(id)) event.remove({ output: id })
   })
   // Only exact required ingredients count. Keep recipes with usable alternatives.
-  Object.keys(ITEM_SOURCES.ingredients).forEach(id => {
-    if (ITEM_SOURCES.ingredients[id].some(item => ITEM_BLOCKLIST.has(item))) event.remove({ id: id })
-  })
-})
-
-function filterRemovedLoot(node) {
-  if (!node || typeof node != 'object') return
-  if (node.type == 'minecraft:item' && ITEM_BLOCKLIST.has(node.name)) {
-    node.type = 'minecraft:empty'
-    delete node.name
-    delete node.functions
-    return
-  }
-  Object.keys(node).forEach(key => filterRemovedLoot(node[key]))
-}
-
-ServerEvents.generateData('after_mods', event => {
-  Object.keys(ITEM_SOURCES.loot).forEach(path => {
-    let table = JSON.parse(JSON.stringify(ITEM_SOURCES.loot[path]))
-    let original = JSON.stringify(table)
-    filterRemovedLoot(table)
-    if (JSON.stringify(table) == original) return
-    // The same fishing table also supplies enchanted rewards.
-    if (path == 'betterend:loot_table/gameplay/fishing/treasure' && global.blockedEnchantments.length) {
-      if (!table.functions) table.functions = []
-      table.functions.push({ function: 'kubejs:enchantment_rewards' })
-    }
-    event.json(path, table)
+  Object.keys(REQUIRED_ITEMS).forEach(id => {
+    if (REQUIRED_ITEMS[id].some(item => global.isRemovedId(item))) event.remove({ id: id })
   })
 })
 
@@ -65,5 +38,5 @@ ItemEvents.rightClicked(event => {
   if (global.isRemovedItem(event.item)) event.cancel()
 })
 BlockEvents.placed(event => {
-  if (ITEM_BLOCKLIST.has(String(event.block.id))) event.cancel()
+  if (global.isRemovedId(String(event.block.id))) event.cancel()
 })

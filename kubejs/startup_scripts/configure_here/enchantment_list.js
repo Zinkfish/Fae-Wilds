@@ -155,3 +155,17 @@ global.enchantmentRules = {
   'supplementaries:stasis': 'normal',
   'supplementaries:whimsy': 'normal'
 }
+
+// Source exceptions for otherwise normal enchantments. Remove a row to restore default sources.
+// Keep these separate from hidden and survival_blocked, which apply across the pack.
+global.faeSourceExceptions = {
+  'combat_roll:acrobat': ['in_enchanting_table', 'on_random_loot', 'on_mob_spawn_equipment', 'tradeable'],
+  'combat_roll:longfooted': ['in_enchanting_table', 'on_random_loot', 'on_mob_spawn_equipment', 'tradeable'],
+  'combat_roll:multi_roll': ['in_enchanting_table', 'on_random_loot', 'on_mob_spawn_equipment', 'tradeable']
+}
+
+// Removing a book from an exclusive set allows combinations normally blocked by that set.
+global.faeCompatibility = {
+  armor: 'minecraft:protection',
+  damage: 'minecraft:sharpness'
+}

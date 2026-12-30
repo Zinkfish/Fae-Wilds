@@ -59,3 +59,65 @@ StartupEvents.registry('block', event => {
     registerAltarBlocks(event, sign, true)
   })
 })
+
+// Keep the sign in its slot until an altar or command replaces it.
+const $CuriosApi = Java.loadClass('top.theillusivec4.curios.api.CuriosApi')
+const $Objects = Java.loadClass('java.util.Objects')
+const $TriState = Java.loadClass('net.neoforged.neoforge.common.util.TriState')
+const $DropRule = Java.loadClass('top.theillusivec4.curios.api.type.capability.ICurio$DropRule')
+
+function isSignSlot(slot) {
+  return slot.identifier() == 'constellation' && slot.index() == 0 && !slot.cosmetic()
+}
+
+NativeEvents.onEvent('top.theillusivec4.curios.api.event.CurioCanEquipEvent', event => {
+  let slot = event.getSlotContext()
+  if (!isSignSlot(slot)) return
+
+  // Curios needs to validate saved items while rebuilding the inventory on login or respawn.
+  let player = slot.entity()
+  if (!player.isAddedToLevel()) return
+  let inventory = $CuriosApi.getCuriosInventory(player).orElse(null)
+  if (!inventory || !inventory.getStacksHandler('constellation').isPresent()) return
+  event.setEquipResult($TriState.FALSE)
+})
+
+NativeEvents.onEvent('top.theillusivec4.curios.api.event.CurioCanUnequipEvent', event => {
+  if (isSignSlot(event.getSlotContext())) event.setUnequipResult($TriState.FALSE)
+})
+
+NativeEvents.onEvent('top.theillusivec4.curios.api.event.DropRulesEvent', event => {
+  let slot = event.getCurioHandler().getStacksHandler('constellation').orElse(null)
+  if (!slot || slot.getStacks().getSlots() < 1) return
+
+  let sign = slot.getStacks().getStackInSlot(0)
+  if (sign.isEmpty()) return
+  event.addOverride(stack => $Objects.equals(stack, sign), $DropRule.ALWAYS_KEEP)
+})
+
+// Apply the equipped sign's effects and share the values with the sky animation.
+
+const $Registries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+const $Location = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const $Modifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+const $Operation = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
+
+function addSignEffect(event, item, effect) {
+  let attribute = $Registries.ATTRIBUTE.getHolder($Location.parse(effect.attribute))
+  if (!attribute.isPresent()) return
+
+  // Stable IDs let Curios remove the old modifiers when the sign changes.
+  let key = $Location.parse(item + '/' + effect.attribute.replace(':', '/'))
+  let operation = effect.scaled ? $Operation.ADD_MULTIPLIED_TOTAL : $Operation.ADD_VALUE
+  event.addModifier(attribute.get(), new $Modifier(key, effect.amount, operation))
+}
+
+NativeEvents.onEvent('top.theillusivec4.curios.api.event.CurioAttributeModifierEvent', event => {
+  let slot = event.getSlotContext()
+  if (!isSignSlot(slot)) return
+
+  let item = String(event.getItemStack().id)
+  if (!item.startsWith('kubejs:constellation_')) return
+  let sign = global.constellations[item.slice('kubejs:constellation_'.length)]
+  if (sign && sign.effects) sign.effects.forEach(effect => addSignEffect(event, item, effect))
+})

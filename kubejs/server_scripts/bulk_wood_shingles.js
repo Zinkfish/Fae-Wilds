@@ -1,14 +1,20 @@
 // Hearth & Timber, Let's Do Every Compat, Meadow, Create, Quark, Caverns & Chasms
 // Replaces full shingle recipes with cutting, pressing, spout filling and patchwork crafting.
+// Keep the full tag for compatibility. Only plank discovery skips patchwork and terracotta.
+const WOODEN_SHINGLES = /^(?:hearth_and_timber:|letsdoeverycompat:ldh\/).*_shingles$/
+
+ServerEvents.tags('item', event => {
+  event.add('hearth_and_timber:wooden_shingles', WOODEN_SHINGLES)
+})
+
 ServerEvents.recipes(event => {
   let honeyPerShingleMb = 125
   let waterPerShingleMb = 125
   let fullShingles = /^.+[:_\/]shingles$/
-  let woodenCandidates = /^(hearth_and_timber:|letsdoeverycompat:ldh\/).*_shingles$/
   let materials = {}
 
   // Read resolved ingredients before removal so generated wood swaps use their actual planks.
-  event.forEachRecipe({ output: woodenCandidates, input: /_(planks|slab)$/ }, recipe => {
+  event.forEachRecipe({ output: WOODEN_SHINGLES, input: /_(planks|slab)$/ }, recipe => {
     let output = recipe.originalRecipeResult.id
     if (output == 'hearth_and_timber:patchwork_shingles' ||
         output == 'hearth_and_timber:terracotta_shingles') return
