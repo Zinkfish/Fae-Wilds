@@ -41,6 +41,7 @@ NetworkEvents.dataReceived('sign_sky', event => {
     title: config.title || icon.hoverName.getString(),
     lore: config.lore || '',
     stats: effects.length ? effects.map(describeEffect) : [sky.noEffects],
+    drawbacks: effects.map(effect => !!effect.drawback),
     mark: sky.mark
   })
 })

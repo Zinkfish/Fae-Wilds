@@ -68,11 +68,12 @@ function drawSkyText(graphics, font, sky, elapsed, fade, color) {
   graphics.fill(-52, 4, 53, 5, color(colors.divider, 0.7))
   graphics.fill(-1, 3, 2, 6, color(colors.accent, 1))
 
+  let spacing = Math.min(15, 60 / Math.max(1, sky.stats.length - 1))
   sky.stats.forEach((text, index) => {
-    let tint = index == 3 ? colors.drawback : colors.benefit
-    line(text, 15 + 15 * index, tint, 1 + index * 0.17)
+    let tint = sky.drawbacks[index] ? colors.drawback : colors.benefit
+    line(text, 15 + spacing * index, tint, 1 + index * 0.17)
   })
-  line(sky.mark, 80, colors.title, 1.7)
+  line(sky.mark, Math.max(80, 30 + spacing * (sky.stats.length - 1)), colors.title, Math.max(1.7, 1 + sky.stats.length * 0.17))
 }
 
 function renderSky(graphics, client, sky, elapsed) {
@@ -90,7 +91,11 @@ function renderSky(graphics, client, sky, elapsed) {
 
     let width = graphics.guiWidth()
     let height = graphics.guiHeight()
-    let fit = Math.min(1, height / 201, width / 250)
+    let textWidth = Math.max(250, client.font.width(String(sky.lore)) + 24)
+    sky.stats.forEach(text => {
+      textWidth = Math.max(textWidth, client.font.width(String(text)) + 24)
+    })
+    let fit = Math.min(1, height / 210, width / textWidth)
     pose.translate(Math.floor(width / 2), Math.floor(height / 2), 0)
     pose.scale(fit, fit, 1)
     drawSign(graphics, sky.icon, elapsed)

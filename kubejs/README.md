@@ -38,7 +38,7 @@ Edit only `startup_scripts/altar_config.js` for normal changes. Keep it on both 
 
 ## Gameplay
 
-Each sign is epic, fire resistant and limited to one per stack. The seven PNGs are the original 16×16 item icons. The default Curios slot icon is unchanged. The one functional `constellation` slot is locked against manual insertion and extraction. It retains the equipped sign through death. Operators can equip, replace and clear it. The slot tag includes all configured signs. Commands with elevated permissions can override slot restrictions.
+Each sign is epic, fire resistant and limited to one per stack. The eight PNGs are the original 16×16 item icons. The default Curios slot icon is unchanged. The one functional `constellation` slot is locked against manual insertion and extraction. It retains the equipped sign through death. Operators can equip, replace and clear it. The slot tag includes all configured signs. Commands with elevated permissions can override slot restrictions.
 
 ### Loose signs
 
@@ -58,15 +58,16 @@ The seven-second reveal and `assets/kubejs/sounds/attune.ogg` start together. Th
 
 Edit `kubejs/startup_scripts/altar_config.js` on both sides and restart. Amounts add raw attribute units by default. With `scaled: true`, the amount is a fraction of the total. These are starting balance values. Extra maximum health creates capacity and does not instantly heal the player.
 
-| Sign | Benefits | Tradeoff |
-| --- | --- | --- |
-| Hare | +12% movement speed, +15% jump strength, +0.15 sneaking speed | −1 heart of maximum health |
-| Wolf | +2 attack damage, +10% attack speed, +0.25 sweeping damage ratio | −1 heart of maximum health |
-| Bird | −20% gravity, −40% fall damage multiplier, +3 blocks safe fall distance | −15% attack damage |
-| Mortal | Default, no attribute changes | None |
-| Bear | +3 hearts of maximum health, +3 armor toughness, +0.25 knockback resistance | −8% movement speed |
-| Stag | +0.5 step height, +8% movement speed, +0.20 knockback resistance | −10% attack speed |
-| Fish | +3 oxygen bonus, +0.65 water movement efficiency, +0.60 submerged mining speed | −5% movement speed |
+| Sign | Modifiers |
+| --- | --- |
+| Hare | +20% movement speed, +20% jump strength, +1 luck, +2 dodge rolls, -4 maximum health points, -25% knockback resistance |
+| Wolf | +6 health restored on kill, +100% tamed ally damage, +100% tamed ally speed, +20% stealth, +20% negative effect duration, -5 dodge roll recharge rate |
+| Bird | +120% ranged damage, +50% critical damage, +25% critical chance, +1 projectile piercing, -20% melee damage, -0.5 chance to deflect critical strike |
+| Mortal | No attribute changes |
+| Bear | +6 maximum health points, +25% damage reduction, +0.25 knockback resistance, +100% eating speed, +5 monster aggression priority, -20% movement speed |
+| Stag | -50% negative effect duration, +0.25 chance to transfer negative effect, +20% experience bonus, +2 attack knockback, +1 monster aggression priority, -20% positive effect duration |
+| Fish | +3 oxygen bonus, +1 water movement efficiency, +1 submerged mining speed, +0.5 magic damage reduction, -20% movement speed, -0.2 physical damage reduction |
+| Corruption | +90% attack speed, +50% maximum health points, +80% movement speed, +80% block breaking speed |
 
 ## Commands
 
@@ -80,6 +81,7 @@ Run as an authorized player. Substitute a player name for `@s` from the server c
 /curios replace constellation 0 @s with kubejs:constellation_bear
 /curios replace constellation 0 @s with kubejs:constellation_stag
 /curios replace constellation 0 @s with kubejs:constellation_fish
+/curios replace constellation 0 @s with kubejs:constellation_corruption
 /curios replace constellation 0 @s with minecraft:air
 ```
 
@@ -93,6 +95,7 @@ Give the placeable altar items to yourself.
 /give @s kubejs:altar_bear
 /give @s kubejs:altar_stag
 /give @s kubejs:altar_fish
+/give @s kubejs:altar_corruption
 /give @s kubejs:altar_hare_tall
 /give @s kubejs:altar_wolf_tall
 /give @s kubejs:altar_bird_tall
@@ -100,6 +103,7 @@ Give the placeable altar items to yourself.
 /give @s kubejs:altar_bear_tall
 /give @s kubejs:altar_stag_tall
 /give @s kubejs:altar_fish_tall
+/give @s kubejs:altar_corruption_tall
 ```
 
 ## Models
