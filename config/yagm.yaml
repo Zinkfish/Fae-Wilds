@@ -54,8 +54,8 @@ ghostSpawnEnabled: true
 # - Item ID - matches exactly one item (e.g. minecraft:diamond)
 # - Regex - matches every item whose ID fits the pattern (e.g. sift:.*)
 # - Item tag with the # prefix - matches every item in the tag (e.g. #c:tools)
-itemBlacklist: [
-    ]
+itemBlacklist:
+- '#curios:constellation'
 # The maximum number of untamed ghosts around a single cemetery
 maxGhostsPerCemetery: 5
 # If enabled, only the owner of a gravestone is able to open or break it
