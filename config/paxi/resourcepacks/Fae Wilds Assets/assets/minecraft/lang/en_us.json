@@ -15,6 +15,7 @@
 "entity.minecraft.spider": "Starstruck Arachne",
 "entity.minecraft.cave_spider": "Venomous Starstruck Arachne",
 "entity.minecraft.end_crystal": "Active Starstruck Conduit",
+"entity.minecraft.wandering_trader": "Wandering Lapin",
 
 "item.minecraft.enderman_spawn_egg": "Starstruck Deadstare Spawn Egg",
 "item.minecraft.endermite_spawn_egg": "Starstruck Mite Spawn Egg",
@@ -33,6 +34,7 @@
 "item.minecraft.ender_eye": "Starmirror",
 "item.minecraft.ender_pearl": "Shatter Starmirror",
 "item.minecraft.nether_star": "Fallen Star",
+"item.minecraft.wandering_trader_spawn_egg": "Wandering Lapin Spawn Egg",
 
 "block.minecraft.calibrated_sculk_sensor": "Calibrated Starstruck Sensor",
 "block.minecraft.sculk": "Starstruck Expanse",
@@ -74,5 +76,7 @@
 
 "stat.minecraft.open_enderchest": "Starlinks established",
 
-"options.darknessEffectScale.tooltip": "Controls how much the Darkness effect pulses when a Warden or Starstruck Shrieker gives it to you."
+"options.darknessEffectScale.tooltip": "Controls how much the Darkness effect pulses when a Warden or Starstruck Shrieker gives it to you.",
+
+"gamerule.doTraderSpawning": "Spawn Wandering Lapins"
 }

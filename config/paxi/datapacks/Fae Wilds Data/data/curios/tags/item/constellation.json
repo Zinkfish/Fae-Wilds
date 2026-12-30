@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "kubejs:constellation_hare", "kubejs:constellation_wolf", "kubejs:constellation_mortal", "kubejs:constellation_fish", "kubejs:constellation_bird", "kubejs:constellation_stag", "kubejs:constellation_bear"
+    "kubejs:constellation_hare", "kubejs:constellation_wolf", "kubejs:constellation_mortal", "kubejs:constellation_fish", "kubejs:constellation_bird", "kubejs:constellation_stag", "kubejs:constellation_bear", "kubejs:constellation_corruption"
   ]
 }

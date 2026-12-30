@@ -2,6 +2,7 @@
   "biome.bloomingnature.aspen_forest": "Pale Aspen Forest",
   "biome.bloomingnature.cypress_fields": "Warm Cypress Fields",
   "biome.bloomingnature.larch_forest": "Warm Larch Forest",
+
   "block.bloomingnature.aspen_button": "Pale Aspen Button",
   "block.bloomingnature.aspen_door": "Pale Aspen Door",
   "block.bloomingnature.aspen_fence": "Pale Aspen Fence",
@@ -80,6 +81,7 @@
   "block.bloomingnature.stripped_fir_wood": "Stripped Soft Fir Wood",
   "block.bloomingnature.stripped_larch_log": "Stripped Warm Larch Log",
   "block.bloomingnature.stripped_larch_wood": "Stripped Warm Larch Wood",
+
   "item.bloomingnature.aspen_boat": "Pale Aspen Boat",
   "item.bloomingnature.aspen_chest_boat": "Pale Aspen Chest Boat",
   "item.bloomingnature.cypress_boat": "Warm Cypress Boat",
@@ -89,5 +91,8 @@
   "item.bloomingnature.fir_boat": "Soft Fir Boat",
   "item.bloomingnature.fir_chest_boat": "Soft Fir Chest Boat",
   "item.bloomingnature.larch_boat": "Warm Larch Boat",
-  "item.bloomingnature.larch_chest_boat": "Warm Larch Chest Boat"
+  "item.bloomingnature.larch_chest_boat": "Warm Larch Chest Boat",
+  "item.bloomingnature.wandering_gardener_spawn_egg": "Wandering Lapin Gardener Spawn Egg",
+
+  "entity.bloomingnature.wandering_gardener": "Wandering Lapin Gardener",
 }

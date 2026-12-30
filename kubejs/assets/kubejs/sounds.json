@@ -1,0 +1,7 @@
+{
+  "attune": {
+    "sounds": [
+      "kubejs:attune", {
+        "name": "kubejs:attune_music",
+        "stream": true
+      }]

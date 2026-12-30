@@ -1,0 +1,29 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 32],
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"submodels": [
+				{
+					"id": "head2",
+					"invertAxis": "xy",
+					"translate": [0, 25, 0],
+					"boxes": [
+						{"coordinates": [-4, -1, -4, 8, 8, 8], "textureOffset": [0, 0], "sizeAdd": 0.75},
+						{"coordinates": [-4, -1, -4, 8, 8, 8], "textureOffset": [32, 0], "sizeAdd": 1}
+					]
+				}
+			]
+		},
+		{
+			"part": "headwear",
+			"id": "headwear",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0]
+		}
+	]
+}

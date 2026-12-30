@@ -1,0 +1,12 @@
+{
+  "replace": true,
+  "values": [
+    "kubejs:constellation_hare",
+    "kubejs:constellation_wolf",
+    "kubejs:constellation_bird",
+    "kubejs:constellation_mortal",
+    "kubejs:constellation_bear",
+    "kubejs:constellation_stag",
+    "kubejs:constellation_fish"
+  ]
+}

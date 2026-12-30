@@ -1,13 +1,13 @@
 [
   {"version":1},
+  {"ingredient":{"id":"minecraft:painting","components":"{\"minecraft:entity_data\":{id:\"minecraft:painting\",variant:\"supplementaries:jar\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dotcoinmod:coin_purse"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dotcoinmod:coin_bag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"simplesoy:tofu"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"simplesoy:soy_milk"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:dripstone_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"caverns_and_chasms:dripstone_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:waxed_copper_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:copper_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"hearth_and_timber:patchwork_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"hearth_and_timber:terracotta_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"hearth_and_timber:oak_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"letsdoeverycompat:ldh/natures_spirit/wisteria_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"letsdoeverycompat:ldh/betterend/end_lotus_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"letsdoeverycompat:ldh/enderscape/veiled_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"hearth_and_timber:patchwork_shingles"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

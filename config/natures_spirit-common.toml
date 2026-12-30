@@ -31,9 +31,9 @@
 	badlands_toggle = true
 	mountain_biomes_toggle = true
 	savanna_toggle = true
-	dark_forest_toggle = true
-	taiga_toggle = true
-	plains_toggle = true
+	dark_forest_toggle = false
+	taiga_toggle = false
+	plains_toggle = false
 	windswept_hills_toggle = true
 
 [biome]
@@ -46,7 +46,7 @@
 	has_wisteria_forest = true
 	has_redwood_forest = true
 	has_snowy_redwood_forest = true
-	has_aspen_forest = true
+	has_aspen_forest = false
 	has_maple_woodlands = true
 	has_golden_wilds = true
 	has_marigold_meadows = true
@@ -72,9 +72,9 @@
 	has_boreal_taiga = true
 	has_tropical_shores = true
 	has_tropical_woods = true
-	has_sparse_tropical_woods = true
+	has_sparse_tropical_woods = false
 	has_tropical_basin = true
-	has_arid_savanna = true
+	has_arid_savanna = false
 	has_scorched_dunes = true
 	has_flowering_shrubland = true
 	has_shrubland = true
@@ -88,19 +88,19 @@
 	has_blooming_highlands = true
 	has_chaparral = true
 	has_floral_ridges = true
-	has_sandy_river = true
-	has_pink_sandy_river = true
-	has_red_sandy_river = true
-	has_arid_river = true
-	has_xeric_river = true
-	has_tundra_river = true
-	has_lush_river = true
-	has_savanna_river = true
-	has_taiga_river = true
-	has_alpine_river = true
-	has_prairie_river = true
-	has_autumnal_river = true
-	has_birch_river = true
+	has_sandy_river = false
+	has_pink_sandy_river = false
+	has_red_sandy_river = false
+	has_arid_river = false
+	has_xeric_river = false
+	has_tundra_river = false
+	has_lush_river = false
+	has_savanna_river = false
+	has_taiga_river = false
+	has_alpine_river = false
+	has_prairie_river = false
+	has_autumnal_river = false
+	has_birch_river = false
 	has_cold_beach = true
 	lukewarm_beach = true
 	red_beach = true
