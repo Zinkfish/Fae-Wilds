@@ -48,7 +48,7 @@ function buildOffer(trade, pool, random) {
   return new $WanderingOffer(payment, $OptionalCost.ofNullable(extra), result, 0, trade.maxUses, xp, multiplier, 0)
 }
 
-function selectOffers(merchant, pool) {
+function selectOffers(merchant, pool, groups) {
   let choices = pool.trades.filter(trade => {
     if (trade.enabled === false) return false
     if (!trade.start) return true
@@ -63,22 +63,107 @@ function selectOffers(merchant, pool) {
   let stock = []
   for (let i = 0; i < count && choices.length; i++) {
     let index = pool.randomize ? merchant.getRandom().nextInt(choices.length) : 0
-    stock.push(buildOffer(choices[index], pool, merchant.getRandom()))
+    let trade = choices[index]
+    stock.push(buildOffer(trade, pool, merchant.getRandom()))
+    groups.push(trade.stockGroup || '')
     if (!pool.allowRepeats || !pool.randomize || !picks) choices.splice(index, 1)
   }
   return stock
 }
 
+// Remember the groups that actually rolled. The offers themselves hold the use counts.
+// Weak keys let discarded merchants and old Ribbit rolls be collected.
+const $StockMenu = Java.loadClass('net.minecraft.world.inventory.MerchantMenu')
+const sharedOffers = new (Java.loadClass('java.util.WeakHashMap'))()
+const GROUPS_KEY = 'FaeWildsStockGroups'
+
+function validateStockGroups(config) {
+  let limits = new Map()
+  let pools = [config.customTrades, config.guaranteedTrades].concat(config.normalTrades)
+  pools.forEach(pool => pool.trades.forEach(trade => {
+    if (trade.enabled === false || trade.stockGroup == null) return
+    let group = trade.stockGroup
+    if (typeof group != 'string' || !group.trim()) throw new Error('stockGroup needs a name')
+    if (limits.has(group) && limits.get(group) != trade.maxUses) {
+      throw new Error('All offers in stockGroup ' + group + ' must have the same maxUses')
+    }
+    limits.set(group, trade.maxUses)
+  }))
+}
+
+// Include the price and result so a removed offer cannot shift its group onto another row.
+function offerKey(offer) {
+  let key = [offer.getMaxUses()]
+  for (let stack of [offer.getBaseCostA(), offer.getCostB(), offer.getResult()]) {
+    key.push(String(stack.id), stack.getCount())
+  }
+  return key.join('|')
+}
+
+function rememberGroups(merchant, stock, groups) {
+  let saved = []
+  groups.forEach((group, index) => {
+    if (!group) return
+    sharedOffers.put(stock[index], group)
+    saved.push({ index: index, key: offerKey(stock[index]), group: group })
+  })
+  if (saved.length) merchant.persistentData.putString(GROUPS_KEY, JSON.stringify(saved))
+  else merchant.persistentData.remove(GROUPS_KEY)
+}
+
+function restoreGroups(merchant) {
+  let saved = merchant.persistentData.getString(GROUPS_KEY)
+  if (!saved) return
+  let offers = merchant.getOffers()
+  JSON.parse(saved).forEach(row => {
+    if (row.index >= offers.size()) return
+    let offer = offers.get(row.index)
+    if (offerKey(offer) == row.key) sharedOffers.put(offer, row.group)
+  })
+}
+
+// All four merchants award this stat after taking payment, before the next shift-click sale.
+// The Ribbit skips the villager trade event. Only inspect the buyer's current merchant menu.
+NativeEvents.onEvent('highest', 'net.neoforged.neoforge.event.StatAwardEvent', event => {
+  if (sharedOffers.isEmpty() || String(event.getStat().getValue()) != 'minecraft:traded_with_villager') return
+  let player = event.getEntity()
+  let menu = player.containerMenu
+  if (player.level.isClientSide() || !(menu instanceof $StockMenu)) return
+
+  let offers = menu.getOffers()
+  let used = new Map()
+  offers.forEach(offer => {
+    let group = sharedOffers.get(offer)
+    if (group) used.set(group, Math.max(used.get(group) || 0, offer.getUses()))
+  })
+
+  let changed = false
+  offers.forEach(offer => {
+    let group = sharedOffers.get(offer)
+    if (group && offer.getUses() < used.get(group)) {
+      offer.increaseUses()
+      changed = true
+    }
+  })
+  if (changed) {
+    player.sendMerchantOffers(menu.containerId, offers, menu.getTraderLevel(),
+      menu.getTraderXp(), menu.showProgressBar(), menu.canRestock())
+  }
+})
+
 function setWanderingStock(merchant, config) {
   try {
     // Prepare the entire roll first so bad entries leave the original offers intact.
-    let stock = selectOffers(merchant, config.customTrades)
+    validateStockGroups(config)
+    let groups = []
+    let stock = selectOffers(merchant, config.customTrades, groups)
     config.normalTrades.forEach(pool => {
-      stock = stock.concat(selectOffers(merchant, pool))
+      stock = stock.concat(selectOffers(merchant, pool, groups))
     })
-    stock = stock.concat(selectOffers(merchant, config.guaranteedTrades))
+    stock = stock.concat(selectOffers(merchant, config.guaranteedTrades, groups))
     if (!stock.length || stock.length > 255) throw new Error('Expected 1 to 255 offers')
     let offers = merchant.getOffers()
+    rememberGroups(merchant, stock, groups)
     offers.clear()
     stock.forEach(offer => offers.add(offer))
     merchant.persistentData.putBoolean('FaeWildsStock', true)
@@ -105,7 +190,10 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.entity.player.PlayerInteractE
   }
 
   // Never restock on reopen, including merchants saved before these configs were installed.
-  if (merchant.persistentData.getBoolean('FaeWildsStock')) return
+  if (merchant.persistentData.getBoolean('FaeWildsStock')) {
+    restoreGroups(merchant)
+    return
+  }
   let offers = merchant.getOffers()
   for (let i = 0; i < offers.size(); i++) {
     if (offers.get(i).getUses() > 0) return

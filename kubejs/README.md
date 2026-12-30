@@ -10,7 +10,7 @@ When upgrading, archive the old `data/curios/tags/item/constellation.json` and `
 
 ## Adding a sign
 
-In `startup_scripts/altar_config.js`, add this entry immediately inside `global.constellations` and restart both sides.
+In `startup_scripts/configure_here/altar_config.js`, add this entry immediately inside `global.constellations` and restart both sides.
 
 ```js
   owl: { name: 'Owl' },
@@ -26,7 +26,7 @@ Save a square PNG at `kubejs/assets/kubejs/textures/block/altar_owl.png` for the
 
 ## Settings
 
-Edit only `startup_scripts/altar_config.js` for normal changes. Keep it on both sides and restart after editing. The file contains plain settings. Registration, rendering and interaction code live separately.
+Edit only `startup_scripts/configure_here/altar_config.js` for normal changes. Keep it on both sides and restart after editing. The file contains plain settings. Registration, rendering and interaction code live separately.
 
 | Setting | Section |
 | --- | --- |
@@ -44,7 +44,7 @@ Each sign is epic, fire resistant and limited to one per stack. The eight PNGs a
 
 A sign belongs in the functional Curios slot. Dropped signs cannot be picked up and have a one-tick lifespan. The server removes loose signs from ordinary player inventory on login and inventory changes, including copies made with `/give`. Use the Curios commands below to equip a sign. Chests, hoppers and other storage are outside this cleanup. Altar blocks are unaffected.
 
-The cleanup script reads the sign names from `startup_scripts/altar_config.js`. Each sign it destroys produces a server console entry with the name, registry ID and cause. Every entry includes the dimension and block coordinates. Despawn entries use the dropped item's location. Inventory entries give the player's username and the block at their feet. Search the server log for `[Constellations]`.
+The cleanup script reads the sign names from `startup_scripts/configure_here/altar_config.js`. Each sign it destroys produces a server console entry with the name, registry ID and cause. Every entry includes the dimension and block coordinates. Despawn entries use the dropped item's location. Inventory entries give the player's username and the block at their feet. Search the server log for `[Constellations]`.
 
 ## Altars
 
@@ -56,7 +56,7 @@ The seven-second reveal and `assets/kubejs/sounds/attune.ogg` start together. Th
 
 ## Tuning
 
-Edit `kubejs/startup_scripts/altar_config.js` on both sides and restart. Amounts add raw attribute units by default. With `scaled: true`, the amount is a fraction of the total. These are starting balance values. Extra maximum health creates capacity and does not instantly heal the player.
+Edit `kubejs/startup_scripts/configure_here/altar_config.js` on both sides and restart. Amounts add raw attribute units by default. With `scaled: true`, the amount is a fraction of the total. These are starting balance values. Extra maximum health creates capacity and does not instantly heal the player.
 
 | Sign | Modifiers |
 | --- | --- |
@@ -108,6 +108,6 @@ Give the placeable altar items to yourself.
 
 ## Models
 
-KubeJS builds the altar models in memory from `startup_scripts/altar_models.js`. The short and tall altars share a base and crown. The tall variant adds a shaft. Edit the palette in `startup_scripts/altar_config.js`, or change the shapes in `drawBase`, `drawShaft` and `drawCrown`.
+KubeJS builds the altar models in memory from `startup_scripts/altar_models.js`. The short and tall altars share a base and crown. The tall variant adds a shaft. Edit the palette in `startup_scripts/configure_here/altar_config.js`, or change the shapes in `drawBase`, `drawShaft` and `drawCrown`.
 
 Keep the collision boxes in `startup_scripts/constellations.js` in sync with any major shape changes. Restart after editing startup scripts.
