@@ -6,7 +6,8 @@
 // in assets/kubejs/textures/item. For the plaque use assets/kubejs/textures/block/altar_owl.png.
 // crystal sets the altar's gem and inlays. lore appears in the sky. Use title to override the sky title.
 // Amounts add points by default (2 health = 1 heart). With scaled: true, 0.10 means +10%.
-// Set drawback to true for penalties, including increases to harmful attributes.
+// Order matters. Put the four blue bonuses first, followed by the two red penalties.
+// A sign can override the number of blue lines with benefits. Corruption uses zero.
 
 global.constellations = {
   hare: {
@@ -19,8 +20,8 @@ global.constellations = {
       { attribute: 'minecraft:generic.jump_strength', amount: 0.20, scaled: true },
       { attribute: 'minecraft:generic.luck', amount: 1.0 },
       { attribute: 'combat_roll:count', amount: 2.0 },
-      { attribute: 'minecraft:generic.max_health', amount: -4.0, drawback: true },
-      { attribute: 'minecraft:generic.knockback_resistance', amount: -0.25, scaled: true, drawback: true }
+      { attribute: 'minecraft:generic.max_health', amount: -4.0 },
+      { attribute: 'minecraft:generic.knockback_resistance', amount: -0.25, scaled: true }
     ]
   },
   wolf: {
@@ -33,8 +34,8 @@ global.constellations = {
       { attribute: 'attributecore:tamed_damage', amount: 1.0, scaled: true },
       { attribute: 'attributecore:tamed_speed', amount: 1.0, scaled: true },
       { attribute: 'attributecore:stealth', amount: 0.2, scaled: true },
-      { attribute: 'attributecore:debuff_duration', amount: 0.2, scaled: true, drawback: true },
-      { attribute: 'combat_roll:recharge', amount: -5.0, drawback: true }
+      { attribute: 'attributecore:debuff_duration', amount: 0.2, scaled: true },
+      { attribute: 'combat_roll:recharge', amount: -5.0 }
     ]
   },
   bird: {
@@ -47,8 +48,8 @@ global.constellations = {
       { attribute: 'attributecore:critical_strike_bonus_damage', amount: 0.5, scaled: true },
       { attribute: 'attributecore:critical_strike_chance', amount: 0.25, scaled: true },
       { attribute: 'attributecore:pierce', amount: 1.0 },
-      { attribute: 'attributecore:melee_damage_percent', amount: -0.2, scaled: true, drawback: true },
-      { attribute: 'attributecore:critical_strike_resistance', amount: -0.5, drawback: true }
+      { attribute: 'attributecore:melee_damage_percent', amount: -0.2, scaled: true },
+      { attribute: 'attributecore:critical_strike_resistance', amount: -0.5 }
     ]
   },
   mortal: {
@@ -69,7 +70,7 @@ global.constellations = {
       { attribute: 'minecraft:generic.knockback_resistance', amount: 0.25 },
       { attribute: 'attributecore:eating_speed', amount: 1.0, scaled: true },
       { attribute: 'attributecore:aggro_force', amount: 5.0 },
-      { attribute: 'minecraft:generic.movement_speed', amount: -0.2, scaled: true, drawback: true }
+      { attribute: 'minecraft:generic.movement_speed', amount: -0.2, scaled: true }
     ]
   },
   stag: {
@@ -83,7 +84,7 @@ global.constellations = {
       { attribute: 'attributecore:experience_bonus', amount: 0.2, scaled: true },
       { attribute: 'minecraft:generic.attack_knockback', amount: 2.0 },
       { attribute: 'attributecore:aggro_force', amount: 1.0 },
-      { attribute: 'attributecore:buff_duration', amount: -0.2, scaled: true, drawback: true }
+      { attribute: 'attributecore:buff_duration', amount: -0.2, scaled: true }
     ]
   },
   fish: {
@@ -96,12 +97,13 @@ global.constellations = {
       { attribute: 'minecraft:generic.water_movement_efficiency', amount: 1.00 },
       { attribute: 'minecraft:player.submerged_mining_speed', amount: 1.00 },
       { attribute: 'attributecore:magic_damage_reduction', amount: 0.5 },
-      { attribute: 'minecraft:generic.movement_speed', amount: -0.2, scaled: true, drawback: true },
-      { attribute: 'attributecore:physical_damage_reduction', amount: -0.2, drawback: true }
+      { attribute: 'minecraft:generic.movement_speed', amount: -0.2, scaled: true },
+      { attribute: 'attributecore:physical_damage_reduction', amount: -0.2 }
     ]
   },
   corruption: {
     name: 'Corruption',
+    benefits: 0,
     icon: 'kubejs:item/constellation_corruption',
     crystal: 'minecraft:block/sculk',
     lore: 'The mark of the Starstruck disease.',
@@ -120,6 +122,7 @@ global.altarConfig = {
   signPrefix: 'Sign of the ',
   shortPrefix: 'Altar of the ',
   tallPrefix: 'Tall Altar of the ',
+  defaultBenefits: 4,
   rarity: 'epic',
   defaultIcon: 'minecraft:item/nether_star',
   defaultCrystal: 'minecraft:block/amethyst_block',
@@ -157,8 +160,8 @@ global.altarConfig = {
       lore: 0xc7c7ec,
       divider: 0xc99e61,
       accent: 0xffe3a2,
-      benefit: 0xa4f3da,
-      drawback: 0xff999b
+      benefit: 0x5555ff,
+      drawback: 0xff5555
     }
   },
 
