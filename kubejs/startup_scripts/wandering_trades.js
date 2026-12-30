@@ -49,7 +49,7 @@ function buildOffer(trade, pool, random) {
 }
 
 function selectOffers(merchant, pool, groups) {
-  let choices = pool.trades.filter(trade => {
+  let eligible = pool.trades.filter(trade => {
     if (trade.enabled === false) return false
     if (!trade.start) return true
     let Seasons = Java.loadClass('com.teamtea.eclipticseasons.api.EclipticSeasonsApi')
@@ -57,15 +57,32 @@ function selectOffers(merchant, pool, groups) {
     let today = Seasons.getInstance().getSolarTerm(merchant.level)
     return today.isInTerms(Term.valueOf(trade.start), Term.valueOf(trade.end))
   })
+
+  // A group gets one chance per draw, regardless of how many payment options it has.
+  // Keep the first eligible row's position when the pool uses file order.
+  let choices = []
+  let byGroup = new Map()
+  eligible.forEach(trade => {
+    let group = trade.stockGroup
+    if (group && byGroup.has(group)) {
+      byGroup.get(group).push(trade)
+      return
+    }
+    let choice = [trade]
+    choices.push(choice)
+    if (group) byGroup.set(group, choice)
+  })
+
   let picks = pool.picks
   if (!Number.isInteger(picks) || picks < 0) throw new Error('Invalid number of picks')
   let count = picks || choices.length
   let stock = []
   for (let i = 0; i < count && choices.length; i++) {
     let index = pool.randomize ? merchant.getRandom().nextInt(choices.length) : 0
-    let trade = choices[index]
-    stock.push(buildOffer(trade, pool, merchant.getRandom()))
-    groups.push(trade.stockGroup || '')
+    choices[index].forEach(trade => {
+      stock.push(buildOffer(trade, pool, merchant.getRandom()))
+      groups.push(trade.stockGroup || '')
+    })
     if (!pool.allowRepeats || !pool.randomize || !picks) choices.splice(index, 1)
   }
   return stock

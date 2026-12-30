@@ -3,10 +3,12 @@
 // Reopening the menu keeps the same prices, offers and remaining uses.
 //
 // Pool settings apply separately to each trades list.
-//   picks         How many offers to draw. Use 0 for every eligible row once.
-//   randomize     true draws at random. false takes rows in file order.
-//   allowRepeats  true lets one row fill multiple slots in a random draw with picks > 0.
-//                 Defaults to false. Without repeats, draws stop when the list runs out.
+//   picks         Number of choices to draw. One stockGroup counts as one choice.
+//                 Each ungrouped row is a separate choice. Use 0 to show all choices once.
+//   randomize     true gives every choice equal odds. false uses the first eligible
+//                 row of each group to determine its position in the list.
+//   allowRepeats  With randomize on and picks above 0, true allows another draw of
+//                 the same choice, including all its payment options. The default is false.
 //   xp            Merchant XP per sale. Player XP orbs are handled separately.
 //   multiplier    Scales demand-based increases to the first payment. Use 0 to ignore
 //                 demand. These merchants start at zero demand, so base prices usually hold.
@@ -19,17 +21,21 @@
 //   secondCurrency, secondCost   Both fields together require an additional payment.
 //   result, count            Item ID and quantity the player receives per purchase.
 //   maxUses                  Purchases available before this offer sells out.
-//   stockGroup               Optional name for a shared purchase limit on this merchant.
+//   stockGroup               Optional name linking payment options and their stock.
+// Keep alternatives in the same trades list. Drawing the group shows all its eligible
+// rows together. Disabled and out-of-season rows are skipped before the draw.
+// Separate lists draw independently, but matching group names still share stock.
 // Give all rows in a group the same maxUses. Each purchase spends one use, regardless
 // of currency or output count. Omit stockGroup to give an offer independent stock.
 // Keep each payment and result within one stack. Leave at least one eligible offer
 // across all sections. An empty final selection falls back to the original stock.
 //
-// Example: sell four apples for one diamond OR three emeralds, six purchases total.
-// Copy both rows into customTrades.trades without the comment marks. Keep picks at 0
-// to show both prices. The limit is shared by everyone trading with this merchant.
+// Example with two equally likely choices. Set picks to 1 and randomize to true.
+// Copy the three rows into one trades list and remove their comment marks.
+// A draw gives either both apple prices (six purchases total) or the bread offer.
 //   { currency: 'minecraft:diamond', cost: 1, result: 'minecraft:apple', count: 4, maxUses: 6, stockGroup: 'apples' },
 //   { currency: 'minecraft:emerald', cost: 3, result: 'minecraft:apple', count: 4, maxUses: 6, stockGroup: 'apples' },
+//   { currency: 'minecraft:iron_ingot', cost: 1, result: 'minecraft:bread', count: 1, maxUses: 3 },
 
 global.wanderingStock['vinery:wandering_winemaker'] = {
   // Set to false to leave this merchant entirely under its original trading rules.
@@ -75,7 +81,7 @@ global.wanderingStock['vinery:wandering_winemaker'] = {
     }
   ],
 
-  // 3. Guaranteed slots. Randomly draw this many extra offers from this list.
+  // 3. Guaranteed picks. Each selected group adds all its eligible offers.
   guaranteedTrades: {
     picks: 1, randomize: true, allowRepeats: false,
     xp: 1, multiplier: 0.05,
