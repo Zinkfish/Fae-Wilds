@@ -1,0 +1,164 @@
+// Wandering Lapin Adventurer
+// Restart after editing. Each merchant keeps its stock after the first visit.
+// picks = 0 shows the full pool. With randomize off, picks are taken in order.
+// To require a second payment, add secondCurrency and secondCost to the same row.
+global.wanderingStock['minecraft:wandering_trader'] = {
+  enabled: true,
+
+  // 1. Custom trades. Every enabled row here is added to the normal stock.
+  // Remove both second payment fields for a single currency.
+  customTrades: {
+    picks: 0, randomize: false, xp: 1, multiplier: 0.05,
+    trades: [
+      { enabled: false, currency: 'kubejs:adventure_coin', cost: 2, secondCurrency: 'minecraft:gold_ingot', secondCost: 1, result: 'minecraft:apple', count: 4, maxUses: 6 }
+    ]
+  },
+
+  // 2. Original trades. Set enabled to false to exclude an offer.
+  normalTrades: [
+    // Common offers
+    {
+      picks: 5, randomize: true, allowRepeats: false,
+      xp: 1, multiplier: 0.05,
+      trades: [
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:acacia_sapling', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:allium', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:azure_bluet', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:beetroot_seeds', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:birch_sapling', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:black_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:blue_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:blue_orchid', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 3, result: 'minecraft:brain_coral_block', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:brown_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:brown_mushroom', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 3, result: 'minecraft:bubble_coral_block', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 3, result: 'minecraft:cactus', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:cherry_sapling', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:cornflower', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:cyan_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:dandelion', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:dark_oak_sapling', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:fern', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 3, result: 'minecraft:fire_coral_block', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 2, result: 'minecraft:glowstone', count: 1, maxUses: 5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:gray_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:green_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 3, result: 'minecraft:horn_coral_block', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:jungle_sapling', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 3, result: 'minecraft:kelp', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:light_blue_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:light_gray_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:lily_of_the_valley', count: 1, maxUses: 7 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:lily_pad', count: 2, maxUses: 5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:lime_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:magenta_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:mangrove_propagule', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:melon_seeds', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:moss_block', count: 2, maxUses: 5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:nautilus_shell', count: 1, maxUses: 5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:oak_sapling', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:orange_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:orange_tulip', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:oxeye_daisy', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:pink_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:pink_tulip', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:pointed_dripstone', count: 2, maxUses: 5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:poppy', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:pumpkin', count: 1, maxUses: 4 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:pumpkin_seeds', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:purple_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:red_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:red_mushroom', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:red_sand', count: 4, maxUses: 6 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:red_tulip', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:rooted_dirt', count: 2, maxUses: 5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:sand', count: 8, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 2, result: 'minecraft:sea_pickle', count: 1, maxUses: 5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 4, result: 'minecraft:slime_ball', count: 1, maxUses: 5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:small_dripleaf', count: 2, maxUses: 5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:spruce_sapling', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:sugar_cane', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 3, result: 'minecraft:tube_coral_block', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:vine', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:wheat_seeds', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:white_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:white_tulip', count: 1, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:yellow_dye', count: 3, maxUses: 12 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'natures_spirit:anemone', count: 2, maxUses: 12, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:aspen_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'natures_spirit:black_iris', count: 2, maxUses: 12, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'natures_spirit:blue_iris', count: 2, maxUses: 12, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:blue_wisteria_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:cedar_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:cypress_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:fir_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:ghaf_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'natures_spirit:hibiscus', count: 2, maxUses: 12, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:joshua_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:larch_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'natures_spirit:lotus_flower', count: 2, maxUses: 12, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:mahogany_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:olive_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:orange_maple_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:palo_verde_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:pink_wisteria_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:purple_wisteria_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:red_maple_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'natures_spirit:red_moss_block', count: 2, maxUses: 5, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:redwood_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:saxaul_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:sugi_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:white_wisteria_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:willow_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'natures_spirit:yellow_maple_sapling', count: 5, maxUses: 8, multiplier: 0.5 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 6, result: 'supplementaries:flax_seeds', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 10, result: 'supplementaries:globe', count: 1, maxUses: 3 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 12, result: 'supplementaries:globe_sepia', count: 1, maxUses: 3 }
+      ]
+    },
+    // Rare offers
+    {
+      picks: 1, randomize: true, allowRepeats: false,
+      xp: 1, multiplier: 0.05,
+      trades: [
+        { enabled: true, currency: 'minecraft:emerald', cost: 6, result: 'minecraft:blue_ice', count: 1, maxUses: 6 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 1, result: 'minecraft:gunpowder', count: 1, maxUses: 8 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 3, result: 'minecraft:packed_ice', count: 1, maxUses: 6 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 3, result: 'minecraft:podzol', count: 3, maxUses: 6 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:pufferfish_bucket', count: 1, maxUses: 4 },
+        { enabled: true, currency: 'minecraft:emerald', cost: 5, result: 'minecraft:tropical_fish_bucket', count: 1, maxUses: 4 },
+        // Seasonal offers use the solar terms from Ecliptic Seasons.
+        { enabled: true, currency: 'minecraft:wheat', cost: 64, result: 'eclipticseasons:spring_greenhouse_essence', count: 1, maxUses: 1, xp: 100, multiplier: 0, start: 'SPRING_EQUINOX', end: 'BEGINNING_OF_SUMMER' },
+        { enabled: true, currency: 'minecraft:melon', cost: 48, result: 'eclipticseasons:summer_greenhouse_essence', count: 1, maxUses: 1, xp: 100, multiplier: 0, start: 'SUMMER_SOLSTICE', end: 'BEGINNING_OF_AUTUMN' },
+        { enabled: true, currency: 'minecraft:pumpkin', cost: 64, secondCurrency: 'minecraft:carrot', secondCost: 64, result: 'eclipticseasons:autumn_greenhouse_essence', count: 1, maxUses: 1, xp: 100, multiplier: 0, start: 'AUTUMNAL_EQUINOX', end: 'BEGINNING_OF_WINTER' },
+        { enabled: true, currency: 'minecraft:sweet_berries', cost: 64, result: 'eclipticseasons:winter_greenhouse_essence', count: 1, maxUses: 1, xp: 100, multiplier: 0, start: 'WINTER_SOLSTICE', end: 'BEGINNING_OF_SPRING' }
+      ]
+    }
+  ],
+
+  // 3. Guaranteed slots. Randomly draw this many extra offers from this list.
+  // The Adventurer always offers one of Quark's biome quills.
+  // Remove maxCost for a fixed price. The compass is the second payment.
+  guaranteedTrades: {
+    picks: 1, randomize: true, allowRepeats: false,
+    xp: 15, multiplier: 0.2,
+    trades: [
+      { enabled: true, currency: 'minecraft:emerald', cost: 8, maxCost: 14, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:snowy_plains', color: -8395521, count: 1, maxUses: 12, xp: 15 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 8, maxCost: 14, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:windswept_hills', color: -7697782, count: 1, maxUses: 12, xp: 15 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 8, maxCost: 14, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:dark_forest', color: -16754422, count: 1, maxUses: 12, xp: 15 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 8, maxCost: 14, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:desert', color: -3360434, count: 1, maxUses: 12, xp: 15 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 8, maxCost: 14, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:savanna', color: -6576798, count: 1, maxUses: 12, xp: 15 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 12, maxCost: 18, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:swamp', color: -14534897, count: 1, maxUses: 12, xp: 15 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 12, maxCost: 18, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:mangrove_swamp', color: -14534897, count: 1, maxUses: 12, xp: 15 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 12, maxCost: 18, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:old_growth_pine_taiga', color: -10796513, count: 1, maxUses: 12, xp: 15 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 16, maxCost: 22, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:flower_forest', color: -3258654, count: 1, maxUses: 12, xp: 20 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 16, maxCost: 22, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:jungle', color: -14502400, count: 1, maxUses: 12, xp: 20 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 16, maxCost: 22, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:bamboo_jungle', color: -12721641, count: 1, maxUses: 12, xp: 20 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 16, maxCost: 22, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:badlands', color: -3768542, count: 1, maxUses: 12, xp: 20 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 20, maxCost: 26, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:mushroom_fields', color: -11713933, count: 1, maxUses: 12, xp: 20 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 20, maxCost: 26, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:ice_spikes', color: -14761783, count: 1, maxUses: 12, xp: 20 },
+      { enabled: true, currency: 'minecraft:emerald', cost: 20, maxCost: 26, secondCurrency: 'minecraft:compass', secondCost: 1, result: 'quark:pathfinders_quill', biome: 'minecraft:cherry_grove', color: -1463832, count: 1, maxUses: 12, xp: 20 }
+    ]
+  }
+}
