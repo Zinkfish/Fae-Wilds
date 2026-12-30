@@ -1,0 +1,21 @@
+Vegan Mob Drops 4.10 by notblue
+https://modrinth.com/datapack/vegan-mob-drops
+
+The recipe, advancement and tag data in config/vegan_drops.json are adapted
+from the Minecraft 1.21.1 content of the installed pack. The data were combined
+into one file. Four shapeless recipes use the supported miscellaneous crafting
+category. No ingredients or results were changed.
+
+The adapted content is distributed under Creative Commons Attribution-
+NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Original credits
+
+Pack name:  Vegan Mob Drops
+Pack URL:   https://modrinth.com/datapack/vegan-mob-drops
+Author:     Nicole / notblue / nicoleisnotblue
+Author URL: https://modrinth.com/user/notblue   
+
+Data pack built with Misode Data Pack Generator (https://misode.github.io/).
+Pack maintained using Visual Studio Code.

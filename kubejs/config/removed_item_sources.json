@@ -1,0 +1,2390 @@
+{
+  "loot": {
+    "betterend:loot_table/blocks/charcoal_block": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:charcoal_block"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "betterend:blocks/charcoal_block"
+    },
+    "betterend:loot_table/chests/biome": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_strange_and_alien"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_grasping_at_stars"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_endseeker"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_eo_dracona"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_ender_hollow"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_moonlit_undercurrents"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_raw"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_pearl"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:terminite_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:ender_shard"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aurora_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_axe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_pickaxe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_hoe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_shovel"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_eye"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:obsidian"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 2.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:flavolite_runed"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aeternium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:amber_gem"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:end_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ghast_tear"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "betterend:umbrella_jungle"
+              }
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:umbrella_tree_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:umbrella_tree_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:small_jellyshroom"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "betterend:lantern_woods"
+              }
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:lucernia_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:lucernia_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:bolux_mushroom"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "betterend:shadow_forest"
+              }
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:dragon_tree_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:dragon_tree_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:shadow_berry"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:shadow_berry_raw"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "betterend:chorus_forest"
+              }
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:pythadendron_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:pythadendron_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:chorus_mushroom_seed"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:handle_attachment_smithing_template"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "betterend:foggy_mushroomland"
+              }
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:mossy_glowshroom_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:mossy_glowshroom_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:blue_vine_seed"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        }
+      ],
+      "random_sequence": "betterend:chests/biome"
+    },
+    "betterend:loot_table/chests/chorus_forest": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_strange_and_alien"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_grasping_at_stars"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_endseeker"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_eo_dracona"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_ender_hollow"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_moonlit_undercurrents"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_raw"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_pearl"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:terminite_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:ender_shard"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aurora_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_axe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_pickaxe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_hoe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_shovel"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_eye"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:obsidian"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 2.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:flavolite_runed"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aeternium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:amber_gem"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:end_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ghast_tear"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:pythadendron_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:pythadendron_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:chorus_mushroom_seed"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:handle_attachment_smithing_template"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        }
+      ],
+      "random_sequence": "betterend:chests/chorus_forest"
+    },
+    "betterend:loot_table/chests/common": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_strange_and_alien"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_grasping_at_stars"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_endseeker"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_eo_dracona"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_ender_hollow"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_moonlit_undercurrents"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_raw"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_pearl"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:terminite_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:ender_shard"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aurora_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_axe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_pickaxe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_hoe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_shovel"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_eye"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:obsidian"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 2.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:flavolite_runed"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aeternium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:amber_gem"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:end_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ghast_tear"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 0.0
+          }
+        }
+      ],
+      "random_sequence": "betterend:chests/common"
+    },
+    "betterend:loot_table/chests/end_village_bonus_loot": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "conditions": [
+                {
+                  "chance": 0.75,
+                  "condition": "minecraft:random_chance"
+                }
+              ],
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:leather_handle_attachment_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "conditions": [
+                {
+                  "chance": 0.7,
+                  "condition": "minecraft:random_chance"
+                }
+              ],
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 2.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:plate_upgrade_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 4.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:aeternium_ingot",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:flavolite_runed_eternal",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:eternal_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 4.0,
+                    "min": 2.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:shulker_shell"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 1.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "chance": 0.2,
+              "condition": "minecraft:random_chance"
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:elytra"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 8.0,
+                    "min": 4.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:firework_rocket",
+              "weight": 8
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 3.0,
+            "min": 1.0
+          }
+        }
+      ],
+      "random_sequence": "betterend:chests/end_village_bonus_loot"
+    },
+    "betterend:loot_table/chests/end_village_loot": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 5.0,
+                    "min": 2.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:leather_wrapped_stick",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 5.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:ender_pearl",
+              "weight": 9
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 4.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:shadow_berry_cooked",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 4.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:blossom_berry_jelly",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:thallasium_shovel_head",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:ender_chest"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 3.0,
+            "min": 1.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "conditions": [
+                {
+                  "chance": 0.7,
+                  "condition": "minecraft:random_chance"
+                }
+              ],
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 2.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:plate_upgrade_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "betterend:chests/end_village_loot"
+    },
+    "betterend:loot_table/chests/end_village_template_loot": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 5.0,
+                    "min": 2.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:leather_wrapped_stick",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 5.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:ender_pearl",
+              "weight": 9
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 4.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:shadow_berry_cooked",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 4.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:blossom_berry_jelly",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:thallasium_shovel_head",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:ender_chest"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 3.0,
+            "min": 1.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 4.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:handle_attachment_smithing_template",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:tool_assembly_smithing_template",
+              "weight": 2
+            }
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "conditions": [
+                {
+                  "chance": 0.75,
+                  "condition": "minecraft:random_chance"
+                }
+              ],
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:leather_handle_attachment_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "conditions": [
+                {
+                  "chance": 0.7,
+                  "condition": "minecraft:random_chance"
+                }
+              ],
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 2.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:plate_upgrade_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:thallasium_upgrade_smithing_template",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:terminite_upgrade_smithing_template",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:aeternium_upgrade_smithing_template",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 1.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "betterend:netherite_upgrade_smithing_template",
+              "weight": 8
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 1.0
+          }
+        }
+      ],
+      "random_sequence": "betterend:chests/end_village_template_loot"
+    },
+    "betterend:loot_table/chests/foggy_mushroomland": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_strange_and_alien"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_grasping_at_stars"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_endseeker"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_eo_dracona"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_ender_hollow"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_moonlit_undercurrents"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_raw"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_pearl"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:terminite_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:ender_shard"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aurora_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_axe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_pickaxe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_hoe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_shovel"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_eye"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:obsidian"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 2.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:flavolite_runed"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aeternium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:amber_gem"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:end_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ghast_tear"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:mossy_glowshroom_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:mossy_glowshroom_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:blue_vine_seed"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        }
+      ],
+      "random_sequence": "betterend:chests/foggy_mushroomland"
+    },
+    "betterend:loot_table/chests/lantern_woods": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_strange_and_alien"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_grasping_at_stars"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_endseeker"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_eo_dracona"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_ender_hollow"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_moonlit_undercurrents"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_raw"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_pearl"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:terminite_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:ender_shard"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aurora_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_axe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_pickaxe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_hoe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_shovel"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_eye"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:obsidian"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 2.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:flavolite_runed"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aeternium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:amber_gem"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:end_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ghast_tear"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:lucernia_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:lucernia_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:bolux_mushroom"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        }
+      ],
+      "random_sequence": "betterend:chests/lantern_woods"
+    },
+    "betterend:loot_table/chests/shadow_forest": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_strange_and_alien"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_grasping_at_stars"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_endseeker"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_eo_dracona"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_ender_hollow"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_moonlit_undercurrents"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_raw"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_pearl"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:terminite_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:ender_shard"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aurora_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_axe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_pickaxe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_hoe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_shovel"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_eye"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:obsidian"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 2.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:flavolite_runed"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aeternium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:amber_gem"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:end_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ghast_tear"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:dragon_tree_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:dragon_tree_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:shadow_berry"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:shadow_berry_raw"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        }
+      ],
+      "random_sequence": "betterend:chests/shadow_forest"
+    },
+    "betterend:loot_table/chests/umbrella_jungle": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_strange_and_alien"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_grasping_at_stars"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_endseeker"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_eo_dracona"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_ender_hollow"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:music_disc_moonlit_undercurrents"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_raw"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_pearl"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:terminite_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:ender_shard"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aurora_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_axe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_pickaxe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_hoe"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:thallasium_shovel"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_eye"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:obsidian"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 2.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:flavolite_runed"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:aeternium_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:amber_gem"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:end_crystal"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ghast_tear"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 0.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:umbrella_tree_planks"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:umbrella_tree_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:small_jellyshroom"
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 8.0,
+            "min": 4.0
+          }
+        }
+      ],
+      "random_sequence": "betterend:chests/umbrella_jungle"
+    },
+    "betterend:loot_table/gameplay/fishing/treasure": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "betterend:terminite_sword_blade"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:terminite_forged_plate"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "betterend:menger_sponge"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "damage": {
+                    "type": "minecraft:uniform",
+                    "max": 0.25,
+                    "min": 0.0
+                  },
+                  "function": "minecraft:set_damage"
+                },
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": 30.0,
+                  "options": "#minecraft:on_random_loot"
+                }
+              ],
+              "name": "minecraft:bow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "damage": {
+                    "type": "minecraft:uniform",
+                    "max": 0.25,
+                    "min": 0.0
+                  },
+                  "function": "minecraft:set_damage"
+                },
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": 30.0,
+                  "options": "#minecraft:on_random_loot"
+                }
+              ],
+              "name": "minecraft:fishing_rod"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": 30.0,
+                  "options": "#minecraft:on_random_loot"
+                }
+              ],
+              "name": "minecraft:book"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "betterend:gameplay/fishing/treasure"
+    },
+    "create:loot_table/blocks/cart_assembler": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "create:cart_assembler"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "create:blocks/cart_assembler"
+    },
+    "create:loot_table/blocks/gantry_carriage": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "create:gantry_carriage"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "create:blocks/gantry_carriage"
+    },
+    "enderscape:loot_table/blocks/end_stone_slab": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "enderscape:end_stone_slab"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "enderscape:blocks/end_stone_slab"
+    },
+    "enderscape:loot_table/blocks/end_stone_stairs": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "enderscape:end_stone_stairs"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "enderscape:blocks/end_stone_stairs"
+    },
+    "enderscape:loot_table/blocks/end_stone_wall": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "enderscape:end_stone_wall"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "enderscape:blocks/end_stone_wall"
+    },
+    "irons_artifice:loot_table/loadouts/drowned_pirate/loadout": {
+      "type": "minecraft:empty",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:spiral_tip_modifier"
+            }
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:bayonet_attachment_modifier"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "irons_artifice:loadouts/drowned_pirate/loadout"
+    },
+    "irons_artifice:loot_table/loadouts/illificer/aux_modifier": {
+      "type": "minecraft:empty",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:scattershot_modifier"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:wind_chamber_modifier"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:singularity_charge_modifier"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:lead_core_modifier"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:trick_bullet_modifier"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:voltaic_core_modifier"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "irons_artifice:loadouts/illificer/aux_modifier"
+    },
+    "irons_artifice:loot_table/loadouts/illificer/main_modifier": {
+      "type": "minecraft:empty",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:seeking_powder_modifier"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:incendiary_tip_modifier"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:frozen_jacket_modifier"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "irons_artifice:voltaic_core_modifier"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "irons_artifice:loadouts/illificer/main_modifier"
+    },
+    "irons_lib:loot_table/blocks/player_statue": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:copy_components",
+                  "include": [
+                    "irons_lib:statue_item_data"
+                  ],
+                  "source": "block_entity"
+                }
+              ],
+              "name": "irons_lib:player_statue"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ]
+    },
+    "irons_lib:loot_table/blocks/transmog_table": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "irons_lib:transmog_table"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ]
+    },
+    "irons_patreon_lib:loot_table/blocks/player_statue": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:copy_components",
+                  "include": [
+                    "irons_lib:statue_item_data"
+                  ],
+                  "source": "block_entity"
+                }
+              ],
+              "name": "irons_lib:player_statue"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ]
+    },
+    "irons_patreon_lib:loot_table/blocks/transmog_table": {
+      "type": "minecraft:block",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "irons_lib:transmog_table"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ]
+    }
+  },
+  "ingredients": {
+    "betterend:aeternium_axe": [
+      "betterend:aeternium_axe_head",
+      "betterend:leather_handle_attachment_smithing_template"
+    ],
+    "betterend:aeternium_boots": [
+      "betterend:plate_upgrade_smithing_template"
+    ],
+    "betterend:aeternium_chestplate": [
+      "betterend:plate_upgrade_smithing_template"
+    ],
+    "betterend:aeternium_hammer": [
+      "betterend:aeternium_hammer_head",
+      "betterend:leather_handle_attachment_smithing_template"
+    ],
+    "betterend:aeternium_helmet": [
+      "betterend:plate_upgrade_smithing_template"
+    ],
+    "betterend:aeternium_hoe": [
+      "betterend:aeternium_hoe_head",
+      "betterend:leather_handle_attachment_smithing_template"
+    ],
+    "betterend:aeternium_leggings": [
+      "betterend:plate_upgrade_smithing_template"
+    ],
+    "betterend:aeternium_pickaxe": [
+      "betterend:aeternium_pickaxe_head",
+      "betterend:leather_handle_attachment_smithing_template"
+    ],
+    "betterend:aeternium_shovel": [
+      "betterend:aeternium_shovel_head",
+      "betterend:leather_handle_attachment_smithing_template"
+    ],
+    "betterend:aeternium_sword": [
+      "betterend:aeternium_sword_blade",
+      "betterend:aeternium_sword_handle",
+      "betterend:tool_assembly_smithing_template"
+    ],
+    "betterend:aeternium_sword_handle": [
+      "betterend:terminite_upgrade_smithing_template"
+    ],
+    "betterend:charcoal_from_block": [
+      "betterend:charcoal_block"
+    ],
+    "betterend:compat/vanillabackport/aeternium_spear": [
+      "betterend:leather_handle_attachment_smithing_template"
+    ],
+    "betterend:compat/vanillabackport/terminite_spear": [
+      "betterend:handle_attachment_smithing_template"
+    ],
+    "betterend:compat/vanillabackport/thallasium_spear": [
+      "betterend:handle_attachment_smithing_template"
+    ],
+    "betterend:copy_handle_attachment": [
+      "betterend:handle_attachment_smithing_template"
+    ],
+    "betterend:copy_leather_handle_attachment": [
+      "betterend:leather_handle_attachment_smithing_template"
+    ],
+    "betterend:copy_netherite_upgrade": [
+      "betterend:netherite_upgrade_smithing_template"
+    ],
+    "betterend:copy_plate_upgrade": [
+      "betterend:plate_upgrade_smithing_template"
+    ],
+    "betterend:copy_terminite_upgrade": [
+      "betterend:terminite_upgrade_smithing_template"
+    ],
+    "betterend:copy_thallasium_upgrade": [
+      "betterend:thallasium_upgrade_smithing_template"
+    ],
+    "betterend:copy_tool_assembly": [
+      "betterend:tool_assembly_smithing_template"
+    ],
+    "betterend:netherite_hammer": [
+      "betterend:diamond_hammer",
+      "betterend:netherite_upgrade_smithing_template"
+    ],
+    "betterend:terminite_anvil_updrade": [
+      "betterend:terminite_anvil"
+    ],
+    "betterend:terminite_axe": [
+      "betterend:handle_attachment_smithing_template",
+      "betterend:terminite_axe_head"
+    ],
+    "betterend:terminite_axe_nugget_blasting": [
+      "betterend:terminite_axe"
+    ],
+    "betterend:terminite_axe_nugget_smelting": [
+      "betterend:terminite_axe"
+    ],
+    "betterend:terminite_hammer": [
+      "betterend:handle_attachment_smithing_template"
+    ],
+    "betterend:terminite_hammer_nugget_blasting": [
+      "betterend:terminite_hammer"
+    ],
+    "betterend:terminite_hammer_nugget_smelting": [
+      "betterend:terminite_hammer"
+    ],
+    "betterend:terminite_hoe": [
+      "betterend:handle_attachment_smithing_template",
+      "betterend:terminite_hoe_head"
+    ],
+    "betterend:terminite_hoe_nugget_blasting": [
+      "betterend:terminite_hoe"
+    ],
+    "betterend:terminite_hoe_nugget_smelting": [
+      "betterend:terminite_hoe"
+    ],
+    "betterend:terminite_pickaxe": [
+      "betterend:handle_attachment_smithing_template",
+      "betterend:terminite_pickaxe_head"
+    ],
+    "betterend:terminite_pickaxe_nugget_blasting": [
+      "betterend:terminite_pickaxe"
+    ],
+    "betterend:terminite_pickaxe_nugget_smelting": [
+      "betterend:terminite_pickaxe"
+    ],
+    "betterend:terminite_shovel": [
+      "betterend:handle_attachment_smithing_template",
+      "betterend:terminite_shovel_head"
+    ],
+    "betterend:terminite_sword": [
+      "betterend:terminite_sword_blade",
+      "betterend:terminite_sword_handle",
+      "betterend:tool_assembly_smithing_template"
+    ],
+    "betterend:terminite_sword_handle": [
+      "betterend:terminite_upgrade_smithing_template"
+    ],
+    "betterend:terminite_sword_nugget_blasting": [
+      "betterend:terminite_sword"
+    ],
+    "betterend:terminite_sword_nugget_smelting": [
+      "betterend:terminite_sword"
+    ],
+    "betterend:thallasium_anvil_updrade": [
+      "betterend:terminite_upgrade_smithing_template",
+      "betterend:thallasium_anvil"
+    ],
+    "betterend:thallasium_axe": [
+      "betterend:handle_attachment_smithing_template",
+      "betterend:thallasium_axe_head"
+    ],
+    "betterend:thallasium_axe_nugget_blasting": [
+      "betterend:thallasium_axe"
+    ],
+    "betterend:thallasium_axe_nugget_smelting": [
+      "betterend:thallasium_axe"
+    ],
+    "betterend:thallasium_hammer": [
+      "betterend:handle_attachment_smithing_template"
+    ],
+    "betterend:thallasium_hammer_nugget_blasting": [
+      "betterend:thallasium_hammer"
+    ],
+    "betterend:thallasium_hammer_nugget_smelting": [
+      "betterend:thallasium_hammer"
+    ],
+    "betterend:thallasium_hoe": [
+      "betterend:handle_attachment_smithing_template",
+      "betterend:thallasium_hoe_head"
+    ],
+    "betterend:thallasium_hoe_nugget_blasting": [
+      "betterend:thallasium_hoe"
+    ],
+    "betterend:thallasium_hoe_nugget_smelting": [
+      "betterend:thallasium_hoe"
+    ],
+    "betterend:thallasium_pickaxe": [
+      "betterend:handle_attachment_smithing_template",
+      "betterend:thallasium_pickaxe_head"
+    ],
+    "betterend:thallasium_pickaxe_nugget_blasting": [
+      "betterend:thallasium_pickaxe"
+    ],
+    "betterend:thallasium_pickaxe_nugget_smelting": [
+      "betterend:thallasium_pickaxe"
+    ],
+    "betterend:thallasium_shovel": [
+      "betterend:handle_attachment_smithing_template",
+      "betterend:thallasium_shovel_head"
+    ],
+    "betterend:thallasium_sword": [
+      "betterend:thallasium_sword_blade",
+      "betterend:thallasium_sword_handle",
+      "betterend:tool_assembly_smithing_template"
+    ],
+    "betterend:thallasium_sword_handle": [
+      "betterend:thallasium_upgrade_smithing_template"
+    ],
+    "betterend:thallasium_sword_nugget_blasting": [
+      "betterend:thallasium_sword"
+    ],
+    "betterend:thallasium_sword_nugget_smelting": [
+      "betterend:thallasium_sword"
+    ],
+    "crittersandcompanions:pearl_necklace_2": [
+      "crittersandcompanions:pearl_necklace_1"
+    ],
+    "crittersandcompanions:pearl_necklace_3": [
+      "crittersandcompanions:pearl_necklace_2"
+    ],
+    "croaks:tntrecipe": [
+      "croaks:dynamite_item"
+    ]
+  }
+}

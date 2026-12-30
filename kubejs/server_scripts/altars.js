@@ -1,16 +1,8 @@
-// KubeJS, Minecraft, Curios
-// Build each altar and trade one offering for the sign it represents.
-
-// Change the offering here. Use a full item ID, including the mod name.
-const OFFERINGS = {
-  hare: 'minecraft:amethyst_shard',
-  wolf: 'minecraft:diamond',
-  bird: 'minecraft:redstone',
-  mortal: 'minecraft:quartz',
-  bear: 'minecraft:copper_ingot',
-  stag: 'minecraft:emerald',
-  fish: 'minecraft:lapis_lazuli'
-}
+// The same list registers the Curios, both altar heights and the slot's accepted items.
+ServerEvents.tags('item', event => {
+  event.removeAll('curios:constellation')
+  event.add('curios:constellation', Object.keys(global.signTitles))
+})
 
 const $CuriosApi = Java.loadClass('top.theillusivec4.curios.api.CuriosApi')
 
@@ -24,26 +16,12 @@ function getConstellationSlot(player) {
 }
 
 function activateAltar(player, sign) {
-  let offering = OFFERINGS[sign]
-  let held = player.mainHandItem
-  if (held.isEmpty() || held.id != offering) {
-    let hint = Text.of('Offer 1 ').append(Item.of(offering).hoverName)
-    player.displayClientMessage(hint, true)
-    return
-  }
-
   let slot = getConstellationSlot(player)
   if (!slot) return
 
   let item = 'kubejs:constellation_' + sign
-  if (slot.getStackInSlot(0).id == item) {
-    player.displayClientMessage(Text.of('This sign is already yours.'), true)
-    return
-  }
-
-  // Only spend the offering once Curios confirms the swap, even in Creative.
+  if (slot.getStackInSlot(0).id == item) return
   slot.setStackInSlot(0, Item.of(item))
-  if (slot.getStackInSlot(0).id == item) held.shrink(1)
 }
 
 function getColumn(block, height, size) {
@@ -88,7 +66,7 @@ function registerAltar(sign, parts) {
 }
 
 // Block IDs run from bottom to top. Keep them in sync with constellations.js.
-Object.keys(OFFERINGS).forEach(sign => {
+Object.keys(global.constellations).forEach(sign => {
   let base = 'kubejs:altar_' + sign
   let tall = base + '_tall'
   registerAltar(sign, [base, base + '_top'])

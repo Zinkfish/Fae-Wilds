@@ -1,0 +1,1456 @@
+{
+  "global:advancement/notblue": {
+    "display": {
+      "icon": {
+        "id": "minecraft:player_head",
+        "components": {
+          "minecraft:profile": {
+            "properties": [
+              {
+                "name": "textures",
+                "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzE5MGY0MjViYzcwZjg2NmZjMGY1NGUxNGE1NDIxMjgwMjcxYzg2NDBmMmY1Y2VjODE1ZDY3YzE0OTI1MjEyOCJ9fX0="
+              }
+            ]
+          }
+        }
+      },
+      "title": "notblue",
+      "description": "modrinth.com/user/notblue",
+      "show_toast": false,
+      "announce_to_chat": false
+    },
+    "parent": "global:root",
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:tick"
+      }
+    }
+  },
+  "global:advancement/root": {
+    "display": {
+      "icon": {
+        "id": "minecraft:knowledge_book"
+      },
+      "title": "Installed Data Packs",
+      "description": "",
+      "background": "minecraft:textures/block/gray_concrete.png",
+      "show_toast": false,
+      "announce_to_chat": false
+    },
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:tick"
+      }
+    }
+  },
+  "vegan_drops:advancement/about_vegan_mob_drops": {
+    "display": {
+      "icon": {
+        "id": "minecraft:rabbit_hide"
+      },
+      "title": "Vegan Mob Drops",
+      "description": "Save passive mobs by using vegan ingredients to craft leather, feathers and more. For Minecraft 1.21+.",
+      "show_toast": false,
+      "announce_to_chat": false
+    },
+    "parent": "global:notblue",
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:tick"
+      }
+    }
+  },
+  "vegan_drops:advancement/recipes/building_blocks/wet_sponge": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:wet_sponge"
+        }
+      },
+      "has_all_ingredients": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:green_wool"
+            },
+            {
+              "items": "minecraft:yellow_wool"
+            },
+            {
+              "items": "minecraft:white_wool"
+            },
+            {
+              "items": "minecraft:water_bucket"
+            },
+            {
+              "items": "minecraft:tropical_fish"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_all_ingredients"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:wet_sponge"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/black_dye_from_vegan_sources": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_coal_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:black_dye_from_coal"
+        }
+      },
+      "has_the_charcoal_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:black_dye_from_charcoal"
+        }
+      },
+      "has_the_coal_block_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:black_dye_from_coal_block"
+        }
+      },
+      "has_coal": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:coal"
+            }
+          ]
+        }
+      },
+      "has_charcoal": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:charcoal"
+            }
+          ]
+        }
+      },
+      "has_coal_block": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:coal_block"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_coal_recipe",
+        "has_the_charcoal_recipe",
+        "has_the_coal_block_recipe",
+        "has_coal",
+        "has_charcoal",
+        "has_coal_block"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:black_dye_from_charcoal",
+        "vegan_drops:black_dye_from_coal",
+        "vegan_drops:black_dye_from_coal_block"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/bone_from_bone_meal": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:bone_from_bone_meal"
+        }
+      },
+      "has_bone_meal": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bone_meal"
+            }
+          ]
+        }
+      },
+      "has_mirrored_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:bone_from_bone_meal_2"
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_bone_meal",
+        "has_mirrored_recipe"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:bone_from_bone_meal",
+        "vegan_drops:bone_from_bone_meal_2"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/feather": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:feather"
+        }
+      },
+      "has_paper": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:paper"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_paper"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:feather"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/glow_ink_sac": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_glow_ink_sac"
+        }
+      },
+      "has_mirrored_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_glow_ink_sac_2"
+        }
+      },
+      "has_glowstone_dust": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glowstone_dust"
+            }
+          ]
+        }
+      },
+      "has_glow_berries": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glow_berries"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_mirrored_recipe",
+        "has_glowstone_dust",
+        "has_glow_berries"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_glow_ink_sac",
+        "vegan_drops:vegan_glow_ink_sac_2"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/ink_sac": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_ink_sac"
+        }
+      },
+      "has_black_dye": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:black_dye"
+            }
+          ]
+        }
+      },
+      "has_the_recipe_mirror": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_ink_sac_2"
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_black_dye",
+        "has_the_recipe_mirror"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_ink_sac",
+        "vegan_drops:vegan_ink_sac_2"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/leather_from_rotten_flesh": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:leather_from_rotten_flesh_smelting"
+        }
+      },
+      "has_rotten_flesh": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:rotten_flesh"
+            }
+          ]
+        }
+      },
+      "has_the_recipe_smoker": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:leather_from_rotten_flesh_smoking"
+        }
+      },
+      "has_the_recipe_campfire": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:leather_from_rotten_flesh_campfire"
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_rotten_flesh",
+        "has_the_recipe_smoker",
+        "has_the_recipe_campfire"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:leather_from_rotten_flesh_smelting",
+        "vegan_drops:leather_from_rotten_flesh_smoking",
+        "vegan_drops:leather_from_rotten_flesh_campfire"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/rabbit_hide_from_leather": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:rabbit_hide_from_leather"
+        }
+      },
+      "has_leather": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:leather"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_leather"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:rabbit_hide_from_leather"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/string": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:string_from_wool"
+        }
+      },
+      "has_the_other_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:string_from_wheat"
+        }
+      },
+      "has_wheat": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:wheat"
+            }
+          ]
+        }
+      },
+      "has_wool": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#minecraft:wool"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_the_other_recipe",
+        "has_wheat",
+        "has_wool"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:string_from_wheat",
+        "vegan_drops:string_from_wool"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/vegan_armadillo_scute": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_armadillo_scute"
+        }
+      },
+      "has_bone_block": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bone_block"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_bone_block"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_armadillo_scute"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/vegan_fish": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_cod"
+        }
+      },
+      "has_bone_meal": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bone_meal"
+            }
+          ]
+        }
+      },
+      "has_salmon_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_salmon"
+        }
+      },
+      "has_tropical_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_tropical_fish"
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_bone_meal",
+        "has_salmon_recipe",
+        "has_tropical_recipe"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_cod",
+        "vegan_drops:vegan_salmon",
+        "vegan_drops:vegan_tropical_fish"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/vegan_honey_bottle": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_honey_bottle"
+        }
+      },
+      "has_sugar": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:sugar"
+            }
+          ]
+        }
+      },
+      "has_flower": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#vegan_drops:small_flowers"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_sugar",
+        "has_flower"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_honey_bottle"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/vegan_honeycomb": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_honeycomb"
+        }
+      },
+      "has_honey_block": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:honey_block"
+            }
+          ]
+        }
+      },
+      "has_bone_meal": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bone_meal"
+            }
+          ]
+        }
+      },
+      "has_honey_bottle": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:honey_bottle"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_honey_block",
+        "has_bone_meal",
+        "has_honey_bottle"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_honeycomb"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/vegan_pufferfish": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_pufferfish"
+        }
+      },
+      "has_poisonous_potato": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:poisonous_potato"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_poisonous_potato"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_pufferfish"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/vegan_rabbit_foot": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_rabbit_foot"
+        }
+      },
+      "has_rabbit_hide": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:rabbit_hide"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_rabbit_hide"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_rabbit_foot"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/vegan_rabbit_hide": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_rabbit_hide"
+        }
+      },
+      "has_honeycomb": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:honeycomb"
+            }
+          ]
+        }
+      },
+      "has_paper": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:paper"
+            }
+          ]
+        }
+      },
+      "has_string": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:string"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_honeycomb",
+        "has_paper",
+        "has_string"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_rabbit_hide"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/misc/vegan_turtle_scute": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_turtle_scute"
+        }
+      },
+      "has_bone_block": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bone_block"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_bone_block"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_turtle_scute"
+      ]
+    },
+    "sends_telemetry_event": false
+  },
+  "vegan_drops:advancement/recipes/redstone/vegan_slime_block": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_the_recipe": {
+        "trigger": "minecraft:recipe_unlocked",
+        "conditions": {
+          "recipe": "vegan_drops:vegan_slime_block"
+        }
+      },
+      "has_honey_bottle": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:honey_bottle"
+            }
+          ]
+        }
+      },
+      "has_seagrass": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:seagrass"
+            }
+          ]
+        }
+      },
+      "has_bone_meal": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bone_meal"
+            }
+          ]
+        }
+      },
+      "has_honey_block": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:honey_block"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_the_recipe",
+        "has_honey_bottle",
+        "has_honey_block",
+        "has_bone_meal",
+        "has_seagrass"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "vegan_drops:vegan_slime_block"
+      ]
+    }
+  },
+  "vegan_drops:recipe/black_dye_from_charcoal": {
+    "type": "minecraft:crafting_shapeless",
+    "group": "black_dye",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "minecraft:charcoal"
+      }
+    ],
+    "result": {
+      "id": "minecraft:black_dye"
+    }
+  },
+  "vegan_drops:recipe/black_dye_from_coal": {
+    "type": "minecraft:crafting_shapeless",
+    "group": "black_dye",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "minecraft:coal"
+      }
+    ],
+    "result": {
+      "id": "minecraft:black_dye"
+    }
+  },
+  "vegan_drops:recipe/black_dye_from_coal_block": {
+    "type": "minecraft:crafting_shaped",
+    "group": "black_dye",
+    "category": "misc",
+    "pattern": [
+      "x",
+      "x"
+    ],
+    "key": {
+      "x": {
+        "item": "minecraft:coal_block"
+      }
+    },
+    "result": {
+      "id": "minecraft:black_dye",
+      "count": 20
+    }
+  },
+  "vegan_drops:recipe/bone_from_bone_meal": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "  x",
+      " x ",
+      "x  "
+    ],
+    "key": {
+      "x": {
+        "item": "minecraft:bone_meal"
+      }
+    },
+    "result": {
+      "id": "minecraft:bone"
+    }
+  },
+  "vegan_drops:recipe/bone_from_bone_meal_2": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "x  ",
+      " x ",
+      "  x"
+    ],
+    "key": {
+      "x": {
+        "item": "minecraft:bone_meal"
+      }
+    },
+    "result": {
+      "id": "minecraft:bone"
+    }
+  },
+  "vegan_drops:recipe/feather": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "minecraft:stick"
+      },
+      {
+        "item": "minecraft:paper"
+      },
+      {
+        "item": "minecraft:paper"
+      },
+      {
+        "item": "minecraft:string"
+      }
+    ],
+    "result": {
+      "id": "minecraft:feather"
+    }
+  },
+  "vegan_drops:recipe/leather_from_rotten_flesh_campfire": {
+    "type": "minecraft:campfire_cooking",
+    "category": "misc",
+    "ingredient": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "result": {
+      "id": "minecraft:leather"
+    },
+    "experience": 0.4,
+    "cookingtime": 600
+  },
+  "vegan_drops:recipe/leather_from_rotten_flesh_smelting": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "result": {
+      "id": "minecraft:leather"
+    },
+    "experience": 0.4,
+    "cookingtime": 200
+  },
+  "vegan_drops:recipe/leather_from_rotten_flesh_smoking": {
+    "type": "minecraft:smoking",
+    "category": "misc",
+    "ingredient": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "result": {
+      "id": "minecraft:leather"
+    },
+    "experience": 0.4,
+    "cookingtime": 100
+  },
+  "vegan_drops:recipe/rabbit_hide_from_leather": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "group": "rabbit_hide",
+    "ingredients": [
+      {
+        "item": "minecraft:leather"
+      }
+    ],
+    "result": {
+      "id": "minecraft:rabbit_hide",
+      "count": 4
+    }
+  },
+  "vegan_drops:recipe/string_from_wheat": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "group": "string",
+    "ingredients": [
+      {
+        "item": "minecraft:wheat"
+      },
+      {
+        "item": "minecraft:wheat"
+      },
+      {
+        "item": "minecraft:wheat"
+      },
+      {
+        "item": "minecraft:wheat"
+      }
+    ],
+    "result": {
+      "id": "minecraft:string",
+      "count": 3
+    }
+  },
+  "vegan_drops:recipe/string_from_wool": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "group": "string",
+    "ingredients": [
+      {
+        "tag": "minecraft:wool"
+      }
+    ],
+    "result": {
+      "id": "minecraft:string",
+      "count": 4
+    }
+  },
+  "vegan_drops:recipe/vegan_armadillo_scute": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "BA ",
+      "ABA",
+      "BAB"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:coarse_dirt"
+      },
+      "B": {
+        "item": "minecraft:bone_block"
+      }
+    },
+    "result": {
+      "id": "minecraft:armadillo_scute",
+      "count": 4
+    }
+  },
+  "vegan_drops:recipe/vegan_cod": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "minecraft:potato"
+      },
+      {
+        "item": "minecraft:seagrass"
+      },
+      {
+        "item": "minecraft:seagrass"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      }
+    ],
+    "result": {
+      "id": "minecraft:cod"
+    }
+  },
+  "vegan_drops:recipe/vegan_glow_ink_sac": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "group": "glow_ink_sac",
+    "pattern": [
+      "GGG",
+      "GGG",
+      " LS"
+    ],
+    "key": {
+      "G": [
+        {
+          "item": "minecraft:glow_berries"
+        },
+        {
+          "item": "minecraft:glowstone_dust"
+        }
+      ],
+      "S": {
+        "item": "minecraft:string"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "id": "minecraft:glow_ink_sac",
+      "count": 6
+    }
+  },
+  "vegan_drops:recipe/vegan_glow_ink_sac_2": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "group": "glow_ink_sac",
+    "pattern": [
+      "GGG",
+      "GGG",
+      "SL "
+    ],
+    "key": {
+      "G": [
+        {
+          "item": "minecraft:glow_berries"
+        },
+        {
+          "item": "minecraft:glowstone_dust"
+        }
+      ],
+      "S": {
+        "item": "minecraft:string"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "id": "minecraft:glow_ink_sac",
+      "count": 6
+    }
+  },
+  "vegan_drops:recipe/vegan_honey_bottle": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "minecraft:potion"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "tag": "vegan_drops:small_flowers"
+      }
+    ],
+    "result": {
+      "id": "minecraft:honey_bottle"
+    }
+  },
+  "vegan_drops:recipe/vegan_honeycomb": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "HHH",
+      "BBB",
+      "HHH"
+    ],
+    "key": {
+      "H": {
+        "item": "minecraft:honey_block"
+      },
+      "B": {
+        "item": "minecraft:bone_meal"
+      }
+    },
+    "result": {
+      "id": "minecraft:honeycomb",
+      "count": 3
+    }
+  },
+  "vegan_drops:recipe/vegan_ink_sac": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "group": "ink_sac",
+    "pattern": [
+      "BBB",
+      "BBB",
+      " LS"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:black_dye"
+      },
+      "S": {
+        "item": "minecraft:string"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "id": "minecraft:ink_sac",
+      "count": 6
+    }
+  },
+  "vegan_drops:recipe/vegan_ink_sac_2": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "group": "ink_sac",
+    "pattern": [
+      "BBB",
+      "BBB",
+      "SL "
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:black_dye"
+      },
+      "S": {
+        "item": "minecraft:string"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "id": "minecraft:ink_sac",
+      "count": 6
+    }
+  },
+  "vegan_drops:recipe/vegan_pufferfish": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "minecraft:poisonous_potato"
+      },
+      {
+        "item": "minecraft:seagrass"
+      },
+      {
+        "item": "minecraft:seagrass"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      }
+    ],
+    "result": {
+      "id": "minecraft:pufferfish"
+    }
+  },
+  "vegan_drops:recipe/vegan_rabbit_foot": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "HHH",
+      "HBH",
+      "HHH"
+    ],
+    "key": {
+      "H": {
+        "item": "minecraft:rabbit_hide"
+      },
+      "B": {
+        "item": "minecraft:bone"
+      }
+    },
+    "result": {
+      "id": "minecraft:rabbit_foot"
+    }
+  },
+  "vegan_drops:recipe/vegan_rabbit_hide": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "group": "rabbit_hide",
+    "pattern": [
+      "PSP",
+      "SHS",
+      "PSP"
+    ],
+    "key": {
+      "P": {
+        "item": "minecraft:paper"
+      },
+      "H": {
+        "item": "minecraft:honeycomb"
+      },
+      "S": {
+        "item": "minecraft:string"
+      }
+    },
+    "result": {
+      "id": "minecraft:rabbit_hide"
+    }
+  },
+  "vegan_drops:recipe/vegan_salmon": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "minecraft:beetroot"
+      },
+      {
+        "item": "minecraft:seagrass"
+      },
+      {
+        "item": "minecraft:seagrass"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      }
+    ],
+    "result": {
+      "id": "minecraft:salmon"
+    }
+  },
+  "vegan_drops:recipe/vegan_slime_block": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "minecraft:honey_block"
+      },
+      {
+        "item": "minecraft:seagrass"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      }
+    ],
+    "result": {
+      "id": "minecraft:slime_block"
+    }
+  },
+  "vegan_drops:recipe/vegan_tropical_fish": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "minecraft:carrot"
+      },
+      {
+        "item": "minecraft:seagrass"
+      },
+      {
+        "item": "minecraft:seagrass"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      }
+    ],
+    "result": {
+      "id": "minecraft:tropical_fish"
+    }
+  },
+  "vegan_drops:recipe/vegan_turtle_scute": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " A ",
+      "ABA",
+      "CAC"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:seagrass"
+      },
+      "B": {
+        "item": "minecraft:bone_block"
+      },
+      "C": {
+        "item": "minecraft:bone_meal"
+      }
+    },
+    "result": {
+      "id": "minecraft:turtle_scute",
+      "count": 4
+    }
+  },
+  "vegan_drops:recipe/wet_sponge": {
+    "type": "minecraft:crafting_shaped",
+    "category": "equipment",
+    "pattern": [
+      "FYF",
+      "GBG",
+      "FWF"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:water_bucket"
+      },
+      "F": {
+        "item": "minecraft:tropical_fish"
+      },
+      "Y": {
+        "item": "minecraft:yellow_wool"
+      },
+      "G": {
+        "item": "minecraft:green_wool"
+      },
+      "W": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "id": "minecraft:wet_sponge",
+      "count": 1
+    }
+  },
+  "vegan_drops:tags/item/small_flowers": {
+    "values": [
+      "minecraft:dandelion",
+      "minecraft:poppy",
+      "minecraft:blue_orchid",
+      "minecraft:allium",
+      "minecraft:azure_bluet",
+      "minecraft:red_tulip",
+      "minecraft:orange_tulip",
+      "minecraft:white_tulip",
+      "minecraft:pink_tulip",
+      "minecraft:oxeye_daisy",
+      "minecraft:cornflower",
+      "minecraft:lily_of_the_valley",
+      "minecraft:torchflower",
+      "minecraft:pink_petals"
+    ]
+  }
+}

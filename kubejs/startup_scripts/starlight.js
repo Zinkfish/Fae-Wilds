@@ -1,5 +1,5 @@
 // KubeJS, Curios, NeoForge
-// Tell the wearer when their sign changes, then draw the sky and play the two cues.
+// Tell the wearer when their sign changes, then draw the sky and start the music.
 NativeEvents.onEvent('top.theillusivec4.curios.api.event.CurioChangeEvent', event => {
   let player = event.getEntity()
   if (!player.isPlayer() || player.level.isClientSide()) return
@@ -9,31 +9,28 @@ NativeEvents.onEvent('top.theillusivec4.curios.api.event.CurioChangeEvent', even
   player.sendData('sign_sky', {sign: String(event.getTo().id)})
 })
 
-// Timing is in seconds. Edit the words in client_scripts/sign_sky.js.
-const REVEAL_SECONDS = 10
-const FADE_IN = 0.5
-const FADE_OUT = 1
-const STAR_COUNT = 145
+const reveal = global.altarConfig.sky
+const colors = reveal.colors
 
 function skyOpacity(elapsed) {
-  let remaining = REVEAL_SECONDS - elapsed
-  let progress = Math.max(0, Math.min(1, elapsed / FADE_IN, remaining / FADE_OUT))
+  let remaining = reveal.duration - elapsed
+  let progress = Math.max(0, Math.min(1, elapsed / reveal.fadeIn, remaining / reveal.fadeOut))
   return progress * progress * (3 - 2 * progress)
 }
 
 function drawStars(graphics, elapsed, color) {
   let width = graphics.guiWidth()
   let height = graphics.guiHeight()
-  graphics.fillGradient(0, 0, width, height, color(0x020617, 1), color(0x211842, 1))
+  graphics.fillGradient(0, 0, width, height, color(colors.zenith, 1), color(colors.horizon, 1))
 
   // Give each star a fixed starting point so it drifts smoothly between frames.
-  for (let i = 1; i <= STAR_COUNT; i++) {
+  for (let i = 1; i <= reveal.stars; i++) {
     let x = Math.floor((i * 0.618034 % 1) * width)
     let y = Math.floor(((i * i * 0.1371 % 1) * height + height - elapsed * 1.6) % height)
     if (Math.abs(x - width / 2) < 110 && y > height / 2 - 35 && y < height / 2 + 95) continue
 
     let light = 0.61 + 0.35 * Math.sin(i + 3 * elapsed)
-    let tint = color(i % 4 ? 0xb4d9ff : 0xffdc91, light)
+    let tint = color(i % 4 ? colors.star : colors.goldStar, light)
     graphics.fill(x, y, x + 1, y + 1, tint)
     if (i % 11 == 0) {
       graphics.fill(x - 1, y, x + 2, y + 1, tint)
@@ -46,7 +43,7 @@ function drawSign(graphics, icon, elapsed) {
   let pose = graphics.pose()
   let burst = Math.min(1, elapsed / 0.64)
   let zoom = (1 - Math.pow(1 - burst, 3)) * (3 + 3 * Math.sin(burst * Math.PI))
-  zoom *= Math.min(1, (REVEAL_SECONDS - elapsed) * 2)
+  zoom *= Math.min(1, (reveal.duration - elapsed) * 2)
 
   pose.pushPose()
   try {
@@ -66,16 +63,16 @@ function drawSkyText(graphics, font, sky, elapsed, fade, color) {
     graphics.drawCenteredString(font, Text.of(String(text)), 0, y + rise, color(tint, opacity))
   }
 
-  line(sky.title, -28, 0xffdc90, 0.55)
-  line(sky.lore, -12, 0xc7c7ec, 0.78)
-  graphics.fill(-52, 4, 53, 5, color(0xc99e61, 0.7))
-  graphics.fill(-1, 3, 2, 6, color(0xffe3a2, 1))
+  line(sky.title, -28, colors.title, 0.55)
+  line(sky.lore, -12, colors.lore, 0.78)
+  graphics.fill(-52, 4, 53, 5, color(colors.divider, 0.7))
+  graphics.fill(-1, 3, 2, 6, color(colors.accent, 1))
 
   sky.stats.forEach((text, index) => {
-    let tint = index == 3 ? 0xff999b : 0xa4f3da
+    let tint = index == 3 ? colors.drawback : colors.benefit
     line(text, 15 + 15 * index, tint, 1 + index * 0.17)
   })
-  line(sky.mark, 80, 0xffdc90, 1.7)
+  line(sky.mark, 80, colors.title, 1.7)
 }
 
 function renderSky(graphics, client, sky, elapsed) {
@@ -109,9 +106,7 @@ if (Platform.isClientEnvironment()) {
   let $Event = Java.loadClass('net.minecraft.sounds.SoundEvent')
   let $Id = Java.loadClass('net.minecraft.resources.ResourceLocation')
 
-  // The two file paths are defined in assets/kubejs/sounds.json.
-  let whoosh = $Event.createVariableRangeEvent($Id.parse('kubejs:attune'))
-  let music = $Event.createVariableRangeEvent($Id.parse('kubejs:attune_music'))
+  let music = $Event.createVariableRangeEvent($Id.parse(reveal.music))
   let playing = null
   let sky = null
   let startedAt = 0
@@ -126,10 +121,10 @@ if (Platform.isClientEnvironment()) {
   global.showSignSky = sign => {
     sky = sign
     startedAt = Date.now()
-    play(sign ? $Sound.forUI(whoosh, 1, 0.78) : null)
+    play(sign ? $Sound.forMusic(music) : null)
   }
 
-  // Keep the gap between cues quiet. Leave the player's volume sliders alone.
+  // Pause background music for the full track. Leave the player's volume sliders alone.
   NativeEvents.onEvent('net.neoforged.neoforge.client.event.SelectMusicEvent', event => {
     if (!sky && !playing) return
     let client = $Minecraft.getInstance()
@@ -146,9 +141,9 @@ if (Platform.isClientEnvironment()) {
     if (!sky) return
     let client = $Minecraft.getInstance()
     let elapsed = (Date.now() - startedAt) / 1000
-    if (!client.player || elapsed >= REVEAL_SECONDS) {
+    if (!client.player || elapsed >= reveal.duration) {
       sky = null
-      play(client.player ? $Sound.forMusic(music) : null)
+      if (!client.player) play(null)
       return
     }
 
