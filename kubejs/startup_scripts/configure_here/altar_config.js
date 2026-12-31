@@ -109,10 +109,10 @@ global.constellations = {
     crystal: 'minecraft:block/sculk',
     lore: 'The mark of the Starstruck disease.',
     effects: [
-      { attribute: 'minecraft:generic.attack_speed', amount: 0.9, scaled: true },
-      { attribute: 'minecraft:generic.max_health', amount: 0.5, scaled: true },
-      { attribute: 'minecraft:generic.movement_speed', amount: 0.8, scaled: true },
-      { attribute: 'minecraft:player.block_break_speed', amount: 0.8, scaled: true }
+      { attribute: 'minecraft:generic.attack_speed', amount: -0.1, scaled: true },
+      { attribute: 'minecraft:generic.max_health', amount: -0.5, scaled: true },
+      { attribute: 'minecraft:generic.movement_speed', amount: -0.2, scaled: true },
+      { attribute: 'minecraft:player.block_break_speed', amount: -0.2, scaled: true }
     ]
   },
 }
