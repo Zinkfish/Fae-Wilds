@@ -5,6 +5,15 @@ const openParties = Java.loadClass('xaero.pac.common.server.api.OpenPACServerAPI
 const revivalApi = Java.loadClass('net.blay09.mods.hardcorerevival.api.HardcoreRevivalAPI')
 const lastPartyView = new Map()
 
+// Preview replaces only the operator's own view. No party membership changes.
+const previewViewers = new Set()
+const previewRows = [
+  { name: 'Briar', id: 'f5f39006-e83e-3338-a131-9e5efe00ac2f', health: 16, max: 20,
+    extra: 4, distance: 12, remote: false, dead: false, down: false },
+  { name: 'Juniper', id: 'd18df165-c705-3db8-b182-aeed8b8d6cd2', health: 1, max: 20,
+    extra: 0, distance: 7, remote: false, dead: false, down: true }
+]
+
 function partyMember(player) {
   return {
     id: String(player.getGameProfile().getId()),
@@ -30,6 +39,10 @@ function sendPartyView(viewer, members, tick) {
   }
 
   let name = String(viewer.getGameProfile().getName())
+  if (previewViewers.has(name)) {
+    if (viewer.createCommandSourceStack().hasPermission(2)) rows = previewRows
+    else previewViewers.delete(name)
+  }
   let previous = lastPartyView.get(name)
   if (!rows.length && !previous) return
   let payload = JSON.stringify(rows.slice(0, Math.max(1, partySettings.maxRows)))
@@ -40,7 +53,9 @@ function sendPartyView(viewer, members, tick) {
 }
 
 PlayerEvents.loggedOut(event => {
-  lastPartyView.delete(String(event.player.getGameProfile().getName()))
+  let name = String(event.player.getGameProfile().getName())
+  lastPartyView.delete(name)
+  previewViewers.delete(name)
 })
 
 ServerEvents.tick(event => {
@@ -53,7 +68,8 @@ ServerEvents.tick(event => {
   event.server.getPlayerList().getPlayers().forEach(player => {
     let party = manager.getPartyByMember(player.getGameProfile().getId())
     if (!party) {
-      if (lastPartyView.has(String(player.getGameProfile().getName()))) sendPartyView(player, [], tick)
+      let name = String(player.getGameProfile().getName())
+      if (previewViewers.has(name) || lastPartyView.has(name)) sendPartyView(player, [], tick)
       return
     }
     let id = String(party.getId())
@@ -86,6 +102,21 @@ PlayerEvents.loggedIn(event => syncHudStyle(event.player))
 
 ServerEvents.commandRegistry(event => {
   let commands = event.commands
+  event.register(commands.literal('previewparty')
+    .requires(source => source.hasPermission(2))
+    .executes(context => {
+      let player = context.source.getPlayerOrException()
+      let name = String(player.getGameProfile().getName())
+      if (previewViewers.has(name)) {
+        previewViewers.delete(name)
+        player.tell(Text.gold('Party preview off.'))
+      } else {
+        previewViewers.add(name)
+        player.tell(Text.gold('Party preview on. Use /teamhud to change styles.'))
+      }
+      return 1
+    }))
+
   let choices = hudStyles.concat(['reset'])
   let title = id => id.charAt(0).toUpperCase() + id.slice(1)
   let command = commands.literal('teamhud').executes(context => {
