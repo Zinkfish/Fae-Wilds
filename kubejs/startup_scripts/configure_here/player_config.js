@@ -6,8 +6,11 @@ global.faePlayers = {
   bonds: { cap: 10, attribute: 'kindred:max_companion_bonds' },
   beckon: {
     seconds: 180, // First stage after 3 minutes, last stage after 15.
-    sound: 'minecraft:entity.witch.ambient',
-    pitch: 0.65,
+    // Sound event from assets/kubejs/sounds.json. A pitch of 1 keeps the original recording.
+    sound: 'kubejs:hells_beckon',
+    pitch: 1,
+    volume: 0.7,
+    overlay: 'kubejs:textures/misc/hells_beckon_screen_effect.png',
     warning: 'The grip of hell on your mind grows stronger...',
     // Each row is the full penalty for that stage. Roll is a percentage of total.
     // AttributeCore expresses healing as an adjustment to the normal healing rate.

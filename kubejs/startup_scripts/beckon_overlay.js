@@ -4,13 +4,20 @@ if (Platform.isClientEnvironment()) {
   let Id = Java.loadClass('net.minecraft.resources.ResourceLocation')
   let Event = Java.loadClass('net.minecraft.sounds.SoundEvent')
   let Instance = Java.loadClass('net.minecraft.client.resources.sounds.SimpleSoundInstance')
-  let laugh = Event.createVariableRangeEvent(Id.parse(cfg.sound))
+  let Render = Java.loadClass('com.mojang.blaze3d.systems.RenderSystem')
+  let overlay = Id.parse(cfg.overlay)
+  let cue = Event.createVariableRangeEvent(Id.parse(cfg.sound))
+  let playing = null
   let warning = null
   global.showBeckon = (stage, details) => {
     warning = null
-    if (!stage) return
     let mc = MC.getInstance()
-    mc.getSoundManager().play(Instance.forUI(laugh, cfg.pitch, 0.7))
+    let sounds = mc.getSoundManager()
+    if (playing) sounds.stop(playing)
+    playing = null
+    if (!stage) return
+    playing = Instance.forUI(cue, cfg.pitch, cfg.volume)
+    sounds.play(playing)
     let width = mc.getWindow().getGuiScaledWidth() - 36
     let lines = ['']
     details.split('  /  ').forEach(term => {
@@ -36,13 +43,15 @@ if (Platform.isClientEnvironment()) {
     let h = g.guiHeight()
     let alpha = Math.min(1, t * 4, 6 - t)
     let ink = (rgb, a) => (Math.round(alpha * a) << 24) | rgb
-    let glow = ink(0x980d08, 182)
-    g.fillGradient(0, 0, w, 47, glow, 0x00980d08)
-    g.fillGradient(0, h - 47, w, h, 0x00980d08, glow)
-    for (let i = 0; i < 22; i++) {
-      let border = ink(0x990b06, 166 - 7 * i)
-      g.fill(i, 0, i + 1, h, border)
-      g.fill(w - i - 1, 0, w - i, h, border)
+    // Stretch the transparent border to the viewport and restore the HUD tint.
+    Render.enableBlend()
+    Render.defaultBlendFunc()
+    try {
+      g.setColor(1, 1, 1, alpha)
+      g.blit(overlay, 0, 0, 0, 0, w, h, w, h)
+    } finally {
+      g.setColor(1, 1, 1, 1)
+      Render.disableBlend()
     }
     let y = h - 86 - warning.lines.length * 11
     let center = Math.floor(w / 2)

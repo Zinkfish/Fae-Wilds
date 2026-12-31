@@ -3,5 +3,8 @@
     "sounds": [
       { "name": "kubejs:attune", "stream": true }
     ]
+  },
+  "hells_beckon": {
+    "sounds": ["kubejs:hells_beckon"]
   }
 }
