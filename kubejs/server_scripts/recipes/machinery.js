@@ -1,27 +1,11 @@
 // Create, Clockwork, Iron's Artifice, Critters and Companions
-// Keep the smithing option under its own name so Clockwork supplies the scoped crossbow.
+// Replace the original component recipe with smithing and leave the scoped crossbow alone.
 ServerEvents.generateData('after_mods', event => {
-  event.json('faewilds:recipe/clockwork_components_smithing', {
+  event.json('irons_artifice:recipe/clockwork_components', {
     type: 'minecraft:smithing_transform',
     template: { item: 'clockwork:crossbow_barrel' },
     base: { item: 'create:precision_mechanism' },
     addition: { item: 'clockwork:clockwork_gear' },
-    result: { id: 'irons_artifice:clockwork_components', count: 1 }
-  })
-
-  event.json('irons_artifice:recipe/clockwork_components', {
-    type: 'create:mechanical_crafting',
-    accept_mirrored: false,
-    pattern: [
-      ' A ',
-      'ABC',
-      ' C '
-    ],
-    key: {
-      A: { tag: 'c:ingots/brass' },
-      B: { item: 'create:precision_mechanism' },
-      C: { item: 'clockwork:clockwork_gear' }
-    },
     result: { id: 'irons_artifice:clockwork_components', count: 1 }
   })
 

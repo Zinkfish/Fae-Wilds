@@ -36,12 +36,12 @@ global.enchantmentRules = {
   'minecraft:piercing': 'normal',
   'minecraft:power': 'normal',
   'minecraft:projectile_protection': 'normal',
-  'minecraft:protection': 'normal',
+  'minecraft:protection': 'hidden',
   'minecraft:punch': 'normal',
   'minecraft:quick_charge': 'normal',
   'minecraft:respiration': 'normal',
   'minecraft:riptide': 'normal',
-  'minecraft:sharpness': 'normal',
+  'minecraft:sharpness': 'hidden',
   'minecraft:silk_touch': 'normal',
   'minecraft:smite': 'normal',
   'minecraft:soul_speed': 'normal',
@@ -162,10 +162,4 @@ global.faeSourceExceptions = {
   'combat_roll:acrobat': ['in_enchanting_table', 'on_random_loot', 'on_mob_spawn_equipment', 'tradeable'],
   'combat_roll:longfooted': ['in_enchanting_table', 'on_random_loot', 'on_mob_spawn_equipment', 'tradeable'],
   'combat_roll:multi_roll': ['in_enchanting_table', 'on_random_loot', 'on_mob_spawn_equipment', 'tradeable']
-}
-
-// Removing a book from an exclusive set allows combinations normally blocked by that set.
-global.faeCompatibility = {
-  armor: 'minecraft:protection',
-  damage: 'minecraft:sharpness'
 }

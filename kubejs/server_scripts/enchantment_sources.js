@@ -14,9 +14,6 @@ ServerEvents.tags('enchantment', event => {
     exclude('minecraft:in_enchanting_table', id)
     exclude('quark:pickarang_enchantments', id)
   })
-  Object.keys(global.faeCompatibility).forEach(group => {
-    exclude('minecraft:exclusive_set/' + group, global.faeCompatibility[group])
-  })
   Object.keys(global.faeSourceExceptions).forEach(id => {
     global.faeSourceExceptions[id].forEach(source => exclude('minecraft:' + source, id))
   })

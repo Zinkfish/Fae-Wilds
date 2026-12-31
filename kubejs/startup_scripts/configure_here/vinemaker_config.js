@@ -46,7 +46,7 @@ global.wanderingStock['vinery:wandering_winemaker'] = {
   customTrades: {
     picks: 0, randomize: false, xp: 1, multiplier: 0.05,
     trades: [
-      { enabled: false, currency: 'kubejs:adventure_coin', cost: 2, secondCurrency: 'minecraft:gold_ingot', secondCost: 1, result: 'minecraft:apple', count: 4, maxUses: 6 }
+      { enabled: false, currency: 'dotcoinmod:copper_coin', cost: 2, secondCurrency: 'minecraft:gold_ingot', secondCost: 1, result: 'minecraft:apple', count: 4, maxUses: 6 }
     ]
   },
 

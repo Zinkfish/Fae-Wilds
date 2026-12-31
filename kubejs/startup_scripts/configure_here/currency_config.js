@@ -1,11 +1,9 @@
 // priority: 100
-// KubeJS, Create Deco
-// Each bundle unpacks to exactly what it cost. Use between 2 and 9 items per bundle.
+// Create Deco, KubeJS
+// Permits are Creative-only. Set consumePermit to true for single-use permits.
 global.faeCurrency = {
-  coinsPerStack: 9,
-  stacksPerPouch: 9,
-  // Eight nuggets surround the permit. Set consumePermit to false to return it.
-  consumePermit: true,
+  consumePermit: false,
+  // Each recipe takes eight nuggets and a matching permit.
   mintedCoins: 8,
   // Each key matches the Create Deco coin and the common nugget tag.
   metals: {
