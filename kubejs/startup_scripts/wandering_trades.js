@@ -94,9 +94,8 @@ const $StockMenu = Java.loadClass('net.minecraft.world.inventory.MerchantMenu')
 const sharedOffers = new (Java.loadClass('java.util.WeakHashMap'))()
 const GROUPS_KEY = 'FaeWildsStockGroups'
 
-function validateStockGroups(config) {
+function validateStockGroups(pools) {
   let limits = new Map()
-  let pools = [config.customTrades, config.guaranteedTrades].concat(config.normalTrades)
   pools.forEach(pool => pool.trades.forEach(trade => {
     if (trade.enabled === false || trade.stockGroup == null) return
     let group = trade.stockGroup
@@ -171,14 +170,19 @@ NativeEvents.onEvent('highest', 'net.neoforged.neoforge.event.StatAwardEvent', e
 function setWanderingStock(merchant, config) {
   try {
     // Prepare the entire roll first so bad entries leave the original offers intact.
-    validateStockGroups(config)
+    let extra = config.extraPools || []
+    if (!Array.isArray(extra) || extra.length > 4) throw new Error('Expected up to four extra pools')
+    let pools = [config.customTrades].concat(config.normalTrades,
+      extra.filter(pool => pool.enabled !== false), [config.guaranteedTrades])
+    validateStockGroups(pools)
     let groups = []
-    let stock = selectOffers(merchant, config.customTrades, groups)
-    config.normalTrades.forEach(pool => {
+    let stock = []
+    pools.forEach(pool => {
       stock = stock.concat(selectOffers(merchant, pool, groups))
     })
-    stock = stock.concat(selectOffers(merchant, config.guaranteedTrades, groups))
-    if (!stock.length || stock.length > 255) throw new Error('Expected 1 to 255 offers')
+    // If every list is empty or disabled, leave the merchant's original offers alone.
+    if (!stock.length) return
+    if (stock.length > 255) throw new Error('Expected at most 255 offers')
     let offers = merchant.getOffers()
     rememberGroups(merchant, stock, groups)
     offers.clear()

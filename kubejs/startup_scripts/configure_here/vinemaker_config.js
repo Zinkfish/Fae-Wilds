@@ -81,7 +81,38 @@ global.wanderingStock['vinery:wandering_winemaker'] = {
     }
   ],
 
-  // 3. Guaranteed picks. Each selected group adds all its eligible offers.
+  // 3. Optional pools roll in addition to normal stock. Leave unused lists empty.
+  // Add rows to trades using the format above. Set enabled to false to pause a pool.
+  // Picks are independent. A short pool never takes choices from the next one.
+  extraPools: [
+    { // Pool 1
+      enabled: true, picks: 3, randomize: true, allowRepeats: false,
+      xp: 1, multiplier: 0.05,
+      trades: [
+        // { currency: 'minecraft:emerald', cost: 1, result: 'minecraft:bread', count: 2, maxUses: 6 },
+      ]
+    },
+    { // Pool 2
+      enabled: true, picks: 3, randomize: true, allowRepeats: false,
+      xp: 1, multiplier: 0.05,
+      trades: [
+      ]
+    },
+    { // Pool 3
+      enabled: true, picks: 2, randomize: true, allowRepeats: false,
+      xp: 1, multiplier: 0.05,
+      trades: [
+      ]
+    },
+    { // Pool 4
+      enabled: true, picks: 1, randomize: true, allowRepeats: false,
+      xp: 1, multiplier: 0.05,
+      trades: [
+      ]
+    }
+  ],
+
+  // 4. Guaranteed picks. Each selected group adds all its eligible offers.
   guaranteedTrades: {
     picks: 1, randomize: true, allowRepeats: false,
     xp: 1, multiplier: 0.05,
