@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "farm_and_charm:cat_food_bag", "count": 1}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "minecraft:ghast_tear", "count": 1}, "xp_levels": 2}]
+  }
+}

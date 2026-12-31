@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:soul_soil", "count": 16}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "netherexp:wraithing_flesh", "count": 8}, "xp_levels": 2}],
+    "3": [{"item_cost": {"item": "netherexp:phasmo_shotgun_shell", "count": 8}, "xp_levels": 3}]
+  }
+}

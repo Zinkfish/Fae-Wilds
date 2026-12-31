@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:lead", "count": 1}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "crittersandcompanions:silk_lead", "count": 1}, "xp_levels": 2}]
+  }
+}

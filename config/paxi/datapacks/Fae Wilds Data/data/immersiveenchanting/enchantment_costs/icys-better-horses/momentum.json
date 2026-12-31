@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:hay_block", "count": 1}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "icys-better-horses:horse_hooves_gear", "count": 1}, "xp_levels": 2}]
+  }
+}

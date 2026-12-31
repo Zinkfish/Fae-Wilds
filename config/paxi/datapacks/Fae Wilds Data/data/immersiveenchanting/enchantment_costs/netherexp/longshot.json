@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:bone_block", "count": 8}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "netherexp:will_o_wisp", "count": 4}, "xp_levels": 2}]
+  }
+}

@@ -7,7 +7,7 @@ global.teamHudConfig = {
   includeSelf: false,
   acrossDimensions: true,
   showDistance: true,   // Send rounded distances only. No coordinates.
-  maxRows: 8,           // Downed members take priority when space runs out.
+  maxRows: 3,           // Downed members take priority when space runs out.
 
   // Default for new players and /teamhud reset. Players can use /teamhud
   // to choose wildwood, portrait, starfall, vanguard or halo for themselves.

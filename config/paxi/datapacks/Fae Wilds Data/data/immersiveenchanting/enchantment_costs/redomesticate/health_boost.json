@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:glistering_melon_slice", "count": 1}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "minecraft:golden_carrot", "count": 1}, "xp_levels": 2}],
+    "3": [{"item_cost": {"item": "minecraft:golden_apple", "count": 2}, "xp_levels": 3}]
+  }
+}

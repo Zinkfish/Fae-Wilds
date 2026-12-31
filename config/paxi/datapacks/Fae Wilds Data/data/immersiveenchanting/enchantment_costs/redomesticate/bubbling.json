@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:bubble_coral_block", "count": 16}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "supplementaries:bubble_blower", "count": 1}, "xp_levels": 2}]
+  }
+}

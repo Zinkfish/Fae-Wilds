@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:shield", "count": 1}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "minecraft:armadillo_scute", "count": 1}, "xp_levels": 2}],
+    "3": [{"item_cost": {"item": "galosphere:pastel_pink_salt", "count": 8}, "xp_levels": 3}]
+  }
+}

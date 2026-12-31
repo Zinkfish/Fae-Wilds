@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "netherexp:spark_of_treachery", "count": 8}, "xp_levels": 10}]
+  }
+}

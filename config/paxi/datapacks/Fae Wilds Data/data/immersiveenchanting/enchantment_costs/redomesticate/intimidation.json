@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:lantern", "count": 4}, "xp_levels": 1}],
+    "2": [{"item_cost": {"item": "minecraft:crossbow", "count": 1}, "xp_levels": 2}]
+  }
+}

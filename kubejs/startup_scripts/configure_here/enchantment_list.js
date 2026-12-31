@@ -63,9 +63,9 @@ global.enchantmentRules = {
   'caverns_and_chasms:sky_set': 'normal',
 
   // Combat Roll
-  'combat_roll:acrobat': 'normal',
-  'combat_roll:longfooted': 'normal',
-  'combat_roll:multi_roll': 'normal',
+  'combat_roll:acrobat': 'hidden',
+  'combat_roll:longfooted': 'hidden',
+  'combat_roll:multi_roll': 'hidden',
 
   // Create
   'create:capacity': 'normal',
@@ -109,14 +109,14 @@ global.enchantmentRules = {
 
   // Redomesticate
   'redomesticate:amphibious': 'normal',
-  'redomesticate:blazing_protection': 'normal',
-  'redomesticate:blight_curse': 'normal',
+  'redomesticate:blazing_protection': 'hidden',
+  'redomesticate:blight_curse': 'hidden',
   'redomesticate:bubbling': 'normal',
-  'redomesticate:chain_lightning': 'normal',
-  'redomesticate:charisma': 'normal',
-  'redomesticate:deflection': 'normal',
-  'redomesticate:defusal': 'normal',
-  'redomesticate:disc_jockey': 'normal',
+  'redomesticate:chain_lightning': 'hidden',
+  'redomesticate:charisma': 'hidden',
+  'redomesticate:deflection': 'hidden',
+  'redomesticate:defusal': 'hidden',
+  'redomesticate:disc_jockey': 'hidden',
   'redomesticate:fireproof': 'normal',
   'redomesticate:frost_fang': 'normal',
   'redomesticate:gluttonous': 'normal',
@@ -124,9 +124,9 @@ global.enchantmentRules = {
   'redomesticate:health_boost': 'normal',
   'redomesticate:health_siphon': 'normal',
   'redomesticate:herding': 'normal',
-  'redomesticate:immaturity_curse': 'normal',
+  'redomesticate:immaturity_curse': 'hidden',
   'redomesticate:immunity_frame': 'normal',
-  'redomesticate:infamy_curse': 'normal',
+  'redomesticate:infamy_curse': 'hidden',
   'redomesticate:intimidation': 'normal',
   'redomesticate:linked_inventory': 'normal',
   'redomesticate:magnetic': 'normal',
@@ -135,14 +135,14 @@ global.enchantmentRules = {
   'redomesticate:poison_resistance': 'normal',
   'redomesticate:psychic_wall': 'normal',
   'redomesticate:rejuvenation': 'normal',
-  'redomesticate:shadow_hands': 'normal',
-  'redomesticate:speedster': 'normal',
+  'redomesticate:shadow_hands': 'hidden',
+  'redomesticate:speedster': 'hidden',
   'redomesticate:tethered_teleport': 'normal',
   'redomesticate:total_recall': 'normal',
-  'redomesticate:undead_curse': 'normal',
-  'redomesticate:vampire': 'normal',
+  'redomesticate:undead_curse': 'hidden',
+  'redomesticate:vampire': 'hidden',
   'redomesticate:void_cloud': 'normal',
-  'redomesticate:warping_bite': 'normal',
+  'redomesticate:warping_bite': 'hidden',
 
   // Species
   'species:capacity': 'normal',
@@ -158,8 +158,7 @@ global.enchantmentRules = {
 
 // Source exceptions for otherwise normal enchantments. Remove a row to restore default sources.
 // Keep these separate from hidden and survival_blocked, which apply across the pack.
+// Supports: 'on_random_loot', 'tradeable', 'in_enchanting_table', 'on_mob_spawn_equipment'
 global.faeSourceExceptions = {
-  'combat_roll:acrobat': ['in_enchanting_table', 'on_random_loot', 'on_mob_spawn_equipment', 'tradeable'],
-  'combat_roll:longfooted': ['in_enchanting_table', 'on_random_loot', 'on_mob_spawn_equipment', 'tradeable'],
-  'combat_roll:multi_roll': ['in_enchanting_table', 'on_random_loot', 'on_mob_spawn_equipment', 'tradeable']
+  'minecraft:mending': ['on_random_loot', 'tradeable']
 }

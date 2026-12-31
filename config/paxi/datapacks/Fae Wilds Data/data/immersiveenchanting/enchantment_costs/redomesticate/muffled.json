@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "levels": {
+    "1": [{"item_cost": {"item": "minecraft:white_wool", "count": 2}, "xp_levels": 1}]
+  }
+}
