@@ -85,29 +85,74 @@ global.wanderingStock['vinery:wandering_winemaker'] = {
   // Add rows to trades using the format above. Set enabled to false to pause a pool.
   // Picks are independent. A short pool never takes choices from the next one.
   extraPools: [
-    { // Pool 1
+    { // Pool 1 - Wines
       enabled: true, picks: 3, randomize: true, allowRepeats: false,
       xp: 1, multiplier: 0.05,
       trades: [
         // { currency: 'minecraft:emerald', cost: 1, result: 'minecraft:bread', count: 2, maxUses: 6 },
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:magnetic_wine', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:eiswein', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:chenet_wine', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:mellohi_wine', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:strad_wine', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:lilitu_wine', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'croaks:flask_of_boggy_bane', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:noir_wine', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:red_wine', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:kelp_cider', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:bolvar_wine', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:bottle_mojang_noir', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'create:builders_tea', count: 1, maxUses: 2}
       ]
     },
-    { // Pool 2
+    { // Pool 2 - Foods
       enabled: true, picks: 3, randomize: true, allowRepeats: false,
       xp: 1, multiplier: 0.05,
       trades: [
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'caverns_and_chasms:bejeweled_apple', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 10, result: 'species:wicked_dope', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'galosphere:lichen_cordyceps', count: 8, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 50, result: 'natures_spirit:whole_pizza', count: 1, maxUses: 4},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'minecraft:pumpkin_pie', count: 4, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'minecraft:mushroom_stew', count: 4, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'minecraft:beetroot_soup', count: 4, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'bakery:croissant', count: 4, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'bakery:crusty_bread', count: 4, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'bakery:baguette', count: 4, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'bakery:vegetable_sandwich', count: 2, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'bakery:sandwich', count: 2, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'bakery:braided_bread', count: 2, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'create:sweet_roll', count: 4, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'create:honeyed_apple', count: 2, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 20, result: 'meadow:cheese_slice', count: 1, maxUses: 8},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 20, result: 'meadow:sheep_cheese_slice', count: 1, maxUses: 8},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 20, result: 'meadow:grain_cheese_slice', count: 1, maxUses: 8},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 20, result: 'meadow:goat_cheese_slice', count: 1, maxUses: 8},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 50, result: 'meadow:cheesecake_slice', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 50, result: 'meadow:cheese_tart_slice', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'meadow:cheese_sandwich', count: 1, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 20, result: 'meadow:cheese_stick', count: 1, maxUses: 2}
       ]
     },
-    { // Pool 3
+    { // Pool 3 - Kick Knacks
       enabled: true, picks: 2, randomize: true, allowRepeats: false,
       xp: 1, multiplier: 0.05,
       trades: [
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 50, result: 'natures_spirit:olives', count: 16, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 50, result: 'minecraft:apple', count: 16, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 50, result: 'vinery:cherry', count: 16, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 50, result: 'vinery:red_grape', count: 16, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 50, result: 'vinery:white_grape', count: 16, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 25, result: 'wildernature:loot_bag', count: 8, maxUses: 2},
+        {enabled: true, currency: 'dotcoinmod:copper_coin', cost: 1, result: 'supplementaries:confetti_popper', count: 8, maxUses: 8}
       ]
     },
-    { // Pool 4
+    { // Pool 4 - Treasure 
       enabled: true, picks: 1, randomize: true, allowRepeats: false,
       xp: 1, multiplier: 0.05,
       trades: [
+        {enabled: true, currency: 'dotcoinmod:iron_coin', cost: 1, result: 'vinery:jellie_wine', count: 1, maxUses: 1},
+        {enabled: true, currency: 'dotcoinmod:gold_coin', cost: 10, result: 'minecraft:enchanted_golden_apple', count: 1, maxUses: 1}
       ]
     }
   ],

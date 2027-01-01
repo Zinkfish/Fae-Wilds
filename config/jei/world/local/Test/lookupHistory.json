@@ -1,13 +1,13 @@
 [
   {"version":1},
-  {"ingredient":{"id":"minecraft:disc_fragment_5"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"netherexp:discernment_glass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"species:music_disc_lapidarian"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"caverns_and_chasms:turquoise"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:saddle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:limestone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"quark:dusky_myalite"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"supplementaries:bubble_blower","components":"{\"supplementaries:charges\":200}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"farm_and_charm:dog_food_bag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"netherexp:ecto_soul_sand"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"species:petrified_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"species:cruncher_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"species:springling_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"redomesticate:collar_tag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"redomesticate:deed_of_ownership"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"redomesticate:wayward_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"redomesticate:drum"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"herbalbrews:coffee_beans"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:wheat_seeds"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quark:blossom_log"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
