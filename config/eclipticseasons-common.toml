@@ -8,7 +8,7 @@
 	#Logic: 1 Year = 4 Seasons | 1 Season = 6 Solar Terms.
 	# Default: 7
 	# Range: 1 ~ 5000
-	LastingDaysOfEachTerm = 7
+	LastingDaysOfEachTerm = 5
 	#The index of the Solar Term when the world is first created (1-24).
 	# Default: 4
 	# Range: 1 ~ 24
@@ -22,13 +22,13 @@
 	# Range: -64 ~ 64
 	DayOffset = 2
 	#Display a chat message whenever the Solar Term changes.
-	EnableInform = true
+	EnableInform = false
 	#Include a custom icon in the change notification for better visibility.
 	EnableInformIcon = true
 	#Displays local seasonal and calendar information based on the agricultural climate zone of the current biome. Different regions may show different seasonal progress.
 	BiomeBasedLocalCalendar = false
 	#Show a tooltip or message if a calendar item cannot be placed in the current location.
-	CalendarItemHint = false
+	CalendarItemHint = true
 	#Adjust daylight duration based on the time of year (longer in Summer, shorter in Winter).
 	DynamicDaylightDuration = true
 	#List of dimension IDs where seasonal effects should be active.
@@ -56,7 +56,7 @@
 	#Ignored if UseSolarWeather is disabled.
 	AlternatingWeatherModel = true
 	#Disable rain/snow in biomes with no natural precipitation (e.g., Deserts).
-	NoRainInDeserts = false
+	NoRainInDeserts = true
 	#Force initialize weather and snow states when the mod or world is first loaded.
 	ShouldInitWeather = false
 	#Force initialize snow states for extreme cold biomes when the mod or world is first loaded.
@@ -83,9 +83,9 @@
 #This module governs how seasonal temperature shifts affect the physical world and the player.
 [Temperature]
 	#Allow accumulated snow layers and ice to melt as the temperature rises.
-	IceAndSnowMelt = false
+	IceAndSnowMelt = true
 	#Allow natural snowfall and snow accumulation during cold periods.
-	IceAndSnow = false
+	IceAndSnow = true
 	#If enabled, water in frozen biomes follows vanilla behavior and turns into ice.
 	WaterFreezesInFrozenBiomes = true
 	#Prevents physical snow from melting in naturally snowy biomes, even during hot seasons.
@@ -105,7 +105,7 @@
 	#Show a message if bone meal fails to work due to incorrect season or humidity.
 	BoneMealFailureMessage = true
 	#Consume the bone meal item even if the growth attempt fails.
-	BoneMealConsumeOnFailure = true
+	BoneMealConsumeOnFailure = false
 	#The horizontal detection radius for the Greenhouse.
 	# Default: 32
 	# Range: 5 ~ 256
@@ -150,7 +150,7 @@
 	#Uses the classic chat-message display for the growth detector instead of the new in-world UI.
 	GrowthDetectorClassicMode = false
 	#Whether Wandering Traders can sell Seasonal Greenhouse Essence.
-	WanderingTraderSellsGreenhouseEssence = true
+	WanderingTraderSellsGreenhouseEssence = false
 	#The effective radius of the 'Humid Tank' block.
 	# Default: 4.5
 	# Range: 2.0 ~ 16.0
@@ -158,19 +158,19 @@
 
 [Animal]
 	#Limit animal breeding to their natural, compatible seasons.
-	EnableSeasonalBreed = false
+	EnableSeasonalBreed = true
 	#Restrict breeding to specific hours of the day.
 	EnableTimeBreed = false
 	#Bees become inactive during cold seasons and active during warm ones.
-	EnableSeasonalBee = false
+	EnableSeasonalBee = true
 	#List of seasons where bees are allowed to pollinate plants.
 	#Default: [SPRING]
-	BeePollinateSeasons = ["SPRING"]
+	BeePollinateSeasons = ["SPRING", "SUMMER", "AUTUMN"]
 	#List of seasons where bees will leave the hive to fly around.
 	#Default: [SPRING, SUMMER, AUTUMN]
 	BeeActiveSeasons = ["SPRING", "SUMMER", "AUTUMN"]
 	#Modify fishing mechanics based on the current season (e.g., Summer bonuses).
-	EnableSeasonalFishing = false
+	EnableSeasonalFishing = true
 	#List of seasons where fishing is most effective.
 	#Default: [SUMMER]
 	FishingSeasons = ["SUMMER"]
@@ -196,7 +196,7 @@
 	#The minimum light level required to prevent snow accumulation.
 	# Default: 10
 	# Range: 1 ~ 15
-	NotSnowyNearGlowingBlockLevel = 10
+	NotSnowyNearGlowingBlockLevel = 13
 	#List of Block IDs that will never be covered by snow overlays.
 	ForceBlocksNotSnowy = []
 	#Set custom snow-line altitudes for biomes (e.g., ["#c:is_cold", 200]).
@@ -239,7 +239,7 @@
 	#Prevent snow overlays from rendering under blocks with zero light emission.
 	NoSnowyUnderLight0 = false
 	#Allow snow overlays to cover light-emitting blocks.
-	SnowOverlayGlowingBlock = false
+	SnowOverlayGlowingBlock = true
 	#Keep chunk extra info in memory (disables the cache cleaner).
 	DisableChunkCacheCleaner = false
 	#Prevent biome tags from being rebound (may lead to tag overlapping).
