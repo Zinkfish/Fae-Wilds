@@ -420,7 +420,16 @@
 		# - <color> being an ARGB hex color (without the #) for the map to display. You can generate one here - https://argb-int-calculator.netlify.app/
 		#Here's an example of a map to locate Ice Mountains:
 		#minecraft:snowy_slopes,2,8,14,FF7FE4FF
-		Customs = []
+		Customs = [
+		#galosphere:pink_salt_cavess,1,1,1,
+		#galosphere:crystal_canyons
+		#galosphere:lichen_caves
+		#quark:glimmering_weald
+		#minecraft:dripstone_cave
+		#minecraft:lush_cave
+		#natures_spirit:windswept_sugi_forest
+		#natures_spirit:wisteria_forest
+		]
 		#Set to false to make it so the default quark Pathfinder Map Built-In don't get added, and only the custom ones do
 		"Apply Default Trades" = true
 		#How many steps in the search should the Pathfinder's Quill do per tick? The higher this value, the faster it'll find a result, but the higher chance it'll lag the game while doing so
